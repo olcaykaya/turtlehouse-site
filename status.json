@@ -1,19 +1,19 @@
 {
- "ts": "2026-11-30T10:27:31-0500",
+ "ts": "2026-11-30T11:27:59-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
-  "last_claude_error": "2026-11-30 09:36:45",
-  "errors_24h": 5,
-  "poll_errors_24h": 42,
-  "last_line": "2026-11-30 10:27:20 poll error timeout('The read operation timed out')"
+  "last_claude_error": "2026-11-30 11:00:44",
+  "errors_24h": 6,
+  "poll_errors_24h": 47,
+  "last_line": "2026-11-30 11:21:35 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
    "email-am": "2026-11-30",
    "email-pm": "2026-11-29",
-   "site": "2026-11-23",
+   "site": "2026-11-30",
    "blog": "2026-11-30",
    "manager": "2026-11-29",
    "improve": "2026-11-29",
