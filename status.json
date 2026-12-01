@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-01T17:50:17-0500",
+ "ts": "2026-12-01T18:50:48-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
-  "last_claude_error": "2026-12-01 14:18:52",
+  "last_claude_error": "2026-12-01 18:00:40",
   "errors_24h": 10,
-  "poll_errors_24h": 71,
-  "last_line": "2026-12-01 17:42:25 poll error URLError(gaierror(8, 'nodename nor servname provided, or not known'))"
+  "poll_errors_24h": 70,
+  "last_line": "2026-12-01 18:00:40 claude -> Failed to authenticate: OAuth session expired and could not be refreshed"
  },
  "jobs": {
   "company": {
@@ -24,7 +24,7 @@
    "done": "2026-48"
   },
   "scout": {
-   "done": "2026-11-30"
+   "done": "2026-12-01"
   },
   "weekly": {
    "done": "2026-48"
@@ -40,5 +40,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 64.9
+ "disk_free_gb": 32.3
 }
