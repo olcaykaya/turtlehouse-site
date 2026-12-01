@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-01T01:37:02-0500",
+ "ts": "2026-12-01T02:53:52-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
   "last_claude_error": "2026-11-30 21:00:13",
   "errors_24h": 12,
-  "poll_errors_24h": 43,
-  "last_line": "2026-12-01 01:35:32 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "poll_errors_24h": 44,
+  "last_line": "2026-12-01 02:38:41 poll error ConnectionResetError(54, 'Connection reset by peer')"
  },
  "jobs": {
   "company": {
