@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-01T09:45:41-0500",
+ "ts": "2026-12-01T10:46:44-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
-  "last_claude_error": "2026-12-01 08:35:06",
-  "errors_24h": 10,
-  "poll_errors_24h": 46,
-  "last_line": "2026-12-01 09:45:31 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "last_claude_error": "2026-12-01 10:03:21",
+  "errors_24h": 11,
+  "poll_errors_24h": 44,
+  "last_line": "2026-12-01 10:46:34 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -17,7 +17,8 @@
    "blog": "2026-11-30",
    "manager": "2026-11-30",
    "improve": "2026-11-30",
-   "gbp": "2026-11-26"
+   "gbp": "2026-11-26",
+   "growth": "2026-12-01"
   },
   "trend": {
    "done": "2026-48"
@@ -34,10 +35,7 @@
   }
  },
  "instagram": {
-  "followers": 963,
-  "posts": 188,
-  "last_post": "2026-10-23T23:39:41+0000",
-  "stories_live": 0
+  "error": "timeout('The read operation timed out')"
  },
  "disk_free_gb": 67.9
 }
