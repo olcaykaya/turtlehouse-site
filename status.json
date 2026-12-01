@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-01T14:18:51-0500",
+ "ts": "2026-12-01T15:19:11-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
-  "last_claude_error": "2026-12-01 12:23:58",
-  "errors_24h": 9,
-  "poll_errors_24h": 41,
-  "last_line": "2026-12-01 14:18:51 claude <- [email — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/email.md oku ve "
+  "last_claude_error": "2026-12-01 14:18:52",
+  "errors_24h": 10,
+  "poll_errors_24h": 43,
+  "last_line": "2026-12-01 15:19:00 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
