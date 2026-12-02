@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-02T14:32:52-0500",
+ "ts": "2026-12-02T15:33:22-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 14:00:49",
+  "last_claude_ok": "2026-12-02 14:36:42",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 9,
-  "poll_errors_24h": 66,
-  "last_line": "2026-12-02 14:32:52 claude <- [Instagram yayın hazırlayıcı] agent/roles/ig-post.md dosyasını oku ve uygula. Cevabın = Ol"
+  "poll_errors_24h": 63,
+  "last_line": "2026-12-02 15:30:50 job tools/ig_perms.py 0"
  },
  "jobs": {
   "company": {
@@ -40,5 +40,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 16.4
+ "disk_free_gb": 16.1
 }
