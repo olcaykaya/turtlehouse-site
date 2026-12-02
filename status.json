@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-01T19:50:50-0500",
+ "ts": "2026-12-01T20:51:17-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
   "last_claude_error": "2026-12-01 19:00:12",
   "errors_24h": 10,
-  "poll_errors_24h": 68,
+  "poll_errors_24h": 67,
   "last_line": "2026-12-01 19:00:12 claude -> Failed to authenticate: OAuth session expired and could not be refreshed"
  },
  "jobs": {
@@ -35,7 +35,10 @@
   }
  },
  "instagram": {
-  "error": "URLError(timeout('_ssl.c:1112: The handshake operation timed out'))"
+  "followers": 963,
+  "posts": 188,
+  "last_post": "2026-10-23T23:39:41+0000",
+  "stories_live": 0
  },
- "disk_free_gb": 22.5
+ "disk_free_gb": 24.5
 }
