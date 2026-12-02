@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T07:06:52-0500",
+ "ts": "2026-12-02T08:09:38-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
@@ -7,11 +7,11 @@
   "last_claude_error": "2026-12-01 21:00:35",
   "errors_24h": 10,
   "poll_errors_24h": 67,
-  "last_line": "2026-12-02 07:06:42 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-02 08:09:38 claude <- [email — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/email.md oku ve "
  },
  "jobs": {
   "company": {
-   "email-am": "2026-12-01",
+   "email-am": "2026-12-02",
    "email-pm": "2026-12-01",
    "site": "2026-11-30",
    "blog": "2026-11-30",
