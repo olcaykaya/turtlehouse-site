@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-02T13:29:13-0500",
+ "ts": "2026-12-02T14:29:28-0500",
  "host": "MacBookPro.lan",
- "auth_alert_active": true,
+ "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-11-29 21:02:51",
+  "last_claude_ok": "2026-12-02 14:00:49",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 10,
-  "poll_errors_24h": 70,
-  "last_line": "2026-12-02 11:57:58 poll error URLError(gaierror(8, 'nodename nor servname provided, or not known'))"
+  "errors_24h": 9,
+  "poll_errors_24h": 66,
+  "last_line": "2026-12-02 14:00:49 claude -> Bugünkü e-posta kontrolü tamam. Acil iş yok, yeni müşteri adayı da yok. Todo'da bana ait b"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-02",
-   "email-pm": "2026-12-01",
+   "email-pm": "2026-12-02",
    "site": "2026-11-30",
    "blog": "2026-11-30",
    "manager": "2026-12-01",
@@ -30,8 +30,8 @@
    "done": "2026-48"
   },
   "mail": {
-   "last_uid": 1273,
-   "checked": "2026-11-29T10:10"
+   "last_uid": 1278,
+   "checked": "2026-12-02T14:00"
   }
  },
  "instagram": {
