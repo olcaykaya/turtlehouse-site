@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-02T11:27:55-0500",
+ "ts": "2026-12-02T12:28:31-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": true,
  "log": {
   "last_claude_ok": "2026-11-29 21:02:51",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 12,
-  "poll_errors_24h": 65,
-  "last_line": "2026-12-02 11:27:55 bot started"
+  "errors_24h": 10,
+  "poll_errors_24h": 72,
+  "last_line": "2026-12-02 11:57:58 poll error URLError(gaierror(8, 'nodename nor servname provided, or not known'))"
  },
  "jobs": {
   "company": {
@@ -40,5 +40,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 17.0
+ "disk_free_gb": 16.5
 }
