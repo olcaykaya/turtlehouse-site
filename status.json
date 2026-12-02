@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-02T17:34:12-0500",
+ "ts": "2026-12-02T18:34:13-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 14:36:42",
+  "last_claude_ok": "2026-12-02 18:03:36",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 9,
-  "poll_errors_24h": 47,
-  "last_line": "2026-12-02 16:04:02 job tools/zoho_mail.py 0"
+  "errors_24h": 8,
+  "poll_errors_24h": 34,
+  "last_line": "2026-12-02 18:13:57 job tools/ig_spy2.py 0"
  },
  "jobs": {
   "company": {
@@ -24,7 +24,7 @@
    "done": "2026-49"
   },
   "scout": {
-   "done": "2026-12-01"
+   "done": "2026-12-02"
   },
   "weekly": {
    "done": "2026-48"
@@ -38,7 +38,7 @@
   "followers": 964,
   "posts": 188,
   "last_post": "2026-10-23T23:39:41+0000",
-  "stories_live": 1
+  "stories_live": 2
  },
- "disk_free_gb": 16.1
+ "disk_free_gb": 16.3
 }
