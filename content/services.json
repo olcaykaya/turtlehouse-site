@@ -1,494 +1,503 @@
 {
-  "items": [
+ "items": [
+  {
+   "slug": "real-estate-video-photography",
+   "short": "Real estate",
+   "name": "Real Estate Video & Photography",
+   "line": "Real estate photography, listing videos, drone footage where permitted and agent introduction videos for residential properties and developments.",
+   "title": "Real Estate Video & Photography in NJ & NYC | Turtle House",
+   "desc": "Real estate photography, listing videos, drone footage and agent videos in Jersey City, Hoboken, Manhattan, Brooklyn and surrounding areas.",
+   "h1": [
+    "Real estate video",
+    "and photography",
+    "in NJ and <em>NYC.</em>"
+   ],
+   "lead": "Good property marketing helps buyers understand the layout, finishes and feel of a home before they schedule a showing. We create real estate videos and photography for agents, brokers, homeowners and developers across New Jersey and New York City.",
+   "body": [
+    "Every property has details worth showing: the layout, natural light, finishes, views and connection to the surrounding neighborhood. We plan the filming sequence around the strongest features of the home and create a set of images and videos that work together.",
+    "We can capture photography and video during the same visit, helping keep the look consistent across the listing, website and social media."
+   ],
+   "img": "media/k1.jpg",
+   "strip": [
+    "media/k3.jpg",
+    "media/k5.jpg",
+    "media/h2.jpg"
+   ],
+   "deliv": [
     {
-      "slug": "real-estate-video-photography",
-      "short": "Real estate",
-      "name": "Real Estate Video & Photography",
-      "line": "Real estate photography, listing videos, drone footage where permitted and agent introduction videos for residential properties and developments.",
-      "title": "Real Estate Video & Photography in NJ & NYC | Turtle House",
-      "desc": "Real estate photography, listing videos, drone footage and agent videos in Jersey City, Hoboken, Manhattan, Brooklyn and surrounding areas.",
-      "h1": [
-        "Real estate video",
-        "and photography",
-        "in NJ and <em>NYC.</em>"
-      ],
-      "lead": "Good property marketing helps buyers understand the layout, finishes and feel of a home before they schedule a showing. We create real estate videos and photography for agents, brokers, homeowners and developers across New Jersey and New York City.",
-      "body": [
-        "Every property has details worth showing: the layout, natural light, finishes, views and connection to the surrounding neighborhood. We plan the filming sequence around the strongest features of the home and create a set of images and videos that work together.",
-        "We can capture photography and video during the same visit, helping keep the look consistent across the listing, website and social media."
-      ],
-      "img": "media/k1.jpg",
-      "strip": [
-        "media/k3.jpg",
-        "media/k5.jpg",
-        "media/h2.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Property listing videos",
-          "text": "Professionally edited property films, with horizontal and vertical versions for listing websites and social media."
-        },
-        {
-          "title": "Real estate photography",
-          "text": "Wide interior and exterior images, architectural details and, when appropriate, twilight photography."
-        },
-        {
-          "title": "Drone video & photography",
-          "text": "Aerial views of properties and surrounding areas where local regulations, airspace and permissions allow."
-        },
-        {
-          "title": "Agent introduction videos",
-          "text": "Short on-camera videos that introduce the agent and help potential clients get to know the person behind the listing."
-        },
-        {
-          "title": "Social media content",
-          "text": "Reels, Stories and other short-form edits created from the property shoot."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Can you shoot both video and photography in one visit?",
-          "a": "Yes. We can plan both as part of the same production visit. The schedule depends on the size of the property and the number of deliverables."
-        },
-        {
-          "q": "Do you create vertical videos for Instagram and TikTok?",
-          "a": "Yes. We can frame and edit vertical versions specifically for mobile viewing, alongside horizontal versions for websites and other platforms."
-        },
-        {
-          "q": "Do you offer drone footage?",
-          "a": "Yes, where the location, airspace rules and required permissions allow it. We confirm feasibility before the shoot."
-        },
-        {
-          "q": "Which areas do you serve?",
-          "a": "We are based in Weehawken, New Jersey, and work across Hudson County, North Jersey, Manhattan, Brooklyn and Queens. We also travel for selected projects in Washington, DC and Northern Virginia."
-        }
-      ],
-      "index_line": "Listing videos, property photography, drone footage where permitted and agent introduction videos.",
-      "why_h2": "Show buyers what makes the property <em>stand out.</em>",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We review the property, access details, priorities and intended platforms. Then we prepare a shot list and schedule."
-        },
-        {
-          "title": "Film & photograph",
-          "text": "We capture the property with attention to its layout, natural light and defining details. Drone work is subject to airspace rules and permissions."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We edit and color-grade the video, process the photographs and export the agreed formats for listing platforms and social media."
-        }
-      ],
-      "cta_h2": "Have a property coming<br>to <em>market?</em>",
-      "cta_text": "Send us the location, listing details and your preferred shoot date."
+     "title": "Property listing videos",
+     "text": "Professionally edited property films, with horizontal and vertical versions for listing websites and social media."
     },
     {
-      "slug": "luxury-brand-video-production",
-      "short": "Luxury brands",
-      "name": "Luxury Brand Video Production",
-      "line": "Product films and photography for fine jewelry, watches, private aviation, yachts and other premium brands.",
-      "title": "Luxury Brand Video Production in NYC & NJ | Turtle House",
-      "desc": "Video production and photography for luxury brands, fine jewelry, watches, private aviation, yachts and high-end properties in New York and New Jersey.",
-      "h1": [
-        "Luxury brand",
-        "video production",
-        "and <em>photography.</em>"
-      ],
-      "lead": "Premium products and spaces deserve thoughtful production. Turtle House creates video and photography for fine jewelry, watches, private aviation, yachts and high-end properties, with careful lighting, considered compositions and attention to detail.",
-      "body": [
-        "Reflective materials, compact interiors and carefully designed spaces require more than simply pointing a camera and recording. We plan lighting, camera movement and compositions around the subject and the location.",
-        "We keep production focused and work with the client’s schedule and access requirements. If a project is private or not intended for our portfolio, we respect that. We will only share client work publicly with written approval."
-      ],
-      "img": "media/h3.jpg",
-      "strip": [
-        "media/r1.jpg",
-        "media/h4.jpg",
-        "media/r3.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Product films",
-          "text": "Close-up product videos and detail shots for jewelry, watches and premium collections."
-        },
-        {
-          "title": "Aviation & yacht videos",
-          "text": "Aircraft and yacht interiors, exterior details and footage for charter companies, operators and sales teams."
-        },
-        {
-          "title": "Luxury property films",
-          "text": "Video tours and photography for distinctive homes, residential developments and premium real estate."
-        },
-        {
-          "title": "Campaign photography",
-          "text": "Editorial-style images for websites, print materials and digital campaigns."
-        },
-        {
-          "title": "Event coverage",
-          "text": "Photography and video for product launches, private viewings, client events and brand gatherings."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Can you film in our boutique outside business hours?",
-          "a": "Yes. When needed, we can arrange filming before or after opening hours, subject to the location’s schedule and access approval."
-        },
-        {
-          "q": "Can you film at Teterboro and other private aviation facilities?",
-          "a": "Aviation filming must be coordinated with the aircraft operator and the relevant airport or FBO. We can discuss the project and confirm access requirements before scheduling."
-        },
-        {
-          "q": "Will you share our project on your social media?",
-          "a": "Only with your written approval. If the project is confidential or should remain private, we will respect that."
-        },
-        {
-          "q": "Do you work with jewelry and watches?",
-          "a": "Yes. We can create product films and photography that focus on the materials, design and details of jewelry and watches."
-        }
-      ],
-      "index_line": "Product films, campaign photography and visual content for jewelry, watches, aviation, yachts and premium brands.",
-      "why_h2": "Careful production.<br>A <em>discreet</em> approach.",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We discuss the brand, audience, creative direction and intended use. We then prepare a shot list and production plan."
-        },
-        {
-          "title": "Film & photograph",
-          "text": "We work with your team to coordinate access, timing, lighting and any location-specific requirements."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We edit and color-grade the footage, retouch the selected photographs and prepare files for your website, campaigns and social channels."
-        }
-      ],
-      "cta_h2": "Have a brand project<br>in <em>mind?</em>",
-      "cta_text": "Tell us about the product, location and content you need. We’ll discuss the best way to approach the shoot."
+     "title": "Real estate photography",
+     "text": "Wide interior and exterior images, architectural details and, when appropriate, twilight photography."
     },
     {
-      "slug": "hotel-resort-video-production",
-      "short": "Hotels & resorts",
-      "name": "Hotel & Resort Video Production",
-      "line": "Hotel photography, property films, room features and social media content that show guests what a stay feels like.",
-      "title": "Hotel Video Production Company in NYC & NJ | Turtle House",
-      "desc": "Hotel and resort video production company in New York City and New Jersey. Property films, room photography and social content for hotels, including Le Méridien in Washington, DC.",
-      "h1": [
-        "Hotel video production",
-        "that brings the guest",
-        "experience to <em>life.</em>"
-      ],
-      "lead": "A hotel is more than a room. Guests want to see the atmosphere, the amenities and the details that make a stay worth booking. We create hotel and resort videos and photography that give potential guests a clear sense of the experience before they arrive.",
-      "body": [
-        "Hotel photography and video need to represent the property consistently across its website, booking channels and social media. We plan the shoot around the spaces, room categories and amenities you want to feature, so the final collection feels cohesive.",
-        "We also coordinate with your team on room access, housekeeping and guest activity to keep disruption to a minimum.",
-        "Recent hotel work includes short-form videos and photography for Le Méridien Washington, DC (The Madison) and Le Méridien Arlington, filmed on property with the hotel and marketing teams. From our base in Weehawken, NJ we work across Manhattan, Brooklyn, Hoboken and Jersey City."
-      ],
-      "img": "media/h1.jpg",
-      "strip": [
-        "media/r2.jpg",
-        "media/h3.jpg",
-        "media/r4.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Property film",
-          "text": "A main video for your website, marketing campaigns and relevant booking channels."
-        },
-        {
-          "title": "Room photography",
-          "text": "Consistent images of guest rooms and suites, including the details and amenities guests want to see."
-        },
-        {
-          "title": "Social media videos",
-          "text": "Short-form videos for Instagram Reels, Stories and other social platforms."
-        },
-        {
-          "title": "Food & beverage",
-          "text": "Photography and video for hotel restaurants, bars, room service and dining experiences."
-        },
-        {
-          "title": "Events & weddings",
-          "text": "Venue photography and video for event spaces, wedding venues and sales teams."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Can you film while the hotel is open?",
-          "a": "Yes. We can coordinate with your team to schedule room and public-area filming around occupancy, housekeeping and guest activity. The exact schedule depends on the property and scope."
-        },
-        {
-          "q": "Can you provide content for booking platforms?",
-          "a": "We can prepare images and video in the formats and dimensions requested by your website and booking channels. Please share any platform specifications before the shoot."
-        },
-        {
-          "q": "Can you photograph rooms, restaurants and amenities in one visit?",
-          "a": "Often, yes. We plan the schedule around the number of spaces, room availability and the time needed for each setup."
-        }
-      ],
-      "index_line": "Property films, room photography, hospitality content and social media videos.",
-      "why_h2": "A production plan that works around your <em>property.</em>",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We discuss your property, audience, priorities and intended platforms. Then we prepare a shot list and schedule."
-        },
-        {
-          "title": "Film & photograph",
-          "text": "We work with your team to schedule rooms and shared spaces around availability, guest activity and the best available light."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We edit the videos and photographs and prepare the formats needed for your website, booking channels and social media."
-        }
-      ],
-      "cta_h2": "Planning a hotel or<br>resort <em>shoot?</em>",
-      "cta_text": "Tell us about your property, the content you need and your preferred dates."
+     "title": "Drone video & photography",
+     "text": "Aerial views of properties and surrounding areas where local regulations, airspace and permissions allow."
     },
     {
-      "slug": "restaurant-food-video-photography",
-      "short": "Restaurants",
-      "name": "Restaurant Video & Food Photography",
-      "line": "Food photography, menu videos, restaurant Reels and interior photography for restaurants, bars and hospitality groups.",
-      "title": "Restaurant Video & Food Photography in NYC & NJ | Turtle House",
-      "desc": "Restaurant video production, food photography, menu photography and social media Reels for restaurants in New York City and New Jersey.",
-      "h1": [
-        "Restaurant video",
-        "and food <em>photography.</em>"
-      ],
-      "lead": "People often discover a restaurant online before they visit. We create food photography, menu images and short-form videos that show the dishes, the space and the atmosphere—giving customers a better idea of what to expect.",
-      "body": [
-        "Food needs to look appealing while still looking like the dish a guest will receive. We pay attention to lighting, presentation and timing, and coordinate with the restaurant team so dishes can be photographed soon after they leave the kitchen.",
-        "We can also capture the interior, staff, preparation and atmosphere during the same shoot, creating a varied collection of content for your website and social channels."
-      ],
-      "img": "media/f2.jpg",
-      "strip": [
-        "media/f6.jpg",
-        "media/f1.jpg",
-        "media/f5.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Menu photography",
-          "text": "Carefully lit images of dishes and drinks for menus, websites and delivery or booking platforms."
-        },
-        {
-          "title": "Restaurant Reels",
-          "text": "Short vertical videos featuring food preparation, signature dishes, drinks and the restaurant atmosphere."
-        },
-        {
-          "title": "Interior photography",
-          "text": "Images of dining rooms, bars, outdoor seating and the details that give a restaurant its character."
-        },
-        {
-          "title": "Menu launches & openings",
-          "text": "Photo and video content for new menus, seasonal updates, new locations and opening events."
-        },
-        {
-          "title": "Food & drink videos",
-          "text": "Close-up video of plating, preparation, pours and other details that bring the menu to life."
-        }
-      ],
-      "faq": [
-        {
-          "q": "How long does a restaurant shoot take?",
-          "a": "It depends on the number of dishes, the size of the location and the content required. We plan the schedule with your team in advance and work around service where possible."
-        },
-        {
-          "q": "Can you photograph our full menu?",
-          "a": "Yes. We can plan a menu photography session around the number of dishes and the way the images will be used."
-        },
-        {
-          "q": "Do you create Reels for Instagram?",
-          "a": "Yes. We produce short vertical videos for Instagram Reels and can prepare versions for other social platforms."
-        },
-        {
-          "q": "Can we use the photos on Google and reservation platforms?",
-          "a": "We can provide appropriately sized image files for your website, Google Business Profile and supported booking or reservation platforms. Please let us know which platforms you use."
-        }
-      ],
-      "index_line": "Menu photography, food videos, restaurant Reels and interior images.",
-      "why_h2": "Content that represents the food and the <em>space.</em>",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We review the menu, priority dishes, location and intended platforms. Then we prepare a shot list and schedule with your team."
-        },
-        {
-          "title": "Film & photograph",
-          "text": "We coordinate with the kitchen and front-of-house team to capture food, drinks and the restaurant space with as little disruption to service as possible."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We edit the videos and photographs and prepare the formats needed for your website, menus and social media."
-        }
-      ],
-      "cta_h2": "Let’s create content for<br>your <em>restaurant.</em>",
-      "cta_text": "Tell us about your location, menu and the kind of photos or videos you need."
+     "title": "Agent introduction videos",
+     "text": "Short on-camera videos that introduce the agent and help potential clients get to know the person behind the listing."
     },
     {
-      "slug": "testimonial-video-production",
-      "short": "Client testimonials",
-      "name": "Client Testimonial Video Production",
-      "line": "Interview-led videos featuring real customers, homeowners and clients for remodelers, builders, designers and service businesses.",
-      "title": "Client Testimonial Video Production in NJ & NYC | Turtle House",
-      "desc": "Customer testimonial and client story videos for remodelers, builders, designers and service businesses in New Jersey and New York.",
-      "h1": [
-        "Client testimonial",
-        "videos that feel",
-        "<em>genuine.</em>"
-      ],
-      "lead": "A real customer can explain the value of your work in a way a sales pitch cannot. We produce interview-led testimonial videos that let clients share their experience in their own words, supported by footage of the finished project and the people behind it.",
-      "body": [
-        "Not everyone feels comfortable speaking on camera. We keep the setup relaxed, ask clear questions and give people time to explain their experience naturally. We do not need clients to memorize a script or deliver rehearsed lines.",
-        "The interview is supported by footage of the finished space, the work itself and the details that help viewers understand the project."
-      ],
-      "img": "media/films/hl-kitchen-2.jpg",
-      "strip": [
-        "media/films/hl-kitchen-1.jpg",
-        "media/films/hl-bathroom.jpg",
-        "media/b2.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Client interviews",
-          "text": "Professionally filmed interviews with clean audio, thoughtful lighting and a comfortable setup."
-        },
-        {
-          "title": "Project footage",
-          "text": "Supporting video of the finished work, materials, details and before-and-after results where available."
-        },
-        {
-          "title": "Full testimonial films",
-          "text": "Longer edits for your website, proposals and sales presentations."
-        },
-        {
-          "title": "Short-form edits",
-          "text": "Shorter versions for social media and digital advertising."
-        },
-        {
-          "title": "Captions",
-          "text": "On-screen captions to make videos easier to follow when viewers watch without sound."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Do you write a script for the client?",
-          "a": "We generally use interview questions and talking points rather than a word-for-word script. This helps clients speak naturally and in their own words."
-        },
-        {
-          "q": "Can you make short ads from a testimonial?",
-          "a": "Yes. We can create shorter edits for social media and digital advertising from the interview footage."
-        },
-        {
-          "q": "Do you film at the customer’s home or project location?",
-          "a": "Yes, when the location and participants are available. A finished home, renovation or completed project can provide useful visual context for the story."
-        }
-      ],
-      "index_line": "Customer interviews and testimonial films for remodelers, builders, designers and service businesses.",
-      "why_h2": "A comfortable interview makes a better <em>story.</em>",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We discuss the story, interview participants, location and intended use. We prepare interview topics and a production plan."
-        },
-        {
-          "title": "Film",
-          "text": "We record the interview and supporting footage, keeping the setup as comfortable and unobtrusive as possible."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We create the main testimonial film and the agreed shorter edits, with captions and formats for your website and social channels."
-        }
-      ],
-      "cta_h2": "Have a customer story<br>worth <em>sharing?</em>",
-      "cta_text": "Tell us about your business and the kind of testimonial video you need.",
-      "films": {
-        "eyebrow": "Client stories",
-        "h2": "Real homeowners, <em>in their own words.</em>",
-        "note": "Short clips from testimonial films we produced for Woodbridge Kitchen &amp; Bath. Each full film runs two to four minutes; these are the moments we cut for the web and social."
-      }
-    },
-    {
-      "slug": "interview-video-production",
-      "short": "Interview videos",
-      "name": "Interview Video Production",
-      "line": "Founder, team and customer interviews, lit and recorded properly.",
-      "title": "Interview Video Production in NYC, NJ & Washington DC | Turtle House",
-      "desc": "Interview video production for brands and businesses: founder stories, team profiles, expert explainers and customer interviews in New York, New Jersey and the Washington DC area.",
-      "h1": [
-        "Interview videos",
-        "that sound like",
-        "<em>people.</em>"
-      ],
-      "lead": "Two-camera interviews with clean sound, soft light and relaxed direction, so the person on camera sounds like themselves. We film founders, teams, experts and customers, then cut the full piece plus short clips for social.",
-      "body": [
-        "Most people freeze when a camera points at them. We set up quietly, start with easy questions and keep the conversation moving, so answers come out natural instead of rehearsed.",
-        "Every interview is filmed with two angles, lav and boom audio and supporting b-roll of the place and the work, so the final edit can be cut long for your website and short for Reels, Shorts and ads."
-      ],
-      "img": "media/films/hl-kitchen-3.jpg",
-      "strip": [
-        "media/films/hl-kitchen-2.jpg",
-        "media/films/hl-bathroom.jpg",
-        "media/b1.jpg"
-      ],
-      "deliv": [
-        {
-          "title": "Client interviews",
-          "text": "Professionally filmed interviews with clean audio, thoughtful lighting and a comfortable setup."
-        },
-        {
-          "title": "Project footage",
-          "text": "Supporting video of the finished work, materials, details and before-and-after results where available."
-        },
-        {
-          "title": "Full testimonial films",
-          "text": "Longer edits for your website, proposals and sales presentations."
-        },
-        {
-          "title": "Short-form edits",
-          "text": "Shorter versions for social media and digital advertising."
-        },
-        {
-          "title": "Captions",
-          "text": "On-screen captions to make videos easier to follow when viewers watch without sound."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Do you write a script for the client?",
-          "a": "We generally use interview questions and talking points rather than a word-for-word script. This helps clients speak naturally and in their own words."
-        },
-        {
-          "q": "Can you make short ads from a interview?",
-          "a": "Yes. We can create shorter edits for social media and digital advertising from the interview footage."
-        },
-        {
-          "q": "Do you film at the customer’s home or project location?",
-          "a": "Yes, when the location and participants are available. A finished home, renovation or completed project can provide useful visual context for the story."
-        }
-      ],
-      "index_line": "Founder, team, expert and customer interviews with two-camera setups and clean sound.",
-      "why_h2": "Good interviews are <em>directed,</em> not just recorded.",
-      "steps": [
-        {
-          "title": "Plan",
-          "text": "We discuss the story, interview participants, location and intended use. We prepare interview topics and a production plan."
-        },
-        {
-          "title": "Film",
-          "text": "We record the interview and supporting footage, keeping the setup as comfortable and unobtrusive as possible."
-        },
-        {
-          "title": "Edit & deliver",
-          "text": "We create the main testimonial film and the agreed shorter edits, with captions and formats for your website and social channels."
-        }
-      ],
-      "cta_h2": "Have someone worth <em>interviewing?</em>",
-      "cta_text": "Tell us who is on camera, where, and where the video will be used.",
-      "films": {
-        "eyebrow": "Interview work",
-        "h2": "Two cameras, clean sound, <em>real answers.</em>",
-        "note": "Clips from interviews we directed and filmed. The same setup works for founder stories, team profiles and expert videos."
-      }
+     "title": "Social media content",
+     "text": "Reels, Stories and other short-form edits created from the property shoot."
     }
-  ]
+   ],
+   "faq": [
+    {
+     "q": "Can you shoot both video and photography in one visit?",
+     "a": "Yes. We can plan both as part of the same production visit. The schedule depends on the size of the property and the number of deliverables."
+    },
+    {
+     "q": "Do you create vertical videos for Instagram and TikTok?",
+     "a": "Yes. We can frame and edit vertical versions specifically for mobile viewing, alongside horizontal versions for websites and other platforms."
+    },
+    {
+     "q": "Do you offer drone footage?",
+     "a": "Yes, where the location, airspace rules and required permissions allow it. We confirm feasibility before the shoot."
+    },
+    {
+     "q": "Which areas do you serve?",
+     "a": "We are based in Weehawken, New Jersey, and work across Hudson County, North Jersey, Manhattan, Brooklyn and Queens. We also travel for selected projects in Washington, DC and Northern Virginia."
+    }
+   ],
+   "index_line": "Listing videos, property photography, drone footage where permitted and agent introduction videos.",
+   "why_h2": "Show buyers what makes the property <em>stand out.</em>",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We review the property, access details, priorities and intended platforms. Then we prepare a shot list and schedule."
+    },
+    {
+     "title": "Film & photograph",
+     "text": "We capture the property with attention to its layout, natural light and defining details. Drone work is subject to airspace rules and permissions."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We edit and color-grade the video, process the photographs and export the agreed formats for listing platforms and social media."
+    }
+   ],
+   "cta_h2": "Have a property coming<br>to <em>market?</em>",
+   "cta_text": "Send us the location, listing details and your preferred shoot date."
+  },
+  {
+   "slug": "luxury-brand-video-production",
+   "short": "Luxury brands",
+   "name": "Luxury Brand Video Production",
+   "line": "Product films and photography for fine jewelry, watches, private aviation, yachts and other premium brands.",
+   "title": "Luxury Brand Video Production in NYC & NJ | Turtle House",
+   "desc": "Video production and photography for luxury brands, fine jewelry, watches, private aviation, yachts and high-end properties in New York and New Jersey.",
+   "h1": [
+    "Luxury brand",
+    "video production",
+    "and <em>photography.</em>"
+   ],
+   "lead": "Premium products and spaces deserve thoughtful production. Turtle House creates video and photography for fine jewelry, watches, private aviation, yachts and high-end properties, with careful lighting, considered compositions and attention to detail.",
+   "body": [
+    "Reflective materials, compact interiors and carefully designed spaces require more than simply pointing a camera and recording. We plan lighting, camera movement and compositions around the subject and the location.",
+    "We keep production focused and work with the client’s schedule and access requirements. If a project is private or not intended for our portfolio, we respect that. We will only share client work publicly with written approval."
+   ],
+   "img": "media/h3.jpg",
+   "strip": [
+    "media/r1.jpg",
+    "media/h4.jpg",
+    "media/r3.jpg"
+   ],
+   "deliv": [
+    {
+     "title": "Product films",
+     "text": "Close-up product videos and detail shots for jewelry, watches and premium collections."
+    },
+    {
+     "title": "Aviation & yacht videos",
+     "text": "Aircraft and yacht interiors, exterior details and footage for charter companies, operators and sales teams."
+    },
+    {
+     "title": "Luxury property films",
+     "text": "Video tours and photography for distinctive homes, residential developments and premium real estate."
+    },
+    {
+     "title": "Campaign photography",
+     "text": "Editorial-style images for websites, print materials and digital campaigns."
+    },
+    {
+     "title": "Event coverage",
+     "text": "Photography and video for product launches, private viewings, client events and brand gatherings."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can you film in our boutique outside business hours?",
+     "a": "Yes. When needed, we can arrange filming before or after opening hours, subject to the location’s schedule and access approval."
+    },
+    {
+     "q": "Can you film at Teterboro and other private aviation facilities?",
+     "a": "Aviation filming must be coordinated with the aircraft operator and the relevant airport or FBO. We can discuss the project and confirm access requirements before scheduling."
+    },
+    {
+     "q": "Will you share our project on your social media?",
+     "a": "Only with your written approval. If the project is confidential or should remain private, we will respect that."
+    },
+    {
+     "q": "Do you work with jewelry and watches?",
+     "a": "Yes. We can create product films and photography that focus on the materials, design and details of jewelry and watches."
+    }
+   ],
+   "index_line": "Product films, campaign photography and visual content for jewelry, watches, aviation, yachts and premium brands.",
+   "why_h2": "Careful production.<br>A <em>discreet</em> approach.",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We discuss the brand, audience, creative direction and intended use. We then prepare a shot list and production plan."
+    },
+    {
+     "title": "Film & photograph",
+     "text": "We work with your team to coordinate access, timing, lighting and any location-specific requirements."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We edit and color-grade the footage, retouch the selected photographs and prepare files for your website, campaigns and social channels."
+    }
+   ],
+   "cta_h2": "Have a brand project<br>in <em>mind?</em>",
+   "cta_text": "Tell us about the product, location and content you need. We’ll discuss the best way to approach the shoot."
+  },
+  {
+   "slug": "hotel-resort-video-production",
+   "short": "Hotels & resorts",
+   "name": "Hotel & Resort Video Production",
+   "line": "Hotel photography, property films, room features and social media content that show guests what a stay feels like.",
+   "title": "Hotel Video Production Company in NYC & NJ | Turtle House",
+   "desc": "Hotel and resort video production company in New York City and New Jersey. Property films, room photography and social content for hotels, including Le Méridien in Washington, DC.",
+   "h1": [
+    "Hotel video production",
+    "that brings the guest",
+    "experience to <em>life.</em>"
+   ],
+   "lead": "A hotel is more than a room. Guests want to see the atmosphere, the amenities and the details that make a stay worth booking. We create hotel and resort videos and photography that give potential guests a clear sense of the experience before they arrive.",
+   "body": [
+    "Hotel photography and video need to represent the property consistently across its website, booking channels and social media. We plan the shoot around the spaces, room categories and amenities you want to feature, so the final collection feels cohesive.",
+    "We also coordinate with your team on room access, housekeeping and guest activity to keep disruption to a minimum.",
+    "Recent hotel work includes short-form videos and photography for Le Méridien Washington, DC (The Madison) and Le Méridien Arlington, filmed on property with the hotel and marketing teams. From our base in Weehawken, NJ we work across Manhattan, Brooklyn, Hoboken and Jersey City."
+   ],
+   "img": "media/h1.jpg",
+   "strip": [
+    "media/r2.jpg",
+    "media/h3.jpg",
+    "media/r4.jpg"
+   ],
+   "deliv": [
+    {
+     "title": "Property film",
+     "text": "A main video for your website, marketing campaigns and relevant booking channels."
+    },
+    {
+     "title": "Room photography",
+     "text": "Consistent images of guest rooms and suites, including the details and amenities guests want to see."
+    },
+    {
+     "title": "Social media videos",
+     "text": "Short-form videos for Instagram Reels, Stories and other social platforms."
+    },
+    {
+     "title": "Food & beverage",
+     "text": "Photography and video for hotel restaurants, bars, room service and dining experiences."
+    },
+    {
+     "title": "Events & weddings",
+     "text": "Venue photography and video for event spaces, wedding venues and sales teams."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can you film while the hotel is open?",
+     "a": "Yes. We can coordinate with your team to schedule room and public-area filming around occupancy, housekeeping and guest activity. The exact schedule depends on the property and scope."
+    },
+    {
+     "q": "Can you provide content for booking platforms?",
+     "a": "We can prepare images and video in the formats and dimensions requested by your website and booking channels. Please share any platform specifications before the shoot."
+    },
+    {
+     "q": "Can you photograph rooms, restaurants and amenities in one visit?",
+     "a": "Often, yes. We plan the schedule around the number of spaces, room availability and the time needed for each setup."
+    }
+   ],
+   "index_line": "Property films, room photography, hospitality content and social media videos.",
+   "why_h2": "A production plan that works around your <em>property.</em>",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We discuss your property, audience, priorities and intended platforms. Then we prepare a shot list and schedule."
+    },
+    {
+     "title": "Film & photograph",
+     "text": "We work with your team to schedule rooms and shared spaces around availability, guest activity and the best available light."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We edit the videos and photographs and prepare the formats needed for your website, booking channels and social media."
+    }
+   ],
+   "cta_h2": "Planning a hotel or<br>resort <em>shoot?</em>",
+   "cta_text": "Tell us about your property, the content you need and your preferred dates."
+  },
+  {
+   "slug": "restaurant-food-video-photography",
+   "short": "Restaurants",
+   "name": "Restaurant Video & Food Photography",
+   "line": "Food photography, menu videos, restaurant Reels and interior photography for restaurants, bars and hospitality groups.",
+   "title": "Restaurant Videography & Food Photography in NYC & NJ | Turtle House",
+   "desc": "Restaurant videographer and food photographer for New York City and New Jersey restaurants: menu photography, restaurant Reels, interior photos and opening content.",
+   "h1": [
+    "Restaurant video",
+    "and food <em>photography.</em>"
+   ],
+   "lead": "People often discover a restaurant online before they visit. As a restaurant videography and food photography studio based in Weehawken, right across from Manhattan, we create menu photos and short-form videos that show the dishes, the space and the atmosphere—giving guests a better idea of what to expect.",
+   "body": [
+    "Food needs to look appealing while still looking like the dish a guest will receive. We pay attention to lighting, presentation and timing, and coordinate with the restaurant team so dishes can be photographed soon after they leave the kitchen.",
+    "We can also capture the interior, staff, preparation and atmosphere during the same shoot, creating a varied collection of content for your website and social channels.",
+    "We work with restaurants, bars and cafés across Manhattan, Brooklyn, Hoboken, Jersey City and the rest of Hudson County. A typical shoot covers signature dishes, drinks, the kitchen in action and the dining room, so one visit gives you menu images, website photos and a few weeks of Reels."
+   ],
+   "img": "media/f2.jpg",
+   "strip": [
+    "media/f6.jpg",
+    "media/f1.jpg",
+    "media/f5.jpg"
+   ],
+   "deliv": [
+    {
+     "title": "Menu photography",
+     "text": "Carefully lit images of dishes and drinks for menus, websites and delivery or booking platforms."
+    },
+    {
+     "title": "Restaurant Reels",
+     "text": "Short vertical videos featuring food preparation, signature dishes, drinks and the restaurant atmosphere."
+    },
+    {
+     "title": "Interior photography",
+     "text": "Images of dining rooms, bars, outdoor seating and the details that give a restaurant its character."
+    },
+    {
+     "title": "Menu launches & openings",
+     "text": "Photo and video content for new menus, seasonal updates, new locations and opening events."
+    },
+    {
+     "title": "Food & drink videos",
+     "text": "Close-up video of plating, preparation, pours and other details that bring the menu to life."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you work with restaurants in Manhattan and Brooklyn?",
+     "a": "Yes. We are based in Weehawken, NJ, a few minutes from Midtown, and regularly shoot in Manhattan, Brooklyn, Hoboken and Jersey City."
+    },
+    {
+     "q": "What does a restaurant videographer actually deliver?",
+     "a": "Usually a set of short vertical videos for Instagram and TikTok, a longer brand or opening video if needed, and edited photos of dishes, drinks and the interior. We agree on the list before the shoot."
+    },
+    {
+     "q": "How long does a restaurant shoot take?",
+     "a": "It depends on the number of dishes, the size of the location and the content required. We plan the schedule with your team in advance and work around service where possible."
+    },
+    {
+     "q": "Can you photograph our full menu?",
+     "a": "Yes. We can plan a menu photography session around the number of dishes and the way the images will be used."
+    },
+    {
+     "q": "Do you create Reels for Instagram?",
+     "a": "Yes. We produce short vertical videos for Instagram Reels and can prepare versions for other social platforms."
+    },
+    {
+     "q": "Can we use the photos on Google and reservation platforms?",
+     "a": "We can provide appropriately sized image files for your website, Google Business Profile and supported booking or reservation platforms. Please let us know which platforms you use."
+    }
+   ],
+   "index_line": "Menu photography, food videos, restaurant Reels and interior images.",
+   "why_h2": "Content that represents the food and the <em>space.</em>",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We review the menu, priority dishes, location and intended platforms. Then we prepare a shot list and schedule with your team."
+    },
+    {
+     "title": "Film & photograph",
+     "text": "We coordinate with the kitchen and front-of-house team to capture food, drinks and the restaurant space with as little disruption to service as possible."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We edit the videos and photographs and prepare the formats needed for your website, menus and social media."
+    }
+   ],
+   "cta_h2": "Let’s create content for<br>your <em>restaurant.</em>",
+   "cta_text": "Tell us about your location, menu and the kind of photos or videos you need."
+  },
+  {
+   "slug": "testimonial-video-production",
+   "short": "Client testimonials",
+   "name": "Client Testimonial Video Production",
+   "line": "Interview-led videos featuring real customers, homeowners and clients for remodelers, builders, designers and service businesses.",
+   "title": "Client Testimonial Video Production in NJ & NYC | Turtle House",
+   "desc": "Customer testimonial and client story videos for remodelers, builders, designers and service businesses in New Jersey and New York.",
+   "h1": [
+    "Client testimonial",
+    "videos that feel",
+    "<em>genuine.</em>"
+   ],
+   "lead": "A real customer can explain the value of your work in a way a sales pitch cannot. We produce interview-led testimonial videos that let clients share their experience in their own words, supported by footage of the finished project and the people behind it.",
+   "body": [
+    "Not everyone feels comfortable speaking on camera. We keep the setup relaxed, ask clear questions and give people time to explain their experience naturally. We do not need clients to memorize a script or deliver rehearsed lines.",
+    "The interview is supported by footage of the finished space, the work itself and the details that help viewers understand the project."
+   ],
+   "img": "media/films/hl-kitchen-2.jpg",
+   "strip": [
+    "media/films/hl-kitchen-1.jpg",
+    "media/films/hl-bathroom.jpg",
+    "media/b2.jpg"
+   ],
+   "deliv": [
+    {
+     "title": "Client interviews",
+     "text": "Professionally filmed interviews with clean audio, thoughtful lighting and a comfortable setup."
+    },
+    {
+     "title": "Project footage",
+     "text": "Supporting video of the finished work, materials, details and before-and-after results where available."
+    },
+    {
+     "title": "Full testimonial films",
+     "text": "Longer edits for your website, proposals and sales presentations."
+    },
+    {
+     "title": "Short-form edits",
+     "text": "Shorter versions for social media and digital advertising."
+    },
+    {
+     "title": "Captions",
+     "text": "On-screen captions to make videos easier to follow when viewers watch without sound."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you write a script for the client?",
+     "a": "We generally use interview questions and talking points rather than a word-for-word script. This helps clients speak naturally and in their own words."
+    },
+    {
+     "q": "Can you make short ads from a testimonial?",
+     "a": "Yes. We can create shorter edits for social media and digital advertising from the interview footage."
+    },
+    {
+     "q": "Do you film at the customer’s home or project location?",
+     "a": "Yes, when the location and participants are available. A finished home, renovation or completed project can provide useful visual context for the story."
+    }
+   ],
+   "index_line": "Customer interviews and testimonial films for remodelers, builders, designers and service businesses.",
+   "why_h2": "A comfortable interview makes a better <em>story.</em>",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We discuss the story, interview participants, location and intended use. We prepare interview topics and a production plan."
+    },
+    {
+     "title": "Film",
+     "text": "We record the interview and supporting footage, keeping the setup as comfortable and unobtrusive as possible."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We create the main testimonial film and the agreed shorter edits, with captions and formats for your website and social channels."
+    }
+   ],
+   "cta_h2": "Have a customer story<br>worth <em>sharing?</em>",
+   "cta_text": "Tell us about your business and the kind of testimonial video you need.",
+   "films": {
+    "eyebrow": "Client stories",
+    "h2": "Real homeowners, <em>in their own words.</em>",
+    "note": "Short clips from testimonial films we produced for Woodbridge Kitchen &amp; Bath. Each full film runs two to four minutes; these are the moments we cut for the web and social."
+   }
+  },
+  {
+   "slug": "interview-video-production",
+   "short": "Interview videos",
+   "name": "Interview Video Production",
+   "line": "Founder, team and customer interviews, lit and recorded properly.",
+   "title": "Interview Video Production in NYC, NJ & Washington DC | Turtle House",
+   "desc": "Interview video production for brands and businesses: founder stories, team profiles, expert explainers and customer interviews in New York, New Jersey and the Washington DC area.",
+   "h1": [
+    "Interview videos",
+    "that sound like",
+    "<em>people.</em>"
+   ],
+   "lead": "Two-camera interviews with clean sound, soft light and relaxed direction, so the person on camera sounds like themselves. We film founders, teams, experts and customers, then cut the full piece plus short clips for social.",
+   "body": [
+    "Most people freeze when a camera points at them. We set up quietly, start with easy questions and keep the conversation moving, so answers come out natural instead of rehearsed.",
+    "Every interview is filmed with two angles, lav and boom audio and supporting b-roll of the place and the work, so the final edit can be cut long for your website and short for Reels, Shorts and ads."
+   ],
+   "img": "media/films/hl-kitchen-3.jpg",
+   "strip": [
+    "media/films/hl-kitchen-2.jpg",
+    "media/films/hl-bathroom.jpg",
+    "media/b1.jpg"
+   ],
+   "deliv": [
+    {
+     "title": "Client interviews",
+     "text": "Professionally filmed interviews with clean audio, thoughtful lighting and a comfortable setup."
+    },
+    {
+     "title": "Project footage",
+     "text": "Supporting video of the finished work, materials, details and before-and-after results where available."
+    },
+    {
+     "title": "Full testimonial films",
+     "text": "Longer edits for your website, proposals and sales presentations."
+    },
+    {
+     "title": "Short-form edits",
+     "text": "Shorter versions for social media and digital advertising."
+    },
+    {
+     "title": "Captions",
+     "text": "On-screen captions to make videos easier to follow when viewers watch without sound."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you write a script for the client?",
+     "a": "We generally use interview questions and talking points rather than a word-for-word script. This helps clients speak naturally and in their own words."
+    },
+    {
+     "q": "Can you make short ads from a interview?",
+     "a": "Yes. We can create shorter edits for social media and digital advertising from the interview footage."
+    },
+    {
+     "q": "Do you film at the customer’s home or project location?",
+     "a": "Yes, when the location and participants are available. A finished home, renovation or completed project can provide useful visual context for the story."
+    }
+   ],
+   "index_line": "Founder, team, expert and customer interviews with two-camera setups and clean sound.",
+   "why_h2": "Good interviews are <em>directed,</em> not just recorded.",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "We discuss the story, interview participants, location and intended use. We prepare interview topics and a production plan."
+    },
+    {
+     "title": "Film",
+     "text": "We record the interview and supporting footage, keeping the setup as comfortable and unobtrusive as possible."
+    },
+    {
+     "title": "Edit & deliver",
+     "text": "We create the main testimonial film and the agreed shorter edits, with captions and formats for your website and social channels."
+    }
+   ],
+   "cta_h2": "Have someone worth <em>interviewing?</em>",
+   "cta_text": "Tell us who is on camera, where, and where the video will be used.",
+   "films": {
+    "eyebrow": "Interview work",
+    "h2": "Two cameras, clean sound, <em>real answers.</em>",
+    "note": "Clips from interviews we directed and filmed. The same setup works for founder stories, team profiles and expert videos."
+   }
+  }
+ ]
 }
