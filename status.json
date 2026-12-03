@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-02T20:47:35-0500",
+ "ts": "2026-12-02T21:47:38-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 19:46:00",
+  "last_claude_ok": "2026-12-02 21:02:05",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 7,
+  "errors_24h": 6,
   "poll_errors_24h": 34,
-  "last_line": "2026-12-02 19:46:52 bot started"
+  "last_line": "2026-12-02 21:02:05 claude -> Bu geceki gelişim işini yaptım. Yarın sabah sıra trick (ipucu) story'sinde ama elimizde fo"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-11-25",
    "blog": "2026-11-25",
    "manager": "2026-12-02",
-   "improve": "2026-12-01",
+   "improve": "2026-12-02",
    "gbp": "2026-11-26",
    "growth": "2026-12-01",
    "outreach": "2026-12-02"
