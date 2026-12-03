@@ -558,7 +558,7 @@ def remodel():
 
 <section class="sec"><div class="wrap"><p class="mono eyebrow">How we film it</p><div class="rm-head"><h2 class="h-l">What a shoot <em>actually looks like.</em></h2><p class="lead">Nothing complicated for you or your homeowners. Here is how it usually goes.</p></div>
 <div class="rm-prod">
-<div class="rv"><span class="mono">01 · Before</span><h3>We plan it with you</h3><p>We pick the projects and the homeowners together. They get a few easy questions ahead of time, and we collect any before photos or videos they took.</p></div>
+<div class="rv"><span class="mono">01 · Before</span><h3>You pick the project</h3><p>You choose a finished kitchen or bath and check that the homeowners are happy to be on camera. We set a day with them, send a few easy questions ahead of time and ask for any before photos or videos they have.</p></div>
 <div class="rv"><span class="mono">02 · Interview</span><h3>They just talk</h3><p>We set up in the finished room with two cameras and small clip-on mics. There is no script. We ask simple questions about the old space, the process and living there now, and let them answer in their own words.</p></div>
 <div class="rv"><span class="mono">03 · The space</span><h3>Then we film the room</h3><p>Slow camera moves through the kitchen or bath, close-ups of the hardware, faucets and countertops, the outside of the house from the drone, and photos, all during the same visit.</p></div>
 <div class="rv"><span class="mono">04 · Edit</span><h3>Story first, then the cuts</h3><p>We build the film around what the homeowners said, line up the before and after shots and add subtitles. You get a first cut for notes, then the 30-second version, the Reels and the photos.</p></div>
