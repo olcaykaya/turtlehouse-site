@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T00:49:44-0500",
+ "ts": "2026-12-03T01:58:58-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-02 21:02:05",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 6,
-  "poll_errors_24h": 34,
-  "last_line": "2026-12-02 21:02:05 claude -> Bu geceki gelişim işini yaptım. Yarın sabah sıra trick (ipucu) story'sinde ama elimizde fo"
+  "poll_errors_24h": 33,
+  "last_line": "2026-12-03 01:58:47 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 2
  },
- "disk_free_gb": 37.3
+ "disk_free_gb": 37.0
 }
