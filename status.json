@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T17:41:27-0500",
+ "ts": "2026-12-03T18:32:45-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-03 14:00:41",
+  "last_claude_ok": "2026-12-03 18:08:48",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 24,
-  "last_line": "2026-12-03 17:15:19 job tools/edits_check.py 0"
+  "poll_errors_24h": 26,
+  "last_line": "2026-12-03 18:32:45 bot started"
  },
  "jobs": {
   "company": {
@@ -25,7 +25,7 @@
    "done": "2026-49"
   },
   "scout": {
-   "done": "2026-12-02"
+   "done": "2026-12-03"
   },
   "weekly": {
    "done": "2026-48"
@@ -39,7 +39,7 @@
   "followers": 964,
   "posts": 188,
   "last_post": "2026-10-23T23:39:41+0000",
-  "stories_live": 1
+  "stories_live": 0
  },
  "disk_free_gb": 25.4
 }
