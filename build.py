@@ -490,15 +490,18 @@ def seo_files():
 
 
 # ---- Remodeling showcase (Woodbridge Kitchen & Bath work) ----
-RM_STORIES = [  # (file stem, title, caption, youtube url or "")
-    ("2girls-sibling-kitchenrenovation", "Two sisters on the kitchen they grew up in", "Kitchen renovation · Woodbridge, VA", ""),
-    ("couple-kitchen-renovation", "A townhouse kitchen that was falling apart", "Townhouse kitchen · Woodbridge, VA", ""),
-    ("kitchen-renovation-prof-likeit", "Robert Bellamy, Realtor, on his own kitchen", "Kitchen renovation · Northern Virginia", ""),
-    ("Bathroom-WoodbridgeKB", "A bathroom, finally done right", "Bathroom remodel · Woodbridge, VA", ""),
-    ("September-IsacKitchen", "Opening up the kitchen", "Kitchen renovation · Woodbridge, VA", ""),
+RM_YT = "https://www.youtube.com/@TurtleHouseVideo"
+RM_STORIES = [  # (file stem, title, caption, full film on YouTube)
+    ("2girls-sibling-kitchenrenovation", "Two sisters finally redo the family kitchen", "Kitchen · Woodbridge, VA", "https://www.youtube.com/watch?v=OJefEBXxeWw"),
+    ("couple-kitchen-renovation", "They moved in, and the kitchen started falling apart", "Townhouse kitchen · Woodbridge, VA", "https://www.youtube.com/watch?v=U7SzBdpYfFo"),
+    ("kitchen-renovation-prof-likeit", "“The missing piece of the puzzle”", "Robert Bellamy, Realtor · his own kitchen", "https://www.youtube.com/watch?v=eDNWgnsIdcA"),
+    ("Bathroom-WoodbridgeKB", "Leaks, a 40-year-old house, and a bathroom that was overdue", "Bathroom · Woodbridge, VA", "https://www.youtube.com/watch?v=UgRPKRCbSbk"),
 ]
-RM_DESIGNER = [("websitebathroom-designer", "From an old rusty tub to a custom shower", "Designer walkthrough · bathroom remodel", "")]
-RM_REELS = [("Transformation","Before → after in 8 seconds"),("WB-reels","Homeowner reaction"),("KitchenStory-export","Kitchen story"),("WB-reels-2","In their words"),("KitchenReels-1","Full walkthrough")]
+RM_DESIGNER = [
+    ("September-IsacKitchen", "Why the wall between the kitchen and living room came down", "Kitchen designer · Woodbridge, VA", ""),
+    ("websitebathroom-designer", "Old rusty tub out, freestanding tub and custom shower in", "Designer · bathroom remodel", ""),
+]
+RM_REELS = [("Transformation","Before → after"),("WB-reels","Homeowner reaction"),("KitchenStory-export","Kitchen story"),("WB-reels-2","Sisters’ kitchen"),("KitchenReels-1","Kitchen walkthrough")]
 RM_PHOTOS = [f"wb-{i:02d}" for i in range(1,19)]
 RM_HERO = ["wb-14","wb-08","wb-02","wb-05","wb-10"]
 RM_FAQ = [
@@ -513,14 +516,14 @@ def remodel():
     p = ""; path = "/remodeling.html"; M = p + "media/remodel/"
     def card(stem, title, cap, yt, big=False):
         y = f' data-yt="{esc(yt)}"' if yt else ""
-        return f'''<button class="rm-card rv{' big' if big else ''}" data-video="{M}films/{stem}.mp4" data-title="{esc(title)}"{y}><span class="rm-frame"><img src="{M}posters/{stem}.jpg" alt="{esc(title)}" loading="lazy"><span class="rm-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="rm-dur mono">0:30</span></span><span class="rm-meta"><span class="mono">{esc(cap)}</span><b>{esc(title)}</b></span></button>'''
-    stories = card(*RM_STORIES[0], big=True) + "".join(card(*x) for x in RM_STORIES[1:])
-    designer = "".join(card(*x, big=True) for x in RM_DESIGNER)
+        return f'''<button class="rm-card rv{' big' if big else ''}" data-video="{M}films/{stem}.mp4" data-title="{esc(title)}"{y}><span class="rm-frame"><img src="{M}posters/{stem}.jpg" alt="{esc(title)}" loading="lazy"><span class="rm-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="rm-dur mono">0:30</span></span><span class="rm-meta"><span class="mono">{esc(cap)}</span><b>{esc(title)}</b>{'<span class="rm-ytl mono">Full film on YouTube ↗</span>' if yt else ''}</span></button>'''
+    stories = "".join(card(*x) for x in RM_STORIES)
+    designer = "".join(card(*x) for x in RM_DESIGNER)
     reels = "".join(f'<figure class="rm-reel rv"><div class="rm-phone"><video data-src="{M}reels/{s}.mp4" poster="{M}posters/reel-{s}.jpg" muted loop playsinline preload="none" aria-label="{esc(t)}"></video><button class="rm-snd mono" aria-label="Sound on">Sound off</button></div><figcaption class="mono">{esc(t)}</figcaption></figure>' for s,t in RM_REELS)
     photos = "".join(f'<figure><img src="{M}photos/{f}.jpg" alt="Kitchen and bath remodel photography, Woodbridge VA" loading="lazy" width="960" height="540"></figure>' for f in RM_PHOTOS)
     hero = "".join(f'<img src="{M}photos/{f}.jpg" alt="" {"" if i==0 else "loading=\"lazy\""} style="--i:{i}">' for i,f in enumerate(RM_HERO))
     ba = "".join(f'''<div class="rm-ba rv" style="--pos:50%"><img src="{M}ba/{k}-after.jpg" alt="Kitchen after remodel" loading="lazy"><div class="rm-ba-b"><img src="{M}ba/{k}-before.jpg" alt="Kitchen before remodel" loading="lazy"></div><span class="rm-ba-l mono">Before</span><span class="rm-ba-r mono">After</span><i class="rm-ba-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div>''' for k in ("k1","k2"))
-    deliver = [("01","Full film","The complete story for YouTube and your website. Homeowners, the team, the finished space."),
+    deliver = [("01","Full film","The whole story, usually 2 to 4 minutes, for YouTube and your website."),
                ("02","30-second cut","The short version for ads, email campaigns and your homepage."),
                ("03","Reels","Vertical cuts for Instagram, TikTok and Facebook: reactions, reveals, before → after."),
                ("04","Photos","Edited stills of the finished kitchen or bath for your portfolio, Houzz and Google.")]
@@ -530,32 +533,36 @@ def remodel():
     desc = "Testimonial videos, designer walkthroughs, Reels and photos for kitchen and bath remodelers in Washington DC, Northern Virginia, Maryland, New Jersey and NYC."
     s = head(p, title, desc, path, [ORG, faq_schema(RM_FAQ), crumbs_schema([("Home","/"),("Remodeling videos",path)])] + vids) + nav(p) + f'''
 <section class="rm-hero"><div class="rm-hero-bg" aria-hidden="true">{hero}</div><div class="wrap">
-<p class="mono rm-tag"><span class="rec"></span>Kitchen &amp; bath remodeling · DC · Virginia · NJ · NYC</p>
-<h1 class="h-xl"><span class="ln"><span>Your best sales pitch</span></span><span class="ln"><span>is a <em>happy homeowner.</em></span></span></h1>
-<p class="lead">We film the people who live in your remodels, the designers who planned them, and the finished space. One shoot day gives you a full film, a 30-second cut, Reels and photos.</p>
+<p class="mono rm-tag"><span class="rec"></span>Kitchen &amp; bath remodeling videos</p>
+<h1 class="h-xl"><span class="ln"><span>Let your homeowners</span></span><span class="ln"><span>do <em>the talking.</em></span></span></h1>
+<p class="lead">We film your clients in their finished kitchens and bathrooms, the designer who planned the work, and the space itself. From the same day you get a full film for YouTube, a short cut, Reels and photos.</p>
 <div class="cta-row"><a class="btn" href="#stories">Watch the stories {ARR}</a><a class="btn ghost light" href="contact.html">Book a shoot</a></div></div>
 <p class="rm-scroll mono" aria-hidden="true">Scroll</p></section>
 
-<section class="sec" id="stories"><div class="wrap"><p class="mono eyebrow">Homeowner stories</p><div class="rm-head"><h2 class="h-l">Real clients, <em>in their own words.</em></h2><p class="lead">30-second cuts from interviews we filmed for Woodbridge Kitchen &amp; Bath in Virginia. Tap to watch with sound.</p></div>
+<section class="sec" id="stories"><div class="wrap"><p class="mono eyebrow">Homeowner stories</p><div class="rm-head"><h2 class="h-l">Homeowners, <em>in their own words.</em></h2><p class="lead">Short cuts from films we made for Woodbridge Kitchen &amp; Bath in Northern Virginia. Turn the sound on. The full versions, 2 to 4 minutes each, are on our <a href="{RM_YT}" rel="noopener" target="_blank" style="text-decoration:underline">YouTube channel</a>.</p></div>
 <div class="rm-grid">{stories}</div></div></section>
 
-<section class="sec rm-night"><div class="wrap"><p class="mono eyebrow">Before / after</p><div class="rm-head"><h2 class="h-l">Drag the line.</h2><p class="lead">Same angle, same kitchen. Before → after reveals are the moment people stop scrolling for.</p></div>
+<section class="sec rm-night"><div class="wrap"><p class="mono eyebrow">Before / after</p><div class="rm-head"><h2 class="h-l">Drag the line.</h2><p class="lead">Same kitchen, same angle. The homeowners sent us their before footage and we matched the shots after the remodel.</p></div>
 <div class="rm-bas">{ba}</div></div></section>
 
-<section class="sec"><div class="wrap"><p class="mono eyebrow">Designer walkthrough</p><div class="rm-head"><h2 class="h-l">Let the designer <em>explain the work.</em></h2><p class="lead">A homeowner tells people how it felt. A designer shows them why it was done this way: the layout, the materials, the details. Together they answer most of the questions a new client has before the first call.</p></div>
-<div class="rm-grid one">{designer}</div></div></section>
+<section class="sec"><div class="wrap"><p class="mono eyebrow">Designer walkthrough</p><div class="rm-head"><h2 class="h-l">The designer <em>walks you through it.</em></h2><p class="lead">Homeowners talk about how it feels to live there now. The designer explains what was changed and why: taking out a wall, the tub, the shower, the countertops. People who are planning their own remodel watch these closely.</p></div>
+<div class="rm-grid">{designer}</div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Reels</p><div class="rm-head"><h2 class="h-l">Made for <em>the feed.</em></h2><p class="lead">Vertical cuts from the same shoot, ready for Instagram, TikTok and Facebook.</p></div></div>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Reels</p><div class="rm-head"><h2 class="h-l">Reels from <em>the same shoot.</em></h2><p class="lead">Reactions, quick reveals and short stories, cut vertically for Instagram, TikTok and Facebook.</p></div></div>
 <div class="rm-reels">{reels}</div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Photography</p><div class="rm-head"><h2 class="h-l">And the photos, <em>too.</em></h2><p class="lead">Stills of the finished space for your portfolio, Houzz, Google Business Profile and proposals.</p></div></div>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Photography</p><div class="rm-head"><h2 class="h-l">Photos, <em>too.</em></h2><p class="lead">We photograph the finished space during the same visit, for your website, Houzz, Google and proposals.</p></div></div>
 <div class="masonry rm-photos" data-group="remodel">{photos}</div></section>
 
-<section class="sec rm-night"><div class="wrap"><p class="mono eyebrow">What you get</p><h2 class="h-l">One shoot day. <em>Four deliverables.</em></h2><div class="rm-ds">{dl}</div></div></section>
+<section class="sec rm-night"><div class="wrap"><p class="mono eyebrow">What you get</p><h2 class="h-l">One visit, <em>four things you can use.</em></h2><div class="rm-ds">{dl}</div></div></section>
 
-<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">For remodelers</p></div><div class="prose rv"><h2 class="h-l">Built for kitchen &amp; bath <em>companies.</em></h2>
-<p>Most remodeling clients spend weeks looking at portfolios and reviews before they call anyone. A short video of a real homeowner, in their finished kitchen, explaining why they chose you, does more than another gallery of photos.</p>
-<p>We work with kitchen and bath remodelers, design-build firms, cabinet showrooms and contractors in Washington DC, Northern Virginia and Maryland, and in New Jersey and New York City. We plan the interviews, handle the filming and editing, and deliver every format you need for your website, YouTube, ads and social media.</p></div></div></section>
+<section class="sec"><div class="wrap"><p class="mono eyebrow">How we film it</p><div class="rm-head"><h2 class="h-l">What a shoot <em>actually looks like.</em></h2><p class="lead">Nothing complicated for you or your homeowners. Here is how it usually goes.</p></div>
+<div class="rm-prod">
+<div class="rv"><span class="mono">01 · Before</span><h3>We plan it with you</h3><p>We pick the projects and the homeowners together. They get a few easy questions ahead of time, and we collect any before photos or videos they took.</p></div>
+<div class="rv"><span class="mono">02 · Interview</span><h3>They just talk</h3><p>We set up in the finished room with two cameras and small clip-on mics. There is no script. We ask simple questions about the old space, the process and living there now, and let them answer in their own words.</p></div>
+<div class="rv"><span class="mono">03 · The space</span><h3>Then we film the room</h3><p>Slow camera moves through the kitchen or bath, close-ups of the hardware, faucets and countertops, the outside of the house from the drone, and photos, all during the same visit.</p></div>
+<div class="rv"><span class="mono">04 · Edit</span><h3>Story first, then the cuts</h3><p>We build the film around what the homeowners said, line up the before and after shots and add subtitles. You get a first cut for notes, then the 30-second version, the Reels and the photos.</p></div>
+</div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">FAQ</p>{faq_html(RM_FAQ)}</div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Related</p><div class="related"><a href="services/testimonial-video-production.html">Testimonial video production</a><a href="services/interview-video-production.html">Interview videos</a><a href="services/real-estate-video-photography.html">Real estate video</a><a href="areas/washington-dc.html">Washington DC</a><a href="areas/new-jersey.html">New Jersey</a><a href="areas/new-york-city.html">New York City</a></div></div></section>
