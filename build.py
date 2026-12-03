@@ -501,7 +501,7 @@ RM_DESIGNER = [
     ("September-IsacKitchen", "Why the wall between the kitchen and living room came down", "Kitchen designer · Woodbridge, VA", ""),
     ("websitebathroom-designer", "Old rusty tub out, freestanding tub and custom shower in", "Designer · bathroom remodel", ""),
 ]
-RM_REELS = [("Transformation","Before → after"),("WB-reels","Homeowner reaction"),("KitchenStory-export","Kitchen story"),("WB-reels-2","Sisters’ kitchen"),("KitchenReels-1","Kitchen walkthrough")]
+RM_REELS = [("remodel/reels/WB-reels.mp4","remodel/posters/reel-WB-reels.jpg","Homeowner reaction"),("remodel/reels/KitchenStory-export.mp4","remodel/posters/reel-KitchenStory-export.jpg","Kitchen story"),("reels/reel-showroom.mp4","reels/reel-showroom.jpg","Inside the design center"),("remodel/reels/KitchenReels-1.mp4","remodel/posters/reel-KitchenReels-1.jpg","Kitchen walkthrough")]
 RM_PHOTOS = [f"wb-{i:02d}" for i in range(1,19)]
 RM_HERO = ["wb-14","wb-08","wb-02","wb-05","wb-10"]
 RM_FAQ = [
@@ -519,7 +519,7 @@ def remodel():
         return f'''<button class="rm-card rv{' big' if big else ''}" data-video="{M}films/{stem}.mp4" data-title="{esc(title)}"{y}><span class="rm-frame"><img src="{M}posters/{stem}.jpg" alt="{esc(title)}" loading="lazy"><span class="rm-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="rm-dur mono">0:30</span></span><span class="rm-meta"><span class="mono">{esc(cap)}</span><b>{esc(title)}</b>{'<span class="rm-ytl mono">Full film on YouTube ↗</span>' if yt else ''}</span></button>'''
     stories = "".join(card(*x) for x in RM_STORIES)
     designer = "".join(card(*x) for x in RM_DESIGNER)
-    reels = "".join(f'<figure class="rm-reel rv"><div class="rm-phone"><video data-src="{M}reels/{s}.mp4" poster="{M}posters/reel-{s}.jpg" muted loop playsinline preload="none" aria-label="{esc(t)}"></video><button class="rm-snd mono" aria-label="Sound on">Sound off</button></div><figcaption class="mono">{esc(t)}</figcaption></figure>' for s,t in RM_REELS)
+    reels = "".join(f'<figure class="rm-reel rv"><div class="rm-phone"><video data-src="{p}media/{s}" poster="{p}media/{po}" muted loop playsinline preload="none" aria-label="{esc(t)}"></video><button class="rm-snd mono" aria-label="Sound on">Sound off</button></div><figcaption class="mono">{esc(t)}</figcaption></figure>' for s,po,t in RM_REELS)
     photos = "".join(f'<figure><img src="{M}photos/{f}.jpg" alt="Kitchen and bath remodel photography, Woodbridge VA" loading="lazy" width="960" height="540"></figure>' for f in RM_PHOTOS)
     hero = "".join(f'<img src="{M}photos/{f}.jpg" alt="" {"" if i==0 else "loading=\"lazy\""} style="--i:{i}">' for i,f in enumerate(RM_HERO))
     ba = "".join(f'''<div class="rm-ba rv" style="--pos:50%"><img src="{M}ba/{k}-after.jpg" alt="Kitchen after remodel" loading="lazy"><div class="rm-ba-b"><img src="{M}ba/{k}-before.jpg" alt="Kitchen before remodel" loading="lazy"></div><span class="rm-ba-l mono">Before</span><span class="rm-ba-r mono">After</span><i class="rm-ba-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div>''' for k in ("k1","k2"))
