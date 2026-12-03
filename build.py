@@ -485,6 +485,7 @@ def seo_files():
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{BASE}{u}</loc></url>" for u in urls)+"</urlset>")
     write("_redirects", "\n".join(["/post/:slug  /blog/:slug  301", "/blog-1  /blog/  301", "/portfolio  /work  301", "/works  /work  301", "/our-work  /work  301",
         "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n")
+    write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {BASE}/sitemap.xml\n")
     return len(urls)
 
