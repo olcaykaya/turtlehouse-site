@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T09:37:46-0500",
+ "ts": "2026-12-03T10:38:16-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-03 08:20:12",
+  "last_claude_ok": "2026-12-03 10:18:51",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 3,
-  "poll_errors_24h": 34,
-  "last_line": "2026-12-03 09:37:36 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "errors_24h": 0,
+  "poll_errors_24h": 33,
+  "last_line": "2026-12-03 10:18:51 claude -> Bu haftanın Google Business Profile taslakları `agent/reports/2026-12-03-gbp.md` dosyasınd"
  },
  "jobs": {
   "company": {
@@ -17,7 +17,7 @@
    "blog": "2026-11-25",
    "manager": "2026-12-02",
    "improve": "2026-12-02",
-   "gbp": "2026-11-26",
+   "gbp": "2026-12-03",
    "growth": "2026-12-01",
    "outreach": "2026-12-02"
   },
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 2
  },
- "disk_free_gb": 36.7
+ "disk_free_gb": 36.6
 }
