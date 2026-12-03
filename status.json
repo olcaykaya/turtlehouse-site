@@ -1,21 +1,21 @@
 {
- "ts": "2026-12-02T18:34:13-0500",
+ "ts": "2026-12-02T19:34:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 18:03:36",
+  "last_claude_ok": "2026-12-02 19:08:20",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 8,
+  "errors_24h": 7,
   "poll_errors_24h": 34,
-  "last_line": "2026-12-02 18:13:57 job tools/ig_spy2.py 0"
+  "last_line": "2026-12-02 19:08:20 claude -> Bugünkü blog yazısı denetimden geçti ve sitede yayında: https://turtlehouseproductions.com"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-02",
    "email-pm": "2026-12-02",
-   "site": "2026-11-30",
-   "blog": "2026-11-30",
-   "manager": "2026-12-01",
+   "site": "2026-11-25",
+   "blog": "2026-11-25",
+   "manager": "2026-12-02",
    "improve": "2026-12-01",
    "gbp": "2026-11-26",
    "growth": "2026-12-01"
@@ -40,5 +40,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 2
  },
- "disk_free_gb": 16.3
+ "disk_free_gb": 16.0
 }
