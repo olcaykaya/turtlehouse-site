@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T05:31:05-0500",
+ "ts": "2026-12-03T06:32:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-02 21:02:05",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 6,
-  "poll_errors_24h": 32,
-  "last_line": "2026-12-03 05:30:54 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "poll_errors_24h": 33,
+  "last_line": "2026-12-03 06:32:19 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -36,10 +36,7 @@
   }
  },
  "instagram": {
-  "followers": 964,
-  "posts": 188,
-  "last_post": "2026-10-23T23:39:41+0000",
-  "stories_live": 2
+  "error": "timeout('The read operation timed out')"
  },
- "disk_free_gb": 37.1
+ "disk_free_gb": 37.0
 }
