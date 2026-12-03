@@ -499,8 +499,8 @@ RM_STORIES = [  # (file stem, title, caption, full film on YouTube)
     ("Bathroom-WoodbridgeKB", "Leaks, a 40-year-old house, and a bathroom that was overdue", "Bathroom · Woodbridge, VA", "https://www.youtube.com/watch?v=UgRPKRCbSbk"),
 ]
 RM_DESIGNER = [
-    ("September-IsacKitchen", "Why the wall between the kitchen and living room came down", "Kitchen designer · Woodbridge, VA", ""),
-    ("websitebathroom-designer", "Old rusty tub out, freestanding tub and custom shower in", "Designer · bathroom remodel", ""),
+    ("September-IsacKitchen", "Why the wall between the kitchen and living room came down", "Isaac Dilmac, Woodbridge Kitchen & Bath · kitchen", ""),
+    ("websitebathroom-designer", "Old rusty tub out, freestanding tub and custom shower in", "Isaac Dilmac, Woodbridge Kitchen & Bath · bathroom", ""),
 ]
 RM_REELS = [("remodel/reels/WB-reels.mp4","remodel/posters/reel-WB-reels.jpg","Homeowner reaction"),("remodel/reels/KitchenStory-export.mp4","remodel/posters/reel-KitchenStory-export.jpg","Kitchen story"),("reels/reel-showroom.mp4","reels/reel-showroom.jpg","Inside the design center"),("remodel/reels/KitchenReels-1.mp4","remodel/posters/reel-KitchenReels-1.jpg","Kitchen walkthrough")]
 RM_PHOTOS = [f"wb-{i:02d}" for i in range(1,19)]
