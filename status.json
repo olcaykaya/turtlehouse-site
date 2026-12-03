@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-03T07:33:28-0500",
+ "ts": "2026-12-03T08:34:14-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 21:02:05",
+  "last_claude_ok": "2026-12-03 08:20:12",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 6,
+  "errors_24h": 5,
   "poll_errors_24h": 34,
-  "last_line": "2026-12-03 07:33:18 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-03 08:34:04 poll error ConnectionResetError(54, 'Connection reset by peer')"
  },
  "jobs": {
   "company": {
-   "email-am": "2026-12-02",
+   "email-am": "2026-12-03",
    "email-pm": "2026-12-02",
    "site": "2026-11-25",
    "blog": "2026-11-25",
@@ -31,8 +31,8 @@
    "done": "2026-48"
   },
   "mail": {
-   "last_uid": 1278,
-   "checked": "2026-12-02T14:00"
+   "last_uid": 1279,
+   "checked": "2026-12-03T08:05"
   }
  },
  "instagram": {
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 2
  },
- "disk_free_gb": 37.1
+ "disk_free_gb": 37.0
 }
