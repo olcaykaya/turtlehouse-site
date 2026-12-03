@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T11:38:56-0500",
+ "ts": "2026-12-03T12:38:59-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-03 10:18:51",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 33,
-  "last_line": "2026-12-03 10:18:51 claude -> Bu haftanın Google Business Profile taslakları `agent/reports/2026-12-03-gbp.md` dosyasınd"
+  "poll_errors_24h": 24,
+  "last_line": "2026-12-03 11:59:59 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 2
  },
- "disk_free_gb": 39.6
+ "disk_free_gb": 37.6
 }
