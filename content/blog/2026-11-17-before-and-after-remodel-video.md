@@ -105,3 +105,6 @@ Yes. Just match the angle and height, and shoot the phone video horizontally and
 Right after the final clean, before the homeowner moves things back in. Daylight with the kitchen lights on usually looks most natural.
 
 <!-- sources: https://www.joist.com/blog/before-after-photo-tips-for-contractors/ ; https://garrettdigital.pages.dev/blog/before-and-after-photos-contractors ; https://remodelersadvantage.com/picture-remodeling-project-photos/ ; https://www.bobvila.com/diy/renovation-photos/ ; https://www.shiftflow.app/playbook/are-before-and-after-photos-good-for-contractor-social-media -->
+
+
+**See real examples:** homeowner stories, designer walkthroughs and before/after reveals we filmed for a kitchen and bath company in Virginia are on our [remodeling videos page](/remodeling.html).

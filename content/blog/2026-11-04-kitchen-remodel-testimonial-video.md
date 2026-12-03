@@ -131,3 +131,6 @@ https://hookagency.com/blog/contractor-content-marketing-guide/ (window light, s
 Gaps in top results that this post fills: before footage on demo day, B-roll shot list, sound/echo in new kitchens, release details, multi-format cutdowns, clients who refuse camera.
 Reddit/forum search returned no relevant threads; common objections taken from contractor-marketing sources above.
 -->
+
+
+**See real examples:** homeowner stories, designer walkthroughs and before/after reveals we filmed for a kitchen and bath company in Virginia are on our [remodeling videos page](/remodeling.html).
