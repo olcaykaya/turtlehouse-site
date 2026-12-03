@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-02T19:44:36-0500",
+ "ts": "2026-12-02T19:46:52-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-02 19:08:20",
+  "last_claude_ok": "2026-12-02 19:46:00",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 7,
   "poll_errors_24h": 34,
-  "last_line": "2026-12-02 19:44:36 claude <- [Müşteri avcısı] agent/roles/outreach.md dosyasını oku ve uygula. Cevabın = Olcay'a gidece"
+  "last_line": "2026-12-02 19:46:52 bot started"
  },
  "jobs": {
   "company": {
