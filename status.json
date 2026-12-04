@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-04T07:35:13-0500",
+ "ts": "2026-12-04T08:36:03-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-03 21:01:30",
+  "last_claude_ok": "2026-12-04 08:32:20",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 10,
-  "last_line": "2026-12-03 21:01:30 claude -> Bu geceki iyileştirme bitti ve test edildi. Rapor `agent/reports/2026-12-03-improve.md` do"
+  "poll_errors_24h": 8,
+  "last_line": "2026-12-04 08:32:20 claude -> Günaydın 🐢  Bugün tek bir story var: emlakçılara yönelik kaydedilecek bir ipucu, \"Listing "
  },
  "jobs": {
   "company": {
-   "email-am": "2026-12-03",
+   "email-am": "2026-12-04",
    "email-pm": "2026-12-03",
    "site": "2026-11-25",
    "blog": "2026-12-03",
