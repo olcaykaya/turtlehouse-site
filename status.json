@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T18:32:45-0500",
+ "ts": "2026-12-03T19:33:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-03 18:08:48",
+  "last_claude_ok": "2026-12-03 19:00:53",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 26,
-  "last_line": "2026-12-03 18:32:45 bot started"
+  "last_line": "2026-12-03 19:30:06 job tools/reel_rebuild_all.py 0"
  },
  "jobs": {
   "company": {
@@ -15,7 +15,7 @@
    "email-pm": "2026-12-03",
    "site": "2026-11-25",
    "blog": "2026-11-25",
-   "manager": "2026-12-02",
+   "manager": "2026-12-03",
    "improve": "2026-12-02",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 25.4
+ "disk_free_gb": 23.1
 }
