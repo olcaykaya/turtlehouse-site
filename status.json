@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T20:28:27-0500",
+ "ts": "2026-12-03T21:28:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-03 19:00:53",
+  "last_claude_ok": "2026-12-03 21:01:30",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 26,
-  "last_line": "2026-12-03 20:28:27 claude <- [blog — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/blog.md oku ve ad"
+  "last_line": "2026-12-03 21:01:30 claude -> Bu geceki iyileştirme bitti ve test edildi. Rapor `agent/reports/2026-12-03-improve.md` do"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-11-25",
    "blog": "2026-12-03",
    "manager": "2026-12-03",
-   "improve": "2026-12-02",
+   "improve": "2026-12-03",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
    "outreach": "2026-12-02"
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 23.5
+ "disk_free_gb": 20.0
 }
