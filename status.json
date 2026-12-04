@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-04T17:41:50-0500",
+ "ts": "2026-12-04T18:41:57-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-04 14:01:01",
+  "last_claude_ok": "2026-12-04 18:02:19",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 2,
-  "last_line": "2026-12-04 14:01:01 claude -> 14:00 e-posta turu tamamlandı, rapor `agent/reports/2026-12-04-email.md` dosyasına eklendi"
+  "poll_errors_24h": 0,
+  "last_line": "2026-12-04 18:02:19 claude -> Akşam raporu `agent/reports/2026-12-04-scout.md` dosyasında. Olcay'a mesaj atmadım. Raporu"
  },
  "jobs": {
   "company": {
@@ -26,7 +26,7 @@
    "done": "2026-49"
   },
   "scout": {
-   "done": "2026-12-03"
+   "done": "2026-12-04"
   },
   "weekly": {
    "done": "2026-48"
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 1
  },
- "disk_free_gb": 11.9
+ "disk_free_gb": 12.8
 }
