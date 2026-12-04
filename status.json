@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-04T01:31:11-0500",
+ "ts": "2026-12-04T02:31:52-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-03 21:01:30",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 26,
+  "poll_errors_24h": 24,
   "last_line": "2026-12-03 21:01:30 claude -> Bu geceki iyileştirme bitti ve test edildi. Rapor `agent/reports/2026-12-03-improve.md` do"
  },
  "jobs": {
@@ -41,5 +41,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 19.0
+ "disk_free_gb": 18.9
 }
