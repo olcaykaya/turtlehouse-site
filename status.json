@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-04T08:36:03-0500",
+ "ts": "2026-12-04T09:36:36-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-04 08:32:20",
+  "last_claude_ok": "2026-12-04 09:01:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 8,
-  "last_line": "2026-12-04 08:32:20 claude -> Günaydın 🐢  Bugün tek bir story var: emlakçılara yönelik kaydedilecek bir ipucu, \"Listing "
+  "poll_errors_24h": 6,
+  "last_line": "2026-12-04 09:01:09 claude -> Kanka bu cuma için reel hazır: Woodbridge BTS vs final (12 sn, dikey). 12-02'deki mutfak r"
  },
  "jobs": {
   "company": {
@@ -19,7 +19,8 @@
    "improve": "2026-12-03",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
-   "outreach": "2026-12-02"
+   "outreach": "2026-12-02",
+   "ig-post": "2026-12-04"
   },
   "trend": {
    "done": "2026-49"
