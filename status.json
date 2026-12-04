@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-04T11:37:55-0500",
+ "ts": "2026-12-04T12:38:41-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-04 09:01:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 3,
+  "poll_errors_24h": 2,
   "last_line": "2026-12-04 09:01:09 claude -> Kanka bu cuma için reel hazır: Woodbridge BTS vs final (12 sn, dikey). 12-02'deki mutfak r"
  },
  "jobs": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 18.7
+ "disk_free_gb": 13.4
 }
