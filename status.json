@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-05T17:20:06-0500",
+ "ts": "2026-12-05T18:52:08-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-05 14:16:38",
+  "last_claude_ok": "2026-12-05 18:52:07",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 37,
-  "last_line": "2026-12-05 17:19:55 poll error timeout('The read operation timed out')"
+  "poll_errors_24h": 41,
+  "last_line": "2026-12-05 18:52:07 claude -> Bugünün tarama raporu hazır: `agent/reports/2026-12-05-scout.md`. Olcay'a mesaj atmadım.  "
  },
  "jobs": {
   "company": {
@@ -26,7 +26,7 @@
    "done": "2026-49"
   },
   "scout": {
-   "done": "2026-12-04"
+   "done": "2026-12-05"
   },
   "weekly": {
    "done": "2026-48"
