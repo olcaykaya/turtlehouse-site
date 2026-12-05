@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-04T20:43:11-0500",
+ "ts": "2026-12-04T21:43:43-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-04 19:01:03",
+  "last_claude_ok": "2026-12-04 21:00:43",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 0,
-  "last_line": "2026-12-04 19:01:03 claude -> 🐢 Bugün: • Story: ipucu story'si (emlak videosu için çekim kuralları) gitti, 31 kişi gördü"
+  "last_line": "2026-12-04 21:00:43 claude -> Bu geceki gelişim işi bitti; Olcay'a mesaj atmadım.  - **Sorun:** Bugüne kadar paylaşılan "
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-11-25",
    "blog": "2026-11-30",
    "manager": "2026-12-04",
-   "improve": "2026-12-03",
+   "improve": "2026-12-04",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
    "outreach": "2026-12-02",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 1
  },
- "disk_free_gb": 4.6
+ "disk_free_gb": 8.0
 }
