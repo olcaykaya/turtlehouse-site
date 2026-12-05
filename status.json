@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-05T08:13:05-0500",
+ "ts": "2026-12-05T09:13:53-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-04 21:00:43",
+  "last_claude_ok": "2026-12-05 09:07:10",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 15,
-  "last_line": "2026-12-05 08:13:04 claude <- [email — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/email.md oku ve "
+  "poll_errors_24h": 17,
+  "last_line": "2026-12-05 09:07:10 claude -> Günaydın 🐢 Bugün 1 story var. Trend sırası: dergi kapağı gibi \"REELS — Fast cuts or a slow"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-48"
   },
   "mail": {
-   "last_uid": 1282,
-   "checked": "2026-12-04T14:00"
+   "last_uid": 1283,
+   "checked": "2026-12-05T08:13"
   }
  },
  "instagram": {
