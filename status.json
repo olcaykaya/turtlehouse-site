@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-06T08:35:57-0500",
+ "ts": "2026-12-06T10:42:49-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-05 21:25:02",
+  "last_claude_ok": "2026-12-06 09:38:55",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 36,
-  "last_line": "2026-12-06 08:35:54 claude <- [email — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/email.md oku ve "
+  "poll_errors_24h": 32,
+  "last_line": "2026-12-06 10:42:49 claude <- [Haftalık Instagram dersi — otomatik] CLAUDE.md'deki 'Weekly Instagram lesson' adımlarını "
  },
  "jobs": {
   "company": {
@@ -29,11 +29,11 @@
    "done": "2026-12-05"
   },
   "weekly": {
-   "done": "2026-48"
+   "done": "2026-49"
   },
   "mail": {
-   "last_uid": 1283,
-   "checked": "2026-12-05T08:13"
+   "last_uid": 1284,
+   "checked": "2026-12-06T09:23"
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 23.4
+ "disk_free_gb": 23.3
 }
