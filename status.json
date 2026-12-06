@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-05T21:10:00-0500",
+ "ts": "2026-12-05T22:10:48-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-05 19:08:06",
+  "last_claude_ok": "2026-12-05 21:25:02",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 47,
-  "last_line": "2026-12-05 21:10:00 claude <- [improve — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/improve.md oku"
+  "last_line": "2026-12-05 21:28:39 job tools/zoho_mail.py 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 5.2
+ "disk_free_gb": 6.9
 }
