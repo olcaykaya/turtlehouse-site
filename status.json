@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-06T10:42:49-0500",
+ "ts": "2026-12-06T11:44:23-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-06 09:38:55",
+  "last_claude_ok": "2026-12-06 10:44:54",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 32,
-  "last_line": "2026-12-06 10:42:49 claude <- [Haftalık Instagram dersi — otomatik] CLAUDE.md'deki 'Weekly Instagram lesson' adımlarını "
+  "last_line": "2026-12-06 11:44:13 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 23.3
+ "disk_free_gb": 23.2
 }
