@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-06T00:12:13-0500",
+ "ts": "2026-12-06T01:12:53-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-05 21:25:02",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 46,
+  "poll_errors_24h": 45,
   "last_line": "2026-12-05 21:28:39 job tools/zoho_mail.py 0"
  },
  "jobs": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 2.0
+ "disk_free_gb": 15.0
 }
