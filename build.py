@@ -219,7 +219,7 @@ def home():
     phones = "".join(f'''<figure class="phone" style="--i:{i}"><video data-src="media/{F(r['video'])}" poster="media/{F(r.get('poster',''))}" muted loop playsinline preload="none" aria-label="{esc(r['caption'])}"></video>
 <div class="ph-ui"><span class="chip glass"><i class="dot"></i>@turtlehouseprod</span><div class="ph-side">{side}</div><figcaption class="glass">{esc(r['caption'])}</figcaption></div></figure>''' for i,r in enumerate(REELS))
     STK = [(F(x["image"]), x["title"], x["text"]) for x in H["photos"]]
-    stack = "".join(f'<figure class="card" style="--i:{i}"><img src="media/{f}" alt="{esc(t)} photography by Turtle House Productions" loading="lazy"><figcaption class="glass"><span class="mono">0{i+1} / 0{len(STK)}</span><b>{t}</b><span>{d}</span></figcaption></figure>' for i,(f,t,d) in enumerate(STK))
+    stack = "".join(f'<figure class="card" style="--i:{i}"><img src="media/{f}" alt="{esc(t) if "photograph" in t.lower() else esc(t)+" photography"} by Turtle House Productions" loading="lazy"><figcaption class="glass"><span class="mono">0{i+1} / 0{len(STK)}</span><b>{t}</b><span>{d}</span></figcaption></figure>' for i,(f,t,d) in enumerate(STK))
     reel = "".join(f'<figure class="reel-item"><div class="m">{media_tag(p,f,c)}</div><figcaption class="cap mono"><span>{c}</span><span>{i+1:02d}</span></figcaption></figure>' for i,(f,_,c) in enumerate([WORK[i] for i in (1,0,3,2,4,6,5,9,8,12)]))
     lux = "".join(f'<a href="services/luxury-brand-video-production.html"><span class="mono dim">0{i+1}</span><div><h3>{esc(x["title"])}</h3><p>{esc(x["text"])}</p></div></a>' for i,x in enumerate(H["lux_items"]))
     steps = "".join(f'<div class="step rv"><span class="mono">0{i+1} / {esc(x["title"])}</span><h3>{esc(x["title"])}</h3><p>{esc(x["text"])}</p></div>' for i,x in enumerate(H["steps"]))
@@ -333,7 +333,7 @@ def area(a):
 def areas_index():
     p = "../"
     cards = "".join(f'<a class="area rv" href="{a["slug"]}.html"><span class="mono">0{i+1}</span><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate(AREAS))
-    s = head(p, "Service Areas | Video Production in NJ, NYC & DC | Turtle House", "Turtle House Productions is based in Weehawken, NJ, providing video production and photography across New Jersey and New York City, with selected projects in DC.", "/areas/",
+    s = head(p, "Service Areas | Video Production in NJ, NYC & DC | Turtle House", "Turtle House Productions is based in Weehawken, NJ, providing video production and photography across New Jersey and New York City, with projects in DC.", "/areas/",
              [ORG]) + nav(p) + f'''<section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="../index.html">Home</a> / Areas</p>{h1(["Video production across","New Jersey and New York <em>City.</em>"])}
 <p class="lead">Turtle House Productions is based in Weehawken, New Jersey, just across the Hudson River from Manhattan. We work with businesses, property professionals and hospitality brands throughout the region, and travel for selected projects farther afield.</p></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="areas">{cards}</div></div></section>''' + closing(p, "Planning a shoot<br>in the <em>area?</em>", "Get in touch with the location, project type and timing.") + foot(p)
