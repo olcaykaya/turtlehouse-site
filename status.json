@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-07T14:59:29-0500",
+ "ts": "2026-12-07T16:00:18-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-07 14:00:31",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 35,
-  "last_line": "2026-12-07 14:00:31 claude -> 14:00 e-posta kontrolü bitti. Zoho'da yeni mail yok. Müşteri ya da aday maili gelmedi, tas"
+  "poll_errors_24h": 34,
+  "last_line": "2026-12-07 15:14:48 job tools/zoho_push_drafts.py 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 112.5
+ "disk_free_gb": 114.4
 }
