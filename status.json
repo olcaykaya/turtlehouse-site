@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-06T20:02:35-0500",
+ "ts": "2026-12-06T21:14:45-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-06 19:05:38",
+  "last_claude_ok": "2026-12-06 21:13:55",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 23,
-  "last_line": "2026-12-06 19:43:01 poll error timeout('The read operation timed out')"
+  "poll_errors_24h": 21,
+  "last_line": "2026-12-06 21:13:55 claude -> Bu geceki Gelişim işi bitti. todo.md'de bana kalan tek iş vardı: bu sabah 10 dakikada bitm"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-11-25",
    "blog": "2026-11-30",
    "manager": "2026-12-06",
-   "improve": "2026-12-05",
+   "improve": "2026-12-06",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
    "outreach": "2026-12-02",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 14.8
+ "disk_free_gb": 34.7
 }
