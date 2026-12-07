@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-07T10:02:15-0500",
+ "ts": "2026-12-07T11:13:15-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-07 10:01:24",
+  "last_claude_ok": "2026-12-07 11:12:19",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 36,
-  "last_line": "2026-12-07 10:01:24 claude -> Bugünkü blog yazısı (\"Restaurant Content Creation in NYC\") kontrol listesinden geçti ve ya"
+  "poll_errors_24h": 37,
+  "last_line": "2026-12-07 11:13:15 job tools/zoho_push_drafts.py 0"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-07",
    "email-pm": "2026-12-06",
-   "site": "2026-11-25",
+   "site": "2026-12-07",
    "blog": "2026-12-07",
    "manager": "2026-12-06",
    "improve": "2026-12-06",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 39.2
+ "disk_free_gb": 133.5
 }
