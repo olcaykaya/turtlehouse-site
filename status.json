@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-07T12:13:18-0500",
+ "ts": "2026-12-07T13:59:27-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-07 11:12:19",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 35,
-  "last_line": "2026-12-07 11:23:34 job tools/zoho_push_drafts.py 0"
+  "poll_errors_24h": 36,
+  "last_line": "2026-12-07 13:59:17 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-49"
   },
   "mail": {
-   "last_uid": 1284,
-   "checked": "2026-12-06T09:23"
+   "last_uid": 1285,
+   "checked": "2026-12-07T12:49"
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 133.4
+ "disk_free_gb": 34.4
 }
