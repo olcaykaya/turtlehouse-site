@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-08T10:26:29-0500",
+ "ts": "2026-12-08T11:40:30-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-08 10:02:53",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 23,
-  "last_line": "2026-12-08 10:02:53 claude -> 📈 Görünürlük (hafta) - Ziyaretçi, arama ve tıklama verisi yok: GA4/GSC bağlantısı henüz ku"
+  "poll_errors_24h": 26,
+  "last_line": "2026-12-08 11:40:20 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
