@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-08T08:00:17-0500",
+ "ts": "2026-12-08T09:26:17-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-07 21:04:21",
+  "last_claude_ok": "2026-12-08 08:00:39",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 23,
-  "last_line": "2026-12-08 08:00:16 claude <- [email — otomatik şirket görevi] Önce agent/company.md, sonra agent/roles/email.md oku ve "
+  "last_line": "2026-12-08 09:26:17 claude <- [Instagram yayın hazırlayıcı] agent/roles/ig-post.md dosyasını oku ve uygula. Cevabın = Ol"
  },
  "jobs": {
   "company": {
@@ -20,7 +20,7 @@
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
    "outreach": "2026-12-02",
-   "ig-post": "2026-12-04"
+   "ig-post": "2026-12-08"
   },
   "trend": {
    "done": "2026-49"
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 110.0
+ "disk_free_gb": 110.1
 }
