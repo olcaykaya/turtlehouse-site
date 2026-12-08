@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T02:08:38-0500",
+ "ts": "2026-12-08T03:27:42-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 23,
-  "last_line": "2026-12-07 21:04:21 claude -> Sabah `cover_rank` takılması düzeldi. Raporu `agent/reports/2026-12-07-improve.md`'ye yazd"
+  "last_line": "2026-12-08 03:12:31 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 107.9
+ "disk_free_gb": 110.0
 }
