@@ -15,6 +15,11 @@
   "testimonial_video": "media/v_testimonial.mp4",
   "reels": [
     {
+      "video": "media/reels/reel-anyday.mp4",
+      "poster": "media/reels/reel-anyday.jpg",
+      "caption": "Restaurant reel | Food styling"
+    },
+    {
       "video": "media/reels/reel1.mp4",
       "poster": "media/reels/reel1.jpg",
       "caption": "Resort video | Visual effects"
