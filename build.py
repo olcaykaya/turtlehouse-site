@@ -486,14 +486,7 @@ def seo_files():
     write("_redirects", "\n".join(["/post/:slug  /blog/:slug  301", "/blog-1  /blog/  301", "/portfolio  /work  301", "/works  /work  301", "/our-work  /work  301",
         "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n")
     write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n")
-
-    # tiny relay used by the studio's own automation to hand a hosted media file to an upload form (noindex)
-    write("x/relay.html", """<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>relay</title><body>…<script>
-const q=new URLSearchParams(location.search),u=q.get('u'),o=q.get('o');
-const OK=['https://www.linkedin.com','https://studio.youtube.com'];
-if(u&&/^https:\\/\\/d[0-9a-z]+\\.cloudfront\\.net\\//.test(u)&&OK.includes(o)&&window.opener){fetch(u).then(r=>r.blob()).then(b=>{window.opener.postMessage({relayBlob:b,name:q.get('n')||'file'},o);document.body.textContent='sent '+b.size;}).catch(e=>document.body.textContent='err '+e);}
-</script>""")
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /x/\nSitemap: {BASE}/sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {BASE}/sitemap.xml\n")
     return len(urls)
 
 
