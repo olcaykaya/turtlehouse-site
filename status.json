@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-08T17:10:21-0500",
+ "ts": "2026-12-08T18:11:00-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-08 14:05:28",
+  "last_claude_ok": "2026-12-08 18:01:42",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 35,
-  "last_line": "2026-12-08 16:57:42 job tools/zoho_mail.py 0"
+  "last_line": "2026-12-08 18:01:42 claude -> I wrote tonight's scout report to `agent/reports/2026-12-08-scout.md` and didn't message O"
  },
  "jobs": {
   "company": {
@@ -26,7 +26,7 @@
    "done": "2026-49"
   },
   "scout": {
-   "done": "2026-12-07"
+   "done": "2026-12-08"
   },
   "weekly": {
    "done": "2026-49"
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 117.3
+ "disk_free_gb": 117.1
 }
