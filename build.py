@@ -491,7 +491,7 @@ def seo_files():
     write("x/relay.html", """<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>relay</title><body>…<script>
 const q=new URLSearchParams(location.search),u=q.get('u'),o=q.get('o');
 const OK=['https://www.linkedin.com','https://studio.youtube.com'];
-if(u&&/^https:\\/\\/d[0-9a-z]+\\.cloudfront\\.net\\//.test(u)&&OK.includes(o)&&window.opener){fetch(u).then(r=>r.blob()).then(b=>{window.opener.postMessage({relayBlob:b,name:q.get('n')||'file'},o);document.body.textContent='sent '+b.size;}).catch(e=>document.body.textContent='err '+e);}
+if(u&&/^https:\\/\\/d[0-9a-z]+\\.cloudfront\\.net\\//.test(u)&&OK.includes(o)&&(window.opener||window.parent!==window)){const T=window.opener||window.parent;fetch(u).then(r=>r.blob()).then(b=>{T.postMessage({relayBlob:b,name:q.get('n')||'file'},o);document.body.textContent='sent '+b.size;}).catch(e=>document.body.textContent='err '+e);}
 </script>""")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /x/\nSitemap: {BASE}/sitemap.xml\n")
     return len(urls)
