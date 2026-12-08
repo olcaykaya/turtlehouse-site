@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T15:05:57-0500",
+ "ts": "2026-12-08T15:10:12-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 35,
-  "last_line": "2026-12-08 14:49:04 job tools/zoho_mail.py 0"
+  "last_line": "2026-12-08 15:10:12 caffeinate started"
  },
  "jobs": {
   "company": {
