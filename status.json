@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-07T18:02:09-0500",
+ "ts": "2026-12-07T19:02:54-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-07 18:02:09",
+  "last_claude_ok": "2026-12-07 19:01:12",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 28,
-  "last_line": "2026-12-07 18:02:09 claude -> Bugünkü akşam taraması bitti, rapor `agent/reports/2026-12-07-scout.md` dosyasında (DURUM:"
+  "poll_errors_24h": 27,
+  "last_line": "2026-12-07 19:01:12 claude -> 🐢 Bugün: • Blog yayında: turtlehouseproductions.com/blog/restaurant-content-creation-nyc •"
  },
  "jobs": {
   "company": {
@@ -15,7 +15,7 @@
    "email-pm": "2026-12-07",
    "site": "2026-12-07",
    "blog": "2026-12-07",
-   "manager": "2026-12-06",
+   "manager": "2026-12-07",
    "improve": "2026-12-06",
    "gbp": "2026-12-03",
    "growth": "2026-12-01",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 112.2
+ "disk_free_gb": 113.1
 }
