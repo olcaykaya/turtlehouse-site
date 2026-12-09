@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-09T12:23:46-0500",
+ "ts": "2026-12-09T13:23:56-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-09 10:27:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 18,
-  "last_line": "2026-12-09 11:50:02 job tools/zoho_send.py 0"
+  "poll_errors_24h": 14,
+  "last_line": "2026-12-09 13:11:15 job tools/zoho_send.py 0"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-49"
   },
   "mail": {
-   "last_uid": 1292,
-   "checked": "2026-12-09T08:28"
+   "last_uid": 1295,
+   "checked": "2026-12-09T12:48"
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 234.8
+ "disk_free_gb": 228.0
 }
