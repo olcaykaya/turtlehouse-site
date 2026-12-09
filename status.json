@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-09T10:22:50-0500",
+ "ts": "2026-12-09T11:23:00-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-09 08:29:04",
+  "last_claude_ok": "2026-12-09 10:27:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 23,
-  "last_line": "2026-12-09 10:22:50 claude <- [Haftalık trend avı — otomatik] CLAUDE.md'deki 'Weekly trend scout' adımlarını uygula: too"
+  "poll_errors_24h": 21,
+  "last_line": "2026-12-09 10:27:09 claude -> Trend avını bitirdim kanka. 40 yeni referans geldi, aralarından bizde olmayan 3 stil seçti"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 235.0
+ "disk_free_gb": 234.8
 }
