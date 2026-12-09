@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-08T18:11:00-0500",
+ "ts": "2026-12-08T19:11:36-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-08 18:01:42",
+  "last_claude_ok": "2026-12-08 19:00:36",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 35,
-  "last_line": "2026-12-08 18:01:42 claude -> I wrote tonight's scout report to `agent/reports/2026-12-08-scout.md` and didn't message O"
+  "last_line": "2026-12-08 19:01:27 job tools/proc_check.py 0"
  },
  "jobs": {
   "company": {
@@ -15,7 +15,7 @@
    "email-pm": "2026-12-08",
    "site": "2026-12-07",
    "blog": "2026-12-07",
-   "manager": "2026-12-07",
+   "manager": "2026-12-08",
    "improve": "2026-12-07",
    "gbp": "2026-12-03",
    "growth": "2026-12-08",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 117.1
+ "disk_free_gb": 117.0
 }
