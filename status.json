@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-08T20:12:26-0500",
+ "ts": "2026-12-08T21:12:39-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-08 19:00:36",
+  "last_claude_ok": "2026-12-08 21:01:40",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 35,
-  "last_line": "2026-12-08 19:01:27 job tools/proc_check.py 0"
+  "last_line": "2026-12-08 21:01:40 claude -> Bu gecenin Gelişim işi tamam. `agent/todo.md`'de Gelişim'e ait bekleyen iş yoktu.  - **Zay"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-12-07",
    "blog": "2026-12-07",
    "manager": "2026-12-08",
-   "improve": "2026-12-07",
+   "improve": "2026-12-08",
    "gbp": "2026-12-03",
    "growth": "2026-12-08",
    "outreach": "2026-12-02",
