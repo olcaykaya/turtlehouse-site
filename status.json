@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-09T11:23:00-0500",
+ "ts": "2026-12-09T12:23:46-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-09 10:27:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 21,
-  "last_line": "2026-12-09 10:27:09 claude -> Trend avını bitirdim kanka. 40 yeni referans geldi, aralarından bizde olmayan 3 stil seçti"
+  "poll_errors_24h": 18,
+  "last_line": "2026-12-09 11:50:02 job tools/zoho_send.py 0"
  },
  "jobs": {
   "company": {
