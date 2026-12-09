@@ -20,6 +20,16 @@
       "caption": "Restaurant reel | Food styling"
     },
     {
+      "video": "media/reels/reel-lespecialita-caviar.mp4",
+      "poster": "media/reels/reel-lespecialita-caviar.jpg",
+      "caption": "Restaurant reel | Caviar service"
+    },
+    {
+      "video": "media/reels/reel-storytelling.mp4",
+      "poster": "media/reels/reel-storytelling.jpg",
+      "caption": "Restaurant reel | Atmosphere"
+    },
+    {
       "video": "media/reels/reel1.mp4",
       "poster": "media/reels/reel1.jpg",
       "caption": "Resort video | Visual effects"
@@ -28,6 +38,16 @@
       "video": "media/reels/reel-kitchen-reno.mp4",
       "poster": "media/reels/reel-kitchen-reno.jpg",
       "caption": "Kitchen renovation | Social video"
+    },
+    {
+      "video": "media/reels/reel-cocktails.mp4",
+      "poster": "media/reels/reel-cocktails.jpg",
+      "caption": "Bar reel | Cocktail program"
+    },
+    {
+      "video": "media/reels/reel-behind-scenes.mp4",
+      "poster": "media/reels/reel-behind-scenes.jpg",
+      "caption": "Restaurant reel | Behind the scenes"
     },
     {
       "video": "media/reels/reel3.mp4",
