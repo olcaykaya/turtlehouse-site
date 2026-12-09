@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-09T13:23:56-0500",
+ "ts": "2026-12-09T14:24:08-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-09 10:27:09",
+  "last_claude_ok": "2026-12-09 14:00:32",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 14,
-  "last_line": "2026-12-09 13:11:15 job tools/zoho_send.py 0"
+  "poll_errors_24h": 11,
+  "last_line": "2026-12-09 14:00:32 claude -> Öğleden sonraki (14:00) e-posta kontrolü bitti; `agent/reports/2026-12-09-email.md` dosyas"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-09",
-   "email-pm": "2026-12-08",
+   "email-pm": "2026-12-09",
    "site": "2026-12-07",
    "blog": "2026-12-07",
    "manager": "2026-12-08",
@@ -32,8 +32,8 @@
    "done": "2026-49"
   },
   "mail": {
-   "last_uid": 1295,
-   "checked": "2026-12-09T12:48"
+   "last_uid": 1297,
+   "checked": "2026-12-09T14:00"
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 228.0
+ "disk_free_gb": 227.2
 }
