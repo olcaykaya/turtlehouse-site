@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Turtle House — preview v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1916;--paper:#f3eee6;--sand:#e7dfd2;--stone:#cfc3b2;--rec:#ff4a1c;--mute:#6d655b;--mute-l:rgba(243,238,230,.72)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,video{display:block}
+.mono{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.wrap{width:min(1320px,92vw);margin:0 auto}
+em{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;text-transform:none;letter-spacing:-.01em}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--rec);margin-right:10px;animation:b 1.6s infinite}@keyframes b{50%{opacity:.2}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.rec{background:var(--rec);color:#fff}.btn.ghost{border:1px solid currentColor}
+.H{font-weight:800;letter-spacing:-.04em;text-transform:uppercase;line-height:.9}
+.H em{color:var(--rec)}
+nav{position:absolute;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;color:#fff}
+nav img{height:22px;filter:invert(1)}nav .links{display:flex;gap:28px;font-size:15px;align-items:center}
+/* hero */
+.hero{position:relative;height:92svh;min-height:640px;overflow:hidden;display:flex;align-items:flex-end;color:#fff;border-radius:0 0 28px 28px}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.35),rgba(20,18,16,.05) 35%,rgba(20,18,16,.72))}
+.hero .in{position:relative;z-index:2;padding-bottom:8vh}
+.hero h1{font-family:"JetBrains Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.hero .big{font-size:clamp(54px,9vw,148px);margin-top:18px;max-width:11ch}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-top:30px}
+.hero p.l{font-size:18px;color:var(--mute-l);max-width:46ch}
+.hero .meta{margin-top:14px;color:var(--mute-l)}
+/* proof bar */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--stone)}
+.proof div{padding:34px 26px;border-right:1px solid var(--stone)}.proof div:last-child{border-right:0}
+.proof b{display:block;font-weight:800;font-size:clamp(28px,3vw,44px);letter-spacing:-.03em}
+.proof span{color:var(--mute);font-size:14px}
+/* sectors on warm gradient */
+.sectors{background:linear-gradient(180deg,var(--paper) 0%,var(--sand) 55%,#d8ccba 100%);padding:110px 0 120px}
+.sec-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.sec-hd h2{font-size:clamp(34px,4.4vw,64px)}
+.sec-hd p{max-width:42ch;color:var(--mute)}
+.lane{margin-top:70px}.lane:first-of-type{margin-top:0}
+.lane .t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.lane h3{font-weight:700;font-size:26px;letter-spacing:-.02em}
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:14px;overflow-x:auto;scrollbar-width:none;padding:0 4vw}
+.reels figure{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#cbbfae;box-shadow:0 18px 40px -22px rgba(40,30,20,.45)}
+.reels video,.reels img{width:100%;height:100%;object-fit:cover}
+.reels figcaption{position:absolute;left:14px;bottom:12px;right:14px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+/* statement */
+.statement{padding:150px 0 130px}
+.statement .big{font-size:clamp(40px,6.2vw,100px)}
+.statement .big span{color:#b9ad9c}
+.statement p.sub{margin-top:36px;max-width:52ch;font-size:19px;color:var(--mute);line-height:1.55}
+/* selected work */
+.work{padding:0 0 140px}
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.tile{position:relative;border-radius:20px;overflow:hidden;color:#fff;min-height:420px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tile:hover img{transform:scale(1.04)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,18,16,.7))}
+.tile .c{position:absolute;left:24px;right:24px;bottom:22px;z-index:2}
+.tile h3{font-weight:800;font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em;text-transform:uppercase;line-height:.95;margin-top:8px}
+.t1{grid-column:span 7;min-height:560px}.t2{grid-column:span 5;min-height:560px}.t3,.t4,.t5{grid-column:span 4}
+/* services */
+.services{background:linear-gradient(180deg,var(--paper),var(--sand));padding:130px 0}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.svc{background:rgba(255,255,255,.55);border:1px solid rgba(180,165,145,.35);border-radius:20px;padding:16px 16px 26px;backdrop-filter:blur(6px);transition:transform .3s}
+.svc:hover{transform:translateY(-4px)}
+.svc .im{aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-bottom:18px}.svc .im img{width:100%;height:100%;object-fit:cover}
+.svc h3{font-weight:700;font-size:24px;letter-spacing:-.02em;margin:8px 0 8px}.svc p{color:var(--mute);font-size:15px;line-height:1.5}
+.svc .mono{color:var(--rec)}
+/* case */
+.case{padding:140px 0;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.case .m{aspect-ratio:4/5;border-radius:22px;overflow:hidden}.case .m img{width:100%;height:100%;object-fit:cover}
+.case h3{font-size:clamp(34px,4vw,60px);margin:18px 0 22px}
+.case blockquote{font-family:"Instrument Serif",serif;font-size:clamp(26px,2.6vw,38px);line-height:1.15;border-left:2px solid var(--rec);padding-left:20px;margin:26px 0 30px}
+/* process */
+.process{padding:0 0 130px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.step{border-top:1px solid var(--ink);padding-top:22px}.step .n{font-family:"Instrument Serif",serif;font-style:italic;font-size:44px;color:var(--rec)}
+.step h3{font-weight:700;font-size:24px;margin:6px 0 10px}.step p{color:var(--mute);line-height:1.55}
+/* areas + faq */
+.af{background:linear-gradient(180deg,var(--sand),#d9cdbb);padding:130px 0;border-radius:28px 28px 0 0}
+.af .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:6vw}
+.areas a{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid rgba(27,25,22,.18);font-weight:700;font-size:clamp(24px,2.6vw,38px);letter-spacing:-.02em}
+.areas a span{font-weight:400;font-size:15px;color:var(--mute)}
+details{border-bottom:1px solid rgba(27,25,22,.18);padding:20px 0}summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none}summary::after{content:"+";float:right;color:var(--rec)}
+details p{margin-top:12px;color:var(--mute);line-height:1.6}
+/* cta */
+.cta{background:#d9cdbb;padding:40px 0 60px}
+.cta .box{background:linear-gradient(135deg,#2a2521,#4a4038 60%,#6a5b4c);color:#fff;border-radius:28px;padding:clamp(40px,6vw,90px)}
+.cta .big{font-size:clamp(46px,7.4vw,120px)}
+.cta .row{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px;margin-top:40px}
+.cta .row a.mail{font-size:clamp(20px,2.2vw,30px);border-bottom:1px solid var(--rec)}
+footer{background:#d9cdbb;padding:10px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:900px){nav .links a:not(.btn){display:none}.proof{grid-template-columns:1fr 1fr}.proof div:nth-child(2){border-right:0}.tiles>*{grid-column:1/-1!important;min-height:380px!important}.svcs,.steps{grid-template-columns:1fr}.case,.af .grid{grid-template-columns:1fr}.reels{grid-auto-columns:62vw}}
+</style>
+</head><body>
+<nav><a href="index.html"><img src="media/logo-black.png" alt="Turtle House Productions"></a><div class="links"><a href="work.html">Work</a><a href="services/index.html">Services</a><a href="remodeling.html">Remodeling films</a><a href="about.html">About</a><a class="btn rec" href="contact.html">Start a project →</a></div></nav>
+<section class="hero"><video src="media/v_resort.mp4" poster="media/r3.jpg" autoplay muted loop playsinline></video>
+<div class="wrap in"><h1><span class="dot"></span>Video production company · New Jersey &amp; New York City</h1>
+<p class="H big">Places people want to <em>walk into.</em></p>
+<div class="row"><div><p class="l">Film and photography for hotels, restaurants, homes and brands. Studio in Weehawken, NJ, ten minutes from Manhattan.</p><p class="meta mono">407 470 9303 · hi@turtlehouseproductions.com</p></div>
+<div style="display:flex;gap:12px"><a class="btn rec" href="contact.html">Start a project →</a><a class="btn ghost" href="#work">See the work</a></div></div></div></section>
+<div class="wrap proof"><div><b>Hotels</b><span>Le Méridien · Regnum Carya</span></div><div><b>Brands</b><span>Samsung · Kérastase</span></div><div><b>Homes</b><span>Woodbridge Kitchen &amp; Bath</span></div><div><b>Restaurants</b><span>Anyday Eatery and more</span></div></div>
+<section class="sectors"><div class="wrap sec-hd"><h2 class="H">Short films for <em>every</em> feed.</h2><p>Vertical video shot for Reels, TikTok and Shorts, grouped by the kind of place we film.</p></div>
+<div class="lane"><div class="wrap t"><h3>Restaurants &amp; bars</h3><span class="mono">01 / 03</span></div><div class="reels"><figure><video src="media/reels/reel-anyday.mp4" poster="media/reels/reel-anyday.jpg" autoplay muted loop playsinline></video><figcaption>Anyday Eatery</figcaption></figure><figure><video src="media/reels/reel-lespecialita-caviar.mp4" poster="media/reels/reel-lespecialita-caviar.jpg" autoplay muted loop playsinline></video><figcaption>Caviar service</figcaption></figure><figure><video src="media/reels/reel-cocktails.mp4" poster="media/reels/reel-cocktails.jpg" autoplay muted loop playsinline></video><figcaption>Cocktail program</figcaption></figure><figure><video src="media/reels/reel-storytelling.mp4" poster="media/reels/reel-storytelling.jpg" autoplay muted loop playsinline></video><figcaption>Atmosphere</figcaption></figure><figure><video src="media/reels/reel-behind-scenes.mp4" poster="media/reels/reel-behind-scenes.jpg" autoplay muted loop playsinline></video><figcaption>Behind the scenes</figcaption></figure></div></div>
+<div class="lane"><div class="wrap t"><h3>Hotels &amp; resorts</h3><span class="mono">02 / 03</span></div><div class="reels"><figure><video src="media/reels/reel1.mp4" poster="media/reels/reel1.jpg" autoplay muted loop playsinline></video><figcaption>Resort film</figcaption></figure><figure><video src="media/reels/reel3.mp4" poster="media/reels/reel3.jpg" autoplay muted loop playsinline></video><figcaption>Details & atmosphere</figcaption></figure><figure><img src="media/h1.jpg" alt="Hotel interiors" loading="lazy"><figcaption>Hotel interiors</figcaption></figure><figure><img src="media/r1.jpg" alt="Resort stills" loading="lazy"><figcaption>Resort stills</figcaption></figure><figure><img src="media/h2.jpg" alt="Guest experience" loading="lazy"><figcaption>Guest experience</figcaption></figure></div></div>
+<div class="lane"><div class="wrap t"><h3>Homes &amp; kitchens</h3><span class="mono">03 / 03</span></div><div class="reels"><figure><video src="media/reels/reel-kitchen-reno.mp4" poster="media/reels/reel-kitchen-reno.jpg" autoplay muted loop playsinline></video><figcaption>Woodbridge Kitchen & Bath</figcaption></figure><figure><video src="media/reels/reel-showroom.mp4" poster="media/reels/reel-showroom.jpg" autoplay muted loop playsinline></video><figcaption>Showroom brand video</figcaption></figure><figure><video src="media/reels/reel-zuma-kitchen.mp4" poster="media/reels/reel-zuma-kitchen.jpg" autoplay muted loop playsinline></video><figcaption>Kitchen design</figcaption></figure><figure><video src="media/reels/reel-this-or-that.mp4" poster="media/reels/reel-this-or-that.jpg" autoplay muted loop playsinline></video><figcaption>This or that series</figcaption></figure></div></div></section>
+<section class="wrap statement"><p class="mono" style="margin-bottom:28px"><span class="dot"></span>What we do</p>
+<p class="H big">Most content shows <span>what a place looks like.</span> We show what it <em>feels like</em> to be there.</p>
+<p class="sub">The light at 7pm. The first bite. The moment a family sees their new kitchen. Small crew, cinematic eye, delivered ready for your website, listings and social media.</p></section>
+<section class="wrap work" id="work"><div class="sec-hd"><h2 class="H">Selected <em>work.</em></h2><a class="btn ghost" href="work.html">All work →</a></div>
+<div class="tiles">
+<a class="tile t1" href="work/woodbridge-kitchen-bath.html"><img src="media/case/wkb-kitchen.jpg" alt="Woodbridge Kitchen and Bath homeowner film"><div class="c"><span class="mono">Woodbridge, VA · Homeowner film</span><h3>38 years in one house</h3></div></a>
+<a class="tile t2" href="services/restaurant-food-video-photography.html"><img src="media/reels/reel-anyday.jpg" alt="Anyday Eatery restaurant reel"><div class="c"><span class="mono">Boca Raton, FL · Restaurant reels</span><h3>Anyday Eatery</h3></div></a>
+<a class="tile t3" href="services/hotel-resort-video-production.html"><img src="media/h1.jpg" alt="Hotel interior photography"><div class="c"><span class="mono">Hotel · Film + photo</span><h3>Hotels &amp; resorts</h3></div></a>
+<a class="tile t4" href="services/luxury-brand-video-production.html"><img src="media/h3.jpg" alt="Luxury brand content"><div class="c"><span class="mono">Brand content</span><h3>Luxury brands</h3></div></a>
+<a class="tile t5" href="remodeling.html"><img src="media/case/wkb-couple.jpg" alt="Homeowner interview"><div class="c"><span class="mono">Remodelers · Builders</span><h3>Client story films</h3></div></a>
+</div></section>
+<section class="services"><div class="wrap"><div class="sec-hd"><h2 class="H">What we <em>make.</em></h2><a class="btn ghost" href="services/index.html">All services →</a></div><div class="svcs"><a class="svc" href="services/real-estate-video-photography.html"><div class="im"><img src="media/k1.jpg" alt="Real estate video and photography" loading="lazy"></div><span class="mono">01</span><h3>Real estate</h3><p>Real estate photography, listing videos, drone footage where permitted and agent introduction videos for residential properties and developments.</p></a><a class="svc" href="services/luxury-brand-video-production.html"><div class="im"><img src="media/h3.jpg" alt="Luxury brands video and photography" loading="lazy"></div><span class="mono">02</span><h3>Luxury brands</h3><p>Product films and photography for fine jewelry, watches, private aviation, yachts and other premium brands.</p></a><a class="svc" href="services/hotel-resort-video-production.html"><div class="im"><img src="media/h1.jpg" alt="Hotels &amp; resorts video and photography" loading="lazy"></div><span class="mono">03</span><h3>Hotels &amp; resorts</h3><p>Hotel photography, property films, room features and social media content that show guests what a stay feels like.</p></a><a class="svc" href="services/restaurant-food-video-photography.html"><div class="im"><img src="media/f2.jpg" alt="Restaurants video and photography" loading="lazy"></div><span class="mono">04</span><h3>Restaurants</h3><p>Food photography, menu videos, restaurant Reels and interior photography for restaurants, bars and hospitality groups.</p></a><a class="svc" href="services/testimonial-video-production.html"><div class="im"><img src="media/films/hl-kitchen-2.jpg" alt="Client testimonials video and photography" loading="lazy"></div><span class="mono">05</span><h3>Client testimonials</h3><p>Interview-led videos featuring real customers, homeowners and clients for remodelers, builders, designers and service businesses.</p></a><a class="svc" href="services/interview-video-production.html"><div class="im"><img src="media/films/hl-kitchen-3.jpg" alt="Interview videos video and photography" loading="lazy"></div><span class="mono">06</span><h3>Interview videos</h3><p>Founder, team and customer interviews, lit and recorded properly.</p></a></div></div></section>
+<section class="wrap case"><div class="m"><img src="media/case/wkb-couple.jpg" alt="Homeowners interviewed in their new kitchen"></div>
+<div><p class="mono">Case study · Woodbridge Kitchen &amp; Bath</p><h3 class="H">38 years in one <em>house.</em></h3>
+<p style="font-size:18px;color:var(--mute);line-height:1.6">We sat down with a couple who have lived in their home for 38 years and let them tell the story of their new kitchen in their own words.</p>
+<blockquote>“Their references were really strong. Yeah, we just love it.”</blockquote><a class="btn ghost" href="work/woodbridge-kitchen-bath.html">Read the case study →</a></div></section>
+<section class="wrap process"><div class="sec-hd"><h2 class="H">How a project <em>runs.</em></h2></div><div class="steps"><div class="step"><span class="n">01</span><h3>Plan</h3><p>We discuss your goals, audience, location and where the content will be used. Then we prepare a shot list and production plan for your approval.</p></div><div class="step"><span class="n">02</span><h3>Film</h3><p>We arrive with a focused crew and a clear plan. When possible, we capture video and photography during the same visit and schedule around the location, people and available light.</p></div><div class="step"><span class="n">03</span><h3>Edit & deliver</h3><p>We edit the footage, color-grade the videos, prepare the photographs and export the formats you need for your website, listings and social media.</p></div></div></section>
+<section class="af"><div class="wrap grid"><div><p class="mono" style="margin-bottom:18px">Where we shoot</p><div class="areas"><a href="areas/new-jersey.html">New Jersey <span>Hudson &amp; Bergen →</span></a><a href="areas/new-york-city.html">New York City <span>All five boroughs →</span></a><a href="areas/washington-dc.html">Washington, DC <span>&amp; Northern Virginia →</span></a></div></div>
+<div><p class="mono" style="margin-bottom:6px">Questions</p><details><summary>What does Turtle House Productions do?</summary><p>Turtle House Productions provides video production and photography for real estate, restaurants, hotels, luxury brands and service businesses. Services include planning, filming, photography, editing and social media versions.</p></details><details><summary>Where is Turtle House Productions based?</summary><p>Our studio is based in Weehawken, New Jersey, just across the Hudson River from Manhattan. We work throughout New Jersey and New York City, and travel for selected projects in Washington, DC and Northern Virginia.</p></details><details><summary>Which areas in New Jersey and New York do you serve?</summary><p>We work in Jersey City, Hoboken, Weehawken, Edgewater, Fort Lee and other parts of Hudson and Bergen County, as well as Manhattan, Brooklyn, Queens and Long Island City.</p></details><details><summary>Do you offer both video and photography?</summary><p>Yes. Depending on the project, we can plan and capture video and photography during the same production visit.</p></details><details><summary>How much does a video or photography project cost?</summary><p>Pricing depends on the location, production requirements, number of deliverables and intended use. Get in touch with a few details about your project and we’ll prepare a quote.</p></details><details><summary>How do we get started?</summary><p>Send us the project location, the type of content you need and your preferred timing. We’ll follow up to discuss the scope and next steps.</p></details></div></div></section>
+<section class="cta"><div class="wrap box"><p class="H big">Have a space worth <em>filming?</em></p><div class="row"><a class="mail" href="mailto:hi@turtlehouseproductions.com">hi@turtlehouseproductions.com</a><a class="btn rec" href="contact.html">Start a project →</a></div></div></section>
+<footer><div class="wrap"><span>© 2026 Turtle House Productions · Weehawken, NJ</span><span>Instagram · YouTube · 407 470 9303</span></div></footer>
+</body></html>
