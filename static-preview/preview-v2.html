@@ -40,9 +40,9 @@ nav .links{display:flex;gap:28px;font-size:15px}
 .reels figcaption{position:absolute;left:14px;bottom:12px;right:14px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 /* statement */
 .statement{padding:170px 0 150px}
-.statement p{font-weight:800;font-size:clamp(40px,6.6vw,108px);line-height:.95;letter-spacing:-.045em;text-transform:uppercase}
-.statement p span{color:rgba(243,239,231,.28)}
-.statement p em{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;text-transform:none;color:var(--rec)}
+.statement p.big{font-weight:800;font-size:clamp(40px,6.6vw,108px);line-height:.95;letter-spacing:-.045em;text-transform:uppercase}
+.statement p.big span{color:rgba(243,239,231,.28)}
+.statement p.big em{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;text-transform:none;color:var(--rec)}
 .statement .sub{margin-top:40px;max-width:52ch;font-size:19px;color:var(--mute);line-height:1.55}
 /* full bleed */
 .bleed{position:relative;height:88vh;overflow:hidden}
@@ -112,7 +112,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 
 <section class="wrap statement">
   <p class="mono" style="margin-bottom:30px"><span class="rec-dot"></span>What we do</p>
-  <p>Most content shows <span>what a place looks like.</span> We show what it <em>feels like</em> to be there.</p>
+  <p class="big">Most content shows <span>what a place looks like.</span> We show what it <em>feels like</em> to be there.</p>
   <p class="sub">The light at 7pm. The first bite. The moment a family sees their new kitchen. Small crew, cinematic eye, delivered ready for every platform.</p>
 </section>
 
