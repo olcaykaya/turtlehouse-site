@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-10T13:25:21-0500",
+ "ts": "2026-12-10T14:26:03-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-10 11:24:26",
+  "last_claude_ok": "2026-12-10 14:01:35",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 5,
-  "last_line": "2026-12-10 13:07:38 job tools/zoho_send.py 0"
+  "last_line": "2026-12-10 14:01:35 claude -> Bugünkü e-posta işi tamam: 2 yeni mail geldi, bir cevap taslağı Zoho'da bekliyor. Hiçbir ş"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-10",
-   "email-pm": "2026-12-09",
+   "email-pm": "2026-12-10",
    "site": "2026-12-07",
    "blog": "2026-12-10",
    "manager": "2026-12-09",
@@ -32,8 +32,8 @@
    "done": "2026-49"
   },
   "mail": {
-   "last_uid": 1297,
-   "checked": "2026-12-09T14:00"
+   "last_uid": 1299,
+   "checked": "2026-12-10T14:00"
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 263.3
+ "disk_free_gb": 262.0
 }
