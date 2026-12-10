@@ -483,3 +483,25 @@ main img,main video{filter:blur(var(--fb,0px))}
 @media (max-width:900px){.rm-prod{grid-template-columns:1fr 1fr}}@media (max-width:520px){.rm-prod{grid-template-columns:1fr}}
 .rm-ytl{color:var(--rec)!important;margin-top:4px}
 .rm-reels{justify-content:center}@media (max-width:1100px){.rm-reels{justify-content:flex-start}}
+
+/* footer v2 (dark, CC-style) */
+footer.fx{background:var(--night);color:rgba(255,255,255,.72);border-top:0;padding:88px 0 40px;font-size:15px}
+.fx .foot{grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:48px}
+.fx-brand p{max-width:34ch;line-height:1.7}
+.fx h4{font:700 13px/1 var(--f-disp);letter-spacing:.16em;color:#fff;margin-bottom:28px;position:relative;padding-bottom:14px}
+.fx h4::after{content:"";position:absolute;left:0;bottom:0;width:30px;height:2px;background:var(--rec)}
+.fx ul{gap:16px}.fx a:hover{color:#fff}
+.fx-c a{display:flex;align-items:center;gap:12px}
+.fx svg{width:20px;height:20px;fill:none;stroke:var(--rec);stroke-width:1.6;flex-shrink:0}
+.fx-loc{margin-top:26px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.fx-loc li{position:relative;padding-left:16px;display:grid;gap:3px}
+.fx-loc li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--rec)}
+.fx-loc b{font:700 13px/1.2 var(--f-disp);letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.fx-loc i{font-style:normal;color:var(--rec)}.fx-loc span{font-size:13px}
+.fx-follow{margin-top:72px}
+.fx-soc{display:flex;gap:12px}.fx-soc a{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.fx-soc svg{stroke:#fff}.fx-soc a:hover{border-color:var(--rec)}
+.fx .foot-base{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;margin-top:48px;font-size:13px;color:rgba(255,255,255,.5)}
+@media (max-width:860px){.fx .foot{grid-template-columns:1fr 1fr}.fx-brand{grid-column:1/-1}}
+@media (max-width:520px){.fx .foot{grid-template-columns:1fr}}
+.fx h4{text-transform:uppercase}
