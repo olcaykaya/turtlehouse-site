@@ -501,3 +501,10 @@ footer.fx{padding:var(--s7) 0 var(--s4)}
 .rfil{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:var(--s4)}
 .rfil button{font:500 12px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .rfil button.on,.rfil button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* case study */
+.quotes{display:grid;gap:var(--s3);margin-top:var(--s3)}
+.quotes blockquote{font:400 clamp(30px,4.2vw,60px)/1.1 var(--f-serif);color:var(--ink);border-left:2px solid var(--rec);padding-left:var(--s3)}
+.deliv{list-style:none;display:grid;gap:14px;font-size:18px}
+.deliv li{padding-bottom:14px;border-bottom:1px solid var(--line)}.deliv a{color:var(--rec)}
+.deliv svg{width:16px;height:16px;display:inline-block;vertical-align:-2px}

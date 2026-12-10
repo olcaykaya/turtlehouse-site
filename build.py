@@ -370,6 +370,24 @@ def about():
 <section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Process</p><h2 class="h-l">From planning to final <em>delivery.</em></h2></div>
 <div class="prose rv"><p>Every project has a clear production plan. We coordinate the shoot with the client, capture the agreed video and photography, then edit and prepare the final files for the intended platforms.</p></div></div></section>''' + closing(p, "Let’s talk about what<br>you’re <em>working on.</em>", "Share a little about your business and the project you have in mind.") + foot(p)
     write("about.html", s)
+# ---------------- CASE STUDY: Woodbridge (draft) ----------------
+if True:
+    p = "../"
+    s = head(p, "Woodbridge Kitchen & Bath — A Homeowner Story Film | Turtle House Productions", "Case study: a short film about a family's 38-year-old home and their new kitchen, made for Woodbridge Kitchen & Bath, plus social cuts and stills.", "/work/woodbridge-kitchen-bath.html", [ORG]) + nav(p) + f'''
+<section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="{p}index.html">Home</a> / <a href="{p}work.html">Work</a> / Case study</p>{h1(["38 years in one house.","A new kitchen, <em>their</em> words."])}
+<p class="lead">Client: Woodbridge Kitchen &amp; Bath · Woodbridge, Virginia<br>Homeowner story film · vertical cuts for social · stills</p></div></section>
+<div class="strip"><div class="m"><img data-par src="{p}media/case/wkb-kitchen.jpg" alt="Finished kitchen in natural light" loading="lazy"></div><div class="m"><img data-par src="{p}media/case/wkb-couple.jpg" alt="Homeowners interviewed in their new kitchen" loading="lazy"></div><div class="m"><img data-par src="{p}media/case/wkb-room.jpg" alt="The new kitchen, wide" loading="lazy"></div></div>
+<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">01 — The brief</p><h2 class="h-l">Less showroom, more <em>people.</em></h2></div>
+<div class="prose rv"><p>Woodbridge Kitchen &amp; Bath wanted future clients to see their work through the families who live with it, not through another before-and-after slideshow.</p></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">02 — What we did</p><h2 class="h-l">One afternoon, one <em>conversation.</em></h2></div>
+<div class="prose rv"><p>We sat down with a couple who have lived in the house for 38 years, filmed the finished kitchen in natural window light, and let them tell the story in their own words. The edit became a short film for YouTube and the website, plus vertical cuts for Instagram and LinkedIn.</p></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">03 — In their words</p>
+<div class="quotes"><blockquote>“We’ve lived here for 38 years now.”</blockquote><blockquote>“Their references were really strong.”</blockquote><blockquote>“Yeah, we just love it.”</blockquote></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">04 — Delivered</p><h2 class="h-l">What the client <em>got.</em></h2></div>
+<ul class="deliv rv"><li>Homeowner story film <a href="https://youtu.be/Q8y72Xq3nEE" rel="noopener">— watch on YouTube {ARR}</a></li><li>Vertical cuts for Instagram and LinkedIn</li><li>Short highlight loops for their website</li><li>Still frames for web and print</li></ul></div></section>
+''' + films_html(p, "More from this series", "Other Woodbridge <em>homeowner stories.</em>") + closing(p, "Have a project people<br>should <em>hear about?</em>", "Tell us about the client, the space and the story.") + foot(p)
+    write("work/woodbridge-kitchen-bath.html", s)
+
 
 def contact():
     p = ""
@@ -586,3 +604,8 @@ for d in ("assets", "media", "admin"):
     shutil.copytree(os.path.join(SRC, d), os.path.join(OUT, d), dirs_exist_ok=True)
 shutil.copy(os.path.join(SRC,"favicon.ico"), os.path.join(OUT,"favicon.ico"))
 print("pages:", seo_files(), "->", OUT)
+
+# unlinked design previews (noindex) — Olcay reviews before anything goes live
+import shutil as _sh, glob as _g
+for _f in _g.glob(str(ROOT / "static-preview" / "*.html")) if "ROOT" in globals() else _g.glob("static-preview/*.html"):
+    _sh.copy(_f, "dist/")
