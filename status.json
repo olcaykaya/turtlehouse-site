@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T16:27:34-0500",
+ "ts": "2026-12-10T17:28:19-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 5,
-  "last_line": "2026-12-10 14:59:00 notify sent 20261210-2010-hunter.txt"
+  "last_line": "2026-12-10 16:54:35 notify sent 20261210-2153-hunter.txt"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 261.9
+ "disk_free_gb": 260.3
 }
