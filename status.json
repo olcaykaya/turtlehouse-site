@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-09T18:44:00-0500",
+ "ts": "2026-12-09T19:44:45-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-09 18:01:47",
+  "last_claude_ok": "2026-12-09 19:00:25",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 10,
-  "last_line": "2026-12-09 18:01:47 claude -> Akşam tespit raporu bitti ve `agent/reports/2026-12-09-scout.md` dosyasına yazıldı. Durum:"
+  "last_line": "2026-12-09 19:41:23 job tools/grab_frames.py 0"
  },
  "jobs": {
   "company": {
@@ -15,7 +15,7 @@
    "email-pm": "2026-12-09",
    "site": "2026-12-07",
    "blog": "2026-12-07",
-   "manager": "2026-12-08",
+   "manager": "2026-12-09",
    "improve": "2026-12-08",
    "gbp": "2026-12-03",
    "growth": "2026-12-08",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 227.0
+ "disk_free_gb": 227.1
 }
