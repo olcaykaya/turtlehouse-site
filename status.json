@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-09T20:45:15-0500",
+ "ts": "2026-12-09T21:45:27-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-09 19:00:25",
+  "last_claude_ok": "2026-12-09 21:01:34",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 10,
-  "last_line": "2026-12-09 20:15:34 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-09 21:01:34 claude -> Bu gecenin iyileştirmesi bitti, test edildi. Rapor `agent/reports/2026-12-09-improve.md` d"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-12-07",
    "blog": "2026-12-07",
    "manager": "2026-12-09",
-   "improve": "2026-12-08",
+   "improve": "2026-12-09",
    "gbp": "2026-12-03",
    "growth": "2026-12-08",
    "outreach": "2026-12-02",
