@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Turtle House Productions — Video production company in New Jersey &amp; New York City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2ede4;--sand:#e5dbcc;--clay:#cdbda6;--ink:#191714;--night:#161412;--soft:#6b6359;--line:rgba(25,23,20,.15);--rec:#e8501f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Inter Tight",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+.mono{font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.it{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.pad{padding-inline:clamp(18px,4vw,64px)}
+.rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--rec);margin-right:8px;animation:bl 1.4s infinite}@keyframes bl{50%{opacity:.15}}
+.cover{width:100%;height:100%;object-fit:cover}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero .bars i{transition:none}}
+
+/* NAV */
+header{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding-block:20px;color:#fff;mix-blend-mode:difference}
+header img{height:20px;filter:invert(1)}header nav{display:flex;gap:28px;font-size:15px}
+
+/* 1 HERO — full-bleed film, letterbox bars open on load, credits-style lower third */
+.hero{position:relative;height:100svh;min-height:640px;background:var(--night);color:#fff;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 100%,rgba(0,0,0,.55),transparent 60%),linear-gradient(180deg,rgba(0,0,0,.25),transparent 25%)}
+.hero .bars i{position:absolute;left:0;right:0;height:50%;background:var(--night);z-index:3;transition:height 1.6s cubic-bezier(.7,0,.2,1)}
+.hero .bars i:first-child{top:0}.hero .bars i:last-child{bottom:0}
+.hero.open .bars i{height:7vh}
+.hero .in{position:absolute;z-index:4;left:0;right:0;bottom:calc(7vh + 34px)}
+.hero h1{font-size:12px}
+.hero .big{font-weight:800;font-size:clamp(58px,10.5vw,190px);line-height:.84;letter-spacing:-.055em;margin-top:18px}
+.hero .big .it{letter-spacing:-.03em}
+.hero .low{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:28px}
+.hero .low p{max-width:40ch;color:rgba(255,255,255,.82);font-size:18px}
+.hero .now{display:flex;gap:26px;flex-wrap:wrap}
+.hero .now a{display:grid;gap:4px;font-size:14px;border-top:1px solid rgba(255,255,255,.4);padding-top:8px;min-width:150px}
+.hero .now a span{color:rgba(255,255,255,.6)}
+.hero .tc{position:absolute;z-index:4;top:calc(7vh + 14px);right:clamp(18px,4vw,64px);color:#fff}
+
+/* 2 WORK — mosaic of films, each tile its own identity */
+.work{padding-block:120px 110px;background:linear-gradient(180deg,var(--paper),var(--sand))}
+.work .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.work h2{font-weight:800;font-size:clamp(44px,6vw,96px);letter-spacing:-.05em;line-height:.9}
+.work .hd p{max-width:38ch;color:var(--soft)}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(60px,6.4vw,104px);gap:12px}
+.t{position:relative;overflow:hidden;background:#cbbfae;color:#fff}
+.t video,.t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.t:hover video,.t:hover img{transform:scale(1.04)}
+.t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55))}
+.t .lab{position:absolute;z-index:2;left:18px;right:18px;bottom:16px}
+.t .lab b{display:block;font-weight:800;font-size:clamp(22px,2.2vw,34px);letter-spacing:-.03em;line-height:1}
+.t .lab span{font-size:13px;opacity:.85}
+.t .play{position:absolute;z-index:2;top:14px;left:16px;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.14em}
+.a{grid-column:1/6;grid-row:1/8}.b{grid-column:6/13;grid-row:1/5}.c{grid-column:6/9;grid-row:5/8}.d{grid-column:9/13;grid-row:5/8}
+.f{grid-column:1/4;grid-row:8/14}.g{grid-column:4/9;grid-row:8/11}.h{grid-column:4/6;grid-row:11/14}.i{grid-column:6/9;grid-row:11/14}.e{grid-column:9/13;grid-row:8/14}
+.t.cream{background:var(--paper);color:var(--ink)}.t.cream::after{display:none}
+.t.cream .q{position:absolute;inset:22px;display:flex;flex-direction:column;justify-content:space-between}
+.t.cream .q p{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.3vw,36px);line-height:1.05}
+.t .lab.top{bottom:auto;top:16px}
+
+/* 3 PHILOSOPHY — four words, one screen that changes as you read */
+.phil{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding-block:140px}
+.phil .words{display:flex;flex-direction:column;gap:22vh;padding-block:12vh 20vh}
+.phil .w h3{font-weight:800;font-size:clamp(48px,6.4vw,110px);letter-spacing:-.055em;line-height:.9;color:var(--clay);transition:color .5s}
+.phil .w.on h3{color:var(--ink)}
+.phil .w p{max-width:34ch;color:var(--soft);margin-top:14px}
+.phil .w .mono{color:var(--rec)}
+.phil .screen{position:sticky;top:12vh;height:76vh;overflow:hidden}
+.phil .screen>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s}
+.phil .screen>.on{opacity:1}
+.phil .screen .cap{position:absolute;inset:auto 16px 14px auto;width:auto;height:auto;opacity:1;color:#fff;z-index:2;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em}
+
+/* 4 CATEGORIES — dark screening room, horizontal reel */
+.cats{background:var(--night);color:#efe8dc;padding-block:120px 110px;overflow:hidden}
+.cats .hd{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:46px}
+.cats h2{font-weight:800;font-size:clamp(44px,6vw,96px);letter-spacing:-.05em;line-height:.9}
+.cats h2 .it{color:#efe8dc}
+.cats .hd .mono{color:#9e9384}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(18px,4vw,64px) 10px;scrollbar-width:none}
+.cat{flex:0 0 clamp(260px,26vw,380px);scroll-snap-align:start;position:relative}
+.cat .m{aspect-ratio:9/14;overflow:hidden;position:relative}
+.cat .m>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) brightness(.85);transition:filter .5s,transform 1s}
+.cat:hover .m>*{filter:none;transform:scale(1.03)}
+.cat .n{position:absolute;top:14px;left:16px;z-index:2}
+.cat h3{position:relative;z-index:2;margin-top:-.62em;font-weight:800;font-size:clamp(46px,5vw,78px);letter-spacing:-.055em;line-height:.9;color:#efe8dc}
+.cat:nth-child(even) h3{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;letter-spacing:-.02em}
+.cat p{color:#a89d8e;font-size:15px;margin-top:10px;max-width:30ch}
+.cats .nav{display:flex;gap:10px;margin-top:30px}
+.cats .nav button{background:none;border:1px solid rgba(239,232,220,.3);color:#efe8dc;width:52px;height:52px;border-radius:50%;cursor:pointer;font-size:18px}
+.cats .nav button:hover{border-color:var(--rec)}
+
+/* 5 FEATURED — widescreen film with chapters, portrait overlapping, credits */
+.feat{padding-block:140px 120px;background:linear-gradient(180deg,var(--paper),var(--sand))}
+.feat .k{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:16px}
+.feat h2{font-weight:800;font-size:clamp(44px,6.4vw,108px);letter-spacing:-.055em;line-height:.88;margin-top:14px}
+.feat .scope{position:relative;margin-top:50px;aspect-ratio:2.39/1;overflow:hidden;background:#000}
+.feat .scope video{width:100%;height:100%;object-fit:cover}
+.feat .chap{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);z-index:2;color:#fff}
+.feat .chap span{padding:12px 16px;border-top:2px solid rgba(255,255,255,.35);font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent)}
+.feat .chap span.on{border-top-color:var(--rec)}
+.feat .below{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:-90px;position:relative;z-index:3}
+.feat .portrait{grid-column:8/12;aspect-ratio:4/5;overflow:hidden;border:10px solid var(--paper);box-shadow:0 30px 60px -30px rgba(40,30,20,.5)}
+.feat .story{grid-column:1/7;padding-top:140px}
+.feat blockquote{font-family:"Instrument Serif",serif;font-size:clamp(34px,3.8vw,62px);line-height:1;letter-spacing:-.01em}
+.feat blockquote cite{display:block;font-family:"JetBrains Mono",monospace;font-style:normal;font-size:11px;letter-spacing:.14em;color:var(--soft);margin-top:16px;text-transform:uppercase}
+.feat .story p{color:var(--soft);margin-top:30px;max-width:46ch}
+.credits{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:6px 26px;font-size:15px;max-width:460px}
+.credits dt{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--soft);text-transform:uppercase;padding-top:3px}
+.feat .go{display:inline-block;margin-top:30px;font-weight:600;border-bottom:2px solid var(--rec);padding-bottom:3px}
+
+/* 6 ON SET — the people and the actual day */
+.onset{padding-block:130px;display:grid;grid-template-columns:repeat(12,1fr);gap:18px;align-items:start}
+.onset .txt{grid-column:1/6}
+.onset h2{font-weight:800;font-size:clamp(40px,5vw,80px);letter-spacing:-.05em;line-height:.92;margin:16px 0 22px}
+.onset .txt>p{color:var(--soft);max-width:42ch}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px;max-width:460px}
+.people div{border-top:2px solid var(--ink);padding-top:10px}.people b{display:block;font-size:19px}.people span{font-size:14px;color:var(--soft)}
+.ph{font-family:"JetBrains Mono",monospace;font-size:10px;color:var(--rec);letter-spacing:.1em;margin-top:10px;text-transform:uppercase}
+.collage{grid-column:7/13;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:70px;gap:10px}
+.collage figure{position:relative;overflow:hidden}
+.collage figcaption{position:absolute;left:10px;bottom:8px;color:#fff;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.c1{grid-column:1/5;grid-row:span 5}.c2{grid-column:5/7;grid-row:span 3}.c3{grid-column:5/7;grid-row:span 4}.c4{grid-column:1/5;grid-row:span 2;background:var(--ink);color:var(--paper);padding:16px 18px}
+.day{grid-column:1/13;margin-top:70px;display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--ink)}
+.day div{padding:16px 16px 0 0}.day .mono{color:var(--rec)}.day b{display:block;margin:6px 0 4px;font-size:18px}.day p{font-size:14.5px;color:var(--soft)}
+
+/* 7 CONTACT — night, footage behind, the letter, end credits */
+.contact{position:relative;background:var(--night);color:#efe8dc;padding-block:150px 0;overflow:hidden}
+.contact>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;filter:blur(2px) saturate(.8)}
+.contact .in{position:relative;z-index:2}
+.contact h2{font-weight:800;font-size:clamp(52px,9vw,160px);letter-spacing:-.06em;line-height:.84}
+.letter{margin-top:56px;max-width:1040px;font-family:"Instrument Serif",serif;font-size:clamp(26px,3vw,46px);line-height:1.38}
+.letter input{font:inherit;color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(239,232,220,.5);width:8.5em;padding:0 4px;outline:none}
+.letter input:focus{border-color:var(--rec)}.letter input::placeholder{color:rgba(239,232,220,.4);font-style:italic}
+.send{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:28px}
+.send button{font:600 16px "Inter Tight";background:var(--rec);color:#fff;border:0;padding:18px 30px;cursor:pointer}
+.send p{color:#b0a596;font-size:15px}.send a{color:#fff;border-bottom:1px solid rgba(255,255,255,.3)}
+.endcred{position:relative;z-index:2;margin-top:120px;padding-block:50px 40px;border-top:1px solid rgba(239,232,220,.15);display:grid;grid-template-columns:repeat(4,1fr);gap:24px;font-size:14px;color:#b0a596}
+.endcred .mono{color:#7d7366;display:block;margin-bottom:6px}.endcred a{color:#efe8dc}
+
+@media (max-width:900px){
+ header nav a:not(:last-child){display:none}
+ .hero .now{display:none}.hero .big{font-size:clamp(52px,15vw,90px)}
+ .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+ .mosaic>*{grid-column:span 1!important;grid-row:auto!important;aspect-ratio:3/4}
+ .mosaic>.b,.mosaic>.g{grid-column:1/-1!important;aspect-ratio:16/10}
+ .phil{grid-template-columns:1fr;padding-block:90px}.phil .screen{position:relative;top:0;height:60vh;order:-1}.phil .words{gap:60px;padding:40px 0 0}
+ .feat .below,.onset{grid-template-columns:1fr}.feat .below>*,.onset>*{grid-column:1!important}
+ .feat .below{margin-top:24px}.feat .portrait{max-width:70%}.feat .story{padding-top:20px}.feat .chap span{font-size:9px;padding:8px}
+ .collage{margin-top:30px}.day{grid-template-columns:1fr 1fr;row-gap:24px}
+ .letter input{width:100%;margin:6px 0}.endcred{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="pad"><a href="index.html" aria-label="Turtle House Productions home"><img src="media/logo-black.png" alt="Turtle House Productions"></a>
+<nav aria-label="Main"><a href="work.html">Work</a><a href="services/index.html">Services</a><a href="about.html">Studio</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<!-- 1 HERO -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <video src="media/v_resort.mp4" poster="media/r3.jpg" autoplay muted loop playsinline aria-label="Film excerpt"></video>
+  <div class="bars" aria-hidden="true"><i></i><i></i></div>
+  <p class="tc mono" aria-hidden="true"><span class="rec"></span><span id="tc">00:00:00:00</span></p>
+  <div class="in pad">
+    <h1 class="mono"><span class="rec"></span>Turtle House Productions — video production company, New Jersey &amp; New York City</h1>
+    <p class="big">Places, people<br>&amp; the light <span class="it">in between.</span></p>
+    <div class="low"><p>A small film studio in Weehawken, NJ. Films and photographs for restaurants, hotels, homes and the brands behind them.</p>
+      <div class="now"><a href="#work"><span class="mono">Now showing</span>Anyday Eatery</a><a href="#work"><span class="mono">Reel 02</span>Caviar service</a><a href="#story"><span class="mono">Feature</span>Thirty-eight years</a></div></div>
+  </div>
+</section>
+
+<!-- 2 SELECTED WORK -->
+<section class="work pad" id="work" aria-label="Selected work">
+  <div class="hd"><h2 class="rv">Selected<br><span class="it">films.</span></h2><p class="rv">Restaurants, hotels and brands we’ve filmed. Everything here plays — hover, or just keep scrolling.</p></div>
+  <div class="mosaic">
+    <a class="t a rv" href="services/restaurant-food-video-photography.html"><video data-src="media/reels/reel-anyday.mp4" poster="media/reels/reel-anyday.jpg" muted loop playsinline></video><span class="play mono">▶ Reel</span><div class="lab"><b>Anyday Eatery</b><span>Reels &amp; food photography · Boca Raton, FL</span></div></a>
+    <a class="t b rv" href="services/restaurant-food-video-photography.html"><img src="media/fina-table-spread.jpg" alt="Table spread at Fina" loading="lazy"><div class="lab"><b>Fina</b><span>Dinner service · photography</span></div></a>
+    <a class="t c rv" href="services/restaurant-food-video-photography.html"><video data-src="media/reels/reel-lespecialita-caviar.mp4" poster="media/reels/reel-lespecialita-caviar.jpg" muted loop playsinline></video><span class="play mono">▶ Reel</span><div class="lab"><b>Caviar service</b><span>Le Specialità</span></div></a>
+    <div class="t d cream rv"><div class="q"><span class="mono" style="color:var(--rec)">Why it works</span><p>Real light, real service, people who actually work there.</p></div></div>
+    <a class="t e rv" href="services/hotel-resort-video-production.html"><video data-src="media/reels/reel1.mp4" poster="media/reels/reel1.jpg" muted loop playsinline></video><span class="play mono">▶ Film</span><div class="lab"><b>A resort, slowly</b><span>Resort film · visual effects</span></div></a>
+    <a class="t f rv" href="services/restaurant-food-video-photography.html"><video data-src="media/reels/reel-cocktails.mp4" poster="media/reels/reel-cocktails.jpg" muted loop playsinline></video><span class="play mono">▶ Reel</span><div class="lab"><b>Cocktail program</b><span>Bar reel</span></div></a>
+    <a class="t g rv" href="services/hotel-resort-video-production.html"><img src="media/h3.jpg" alt="Hotel bar interior" loading="lazy"><div class="lab top"><b>The bar at night</b><span>Hospitality interiors</span></div></a>
+    <a class="t h rv" href="services/luxury-brand-video-production.html"><img src="media/sandwich-cheese-pull.jpg" alt="Sandwich campaign photograph" loading="lazy"><div class="lab"><b>Cheese pull</b><span>Product campaign</span></div></a>
+    <a class="t i rv" href="services/real-estate-video-photography.html"><video data-src="media/reels/reel-showroom.mp4" poster="media/reels/reel-showroom.jpg" muted loop playsinline></video><span class="play mono">▶ Series</span><div class="lab"><b>The showroom</b><span>Brand video series</span></div></a>
+  </div>
+</section>
+
+<!-- 3 PHILOSOPHY -->
+<section class="phil pad" aria-label="How we work">
+  <div class="words">
+    <div class="w" data-i="0"><span class="mono">01 — Light</span><h3 class="rv">We follow the light.</h3><p>Window light, candle light, the last hour of the day. We build the shoot around it instead of fighting it.</p></div>
+    <div class="w" data-i="1"><span class="mono">02 — Atmosphere</span><h3 class="rv">We keep the room <span class="it">alive.</span></h3><p>Small crew, quiet set. The noise of service, the clink of glasses, the way a place actually moves.</p></div>
+    <div class="w" data-i="2"><span class="mono">03 — People</span><h3 class="rv">We let people talk.</h3><p>No scripts. The owners, chefs and families who know a place best, in their own words.</p></div>
+    <div class="w" data-i="3"><span class="mono">04 — Detail</span><h3 class="rv">We stay for the <span class="it">details.</span></h3><p>The plating, the texture, the hands. The small things that make it feel like yours.</p></div>
+  </div>
+  <div class="screen" aria-hidden="true">
+    <img class="on" src="media/r4.jpg" alt="">
+    <video data-src="media/reels/reel-storytelling.mp4" poster="media/reels/reel-storytelling.jpg" muted loop playsinline></video>
+    <video data-src="media/films/hl-kitchen-3.mp4" poster="media/films/hl-kitchen-3.jpg" muted loop playsinline></video>
+    <img src="media/f6.jpg" alt="">
+    <span class="cap" id="capn">01 / 04</span>
+  </div>
+</section>
+
+<!-- 4 CATEGORIES -->
+<section class="cats" aria-label="What we film">
+  <div class="hd pad"><h2 class="rv">What we<br><span class="it">film.</span></h2><span class="mono">Drag or use the arrows →</span></div>
+  <div class="rail" id="rail">
+    <a class="cat" href="services/restaurant-food-video-photography.html"><div class="m"><video data-src="media/reels/reel-behind-scenes.mp4" poster="media/reels/reel-behind-scenes.jpg" muted loop playsinline></video></div><span class="n mono">01</span><h3>Restaurants</h3><p>Dining rooms, kitchens, menus, the hour before service.</p></a>
+    <a class="cat" href="services/hotel-resort-video-production.html"><div class="m"><video data-src="media/reels/reel3.mp4" poster="media/reels/reel3.jpg" muted loop playsinline></video></div><span class="n mono">02</span><h3>Hotels</h3><p>What a stay feels like, room by room.</p></a>
+    <a class="cat" href="services/real-estate-video-photography.html"><div class="m"><video data-src="media/reels/reel-zuma-kitchen.mp4" poster="media/reels/reel-zuma-kitchen.jpg" muted loop playsinline></video></div><span class="n mono">03</span><h3>Interiors</h3><p>Homes, renovations and design studios.</p></a>
+    <a class="cat" href="services/luxury-brand-video-production.html"><div class="m"><img src="media/sandwich-neon-window.jpg" alt="" loading="lazy"></div><span class="n mono">04</span><h3>Brands</h3><p>Product films and campaigns with a sense of place.</p></a>
+    <a class="cat" href="services/testimonial-video-production.html"><div class="m"><video data-src="media/films/hl-kitchen-2.mp4" poster="media/films/hl-kitchen-2.jpg" muted loop playsinline></video></div><span class="n mono">05</span><h3>Stories</h3><p>Documentary-style films with real clients.</p></a>
+    <a class="cat" href="services/interview-video-production.html"><div class="m"><video data-src="media/films/hl-kitchen-1.mp4" poster="media/films/hl-kitchen-1.jpg" muted loop playsinline></video></div><span class="n mono">06</span><h3>Interviews</h3><p>Founders and teams, lit and recorded properly.</p></a>
+  </div>
+  <div class="nav pad"><button type="button" data-d="-1" aria-label="Previous">←</button><button type="button" data-d="1" aria-label="Next">→</button></div>
+</section>
+
+<!-- 5 FEATURED -->
+<section class="feat pad" id="story" aria-label="Featured story">
+  <div class="k"><span class="mono"><span class="rec"></span>Feature · Woodbridge Kitchen &amp; Bath</span><span class="mono">Woodbridge, Virginia</span></div>
+  <h2 class="rv">Thirty-eight years,<br><span class="it">one kitchen.</span></h2>
+  <div class="scope rv"><video data-src="media/v_kitchen.mp4" poster="media/case/wkb-kitchen.jpg" muted loop playsinline aria-label="Excerpt from the homeowner film"></video>
+    <div class="chap" aria-hidden="true"><span class="on">01 · The house</span><span>02 · The kitchen</span><span>03 · In their words</span></div></div>
+  <div class="below">
+    <div class="story rv">
+      <blockquote>“We’ve lived here for 38 years now. Yeah, we just love it.”<cite>— The homeowners</cite></blockquote>
+      <p>The brief: let future clients meet the families who live with the work. No before-and-after slideshow, no script. One afternoon in the house, the new kitchen in window light, and a long conversation at the table.</p>
+      <dl class="credits"><dt>Client</dt><dd>Woodbridge Kitchen &amp; Bath</dd><dt>Format</dt><dd>Homeowner film · vertical cuts · stills</dd><dt>Runs on</dt><dd>Website, YouTube, Instagram, LinkedIn</dd></dl>
+      <a class="go" href="work/woodbridge-kitchen-bath.html">Watch the story →</a>
+    </div>
+    <div class="portrait rv"><img class="cover" src="media/case/wkb-couple.jpg" alt="The homeowner during the interview" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- 6 ON SET -->
+<section class="onset pad" aria-label="The studio">
+  <div class="txt"><span class="mono">On set</span><h2 class="rv">Small crew.<br><span class="it">Long attention span.</span></h2>
+    <p class="rv">Turtle House is two people and a crew that grows with the project. The people you talk to are the people behind the camera, from the first call to the final cut.</p>
+    <div class="people rv"><div><b>Olcay Kaya</b><span>Director · camera · edit</span></div><div><b>Leyla Akin</b><span>Producer · clients</span></div></div>
+    <p class="ph">Placeholder — confirm names &amp; roles</p></div>
+  <div class="collage rv">
+    <figure class="c1"><img class="cover" src="media/b1.jpg" alt="Monitor on set during a food shoot" loading="lazy"><figcaption>Take 04 · plating</figcaption></figure>
+    <figure class="c2"><img class="cover" src="media/b2.jpg" alt="Camera rig on location" loading="lazy"><figcaption>Rig check</figcaption></figure>
+    <figure class="c3"><img class="cover" src="media/b3.jpg" alt="Light setup in the studio" loading="lazy"><figcaption>Pre-light</figcaption></figure>
+    <div class="c4"><span class="mono" style="color:var(--rec)">Kit</span><p style="font-size:14px;margin-top:6px;color:#cfc4b4">Cinema camera, prime lenses, lav and boom audio, drone where permitted.</p></div>
+  </div>
+  <div class="day rv">
+    <div><span class="mono">Before</span><b>A conversation</b><p>What it’s for, who it’s for, where it will live.</p></div>
+    <div><span class="mono">Plan</span><b>Shot list</b><p>Schedule, locations and a clear quote.</p></div>
+    <div><span class="mono">Morning</span><b>Pre-light</b><p>We find the light before the people arrive.</p></div>
+    <div><span class="mono">Afternoon</span><b>Rolling</b><p>Video and stills in the same visit.</p></div>
+    <div><span class="mono">After</span><b>The cut</b><p>Edit, color, sound, with your notes.</p></div>
+    <div><span class="mono">Delivered</span><b>Every format</b><p>Website, listings, Reels, YouTube.</p></div>
+  </div>
+</section>
+
+<!-- 7 CONTACT -->
+<section class="contact pad" id="contact" aria-label="Contact">
+  <video data-src="media/hero.mp4" muted loop playsinline aria-hidden="true"></video>
+  <div class="in">
+    <span class="mono" style="color:#9e9384"><span class="rec"></span>Next scene</span>
+    <h2 class="rv" style="margin-top:18px">Tell us what<br>you’re <span class="it">making.</span></h2>
+    <form class="letter rv" id="letter" onsubmit="return send(event)">
+      Hi Olcay, I’m <input name="n" placeholder="your name" aria-label="Your name" required> from <input name="c" placeholder="company" aria-label="Company">.
+      We’re working on <input name="w" placeholder="a new menu" aria-label="What you are working on" style="width:11em"> and would love to talk about <input name="t" placeholder="a film" aria-label="What you need">.
+      Reach me at <input name="e" type="email" placeholder="email" aria-label="Your email" required style="width:11em">.
+    </form>
+    <div class="send"><button form="letter" type="submit">Send the note →</button><p>or <a href="mailto:hi@turtlehouseproductions.com">hi@turtlehouseproductions.com</a> · <a href="tel:+14074709303">407 470 9303</a></p></div>
+  </div>
+  <footer class="endcred">
+    <div><span class="mono">A film studio by</span>Turtle House Productions<br>Weehawken, New Jersey</div>
+    <div><span class="mono">Filming in</span>New Jersey · New York City<br>Washington, DC</div>
+    <div><span class="mono">Watch</span><a href="https://www.instagram.com/turtlehouseprod/" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@TurtleHouseVideo" rel="noopener">YouTube</a></div>
+    <div><span class="mono">Read</span><a href="work.html">Work</a> · <a href="services/index.html">Services</a> · <a href="blog/index.html">Journal</a><br>© 2026</div>
+  </footer>
+</section>
+</main>
+
+<script>
+(function(){
+  var d=document;
+  setTimeout(function(){d.getElementById('hero').classList.add('open')},250);
+  var tc=d.getElementById('tc'),f=0;setInterval(function(){f++;var s=Math.floor(f/24),p=function(n){return('0'+n).slice(-2)};tc.textContent='00:'+p(Math.floor(s/60)%60)+':'+p(s%60)+':'+p(f%24)},1000/24);
+  var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}})},{threshold:.12});
+  d.querySelectorAll('.rv').forEach(function(el){rv.observe(el)});
+  /* videos load and play only while visible */
+  var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;var p=v.play();if(p)p.catch(function(){})}else v.pause()})},{rootMargin:'200px'});
+  d.querySelectorAll('video[data-src]').forEach(function(v){if(!v.closest('.screen'))vo.observe(v)});
+  /* philosophy: one screen, four scenes */
+  var sc=[].slice.call(d.querySelectorAll('.phil .screen>img,.phil .screen>video')),cap=d.getElementById('capn');
+  var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var i=+e.target.dataset.i;
+    d.querySelectorAll('.phil .w').forEach(function(w){w.classList.toggle('on',w===e.target)});
+    sc.forEach(function(m,k){m.classList.toggle('on',k===i);if(m.tagName==='VIDEO'){if(k===i){if(!m.src)m.src=m.dataset.src;var p=m.play();if(p)p.catch(function(){})}else m.pause()}});
+    cap.textContent='0'+(i+1)+' / 04'})},{rootMargin:'-45% 0px -45% 0px'});
+  d.querySelectorAll('.phil .w').forEach(function(w){wo.observe(w)});
+  /* rail arrows */
+  var rail=d.getElementById('rail');d.querySelectorAll('.cats .nav button').forEach(function(b){b.onclick=function(){rail.scrollBy({left:rail.querySelector('.cat').offsetWidth*1.05*b.dataset.d,behavior:'smooth'})}});
+  /* feature chapters follow the clip */
+  var fv=d.querySelector('.feat video'),ch=d.querySelectorAll('.feat .chap span');
+  if(fv)fv.addEventListener('timeupdate',function(){if(!fv.duration)return;var k=Math.min(2,Math.floor(fv.currentTime/fv.duration*3));ch.forEach(function(c,i){c.classList.toggle('on',i===k)})});
+})();
+function send(e){e.preventDefault();var f=e.target,v=function(k){return f[k].value.trim()};
+  var body='Hi Olcay,\n\nI’m '+v('n')+(v('c')?' from '+v('c'):'')+'. We’re working on '+(v('w')||'a project')+' and would love to talk about '+(v('t')||'a film')+'.\n\nReach me at '+v('e')+'.';
+  location.href='mailto:hi@turtlehouseproductions.com?subject='+encodeURIComponent('New project — '+(v('c')||v('n')))+'&body='+encodeURIComponent(body);return false}
+</script>
+</body>
+</html>
