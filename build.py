@@ -220,7 +220,10 @@ def home():
     REELS = H["reels"]
     ico = {"h":'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',"c":'<path d="M20 12a8 8 0 1 1-3.2-6.4L20 4v5h-5"/>',"s":'<path d="M21 3 3 10l7 3 3 7z"/>'}
     side = "".join(f'<span class="gb glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">{v}</svg></span>' for v in ico.values())
-    phones = "".join(f'''<figure class="phone" style="--i:{i}"><video data-src="media/{F(r['video'])}" poster="media/{F(r.get('poster',''))}" muted loop playsinline preload="none" aria-label="{esc(r['caption'])}"></video>
+    def rcat(c):
+        c=c.lower()
+        return "hotels" if ("resort" in c or "hotel" in c) else "homes" if ("kitchen" in c or "showroom" in c or "home" in c) else "restaurants"
+    phones = "".join(f'''<figure class="phone" style="--i:{i}" data-cat="{rcat(r['caption'])}"><video data-src="media/{F(r['video'])}" poster="media/{F(r.get('poster',''))}" muted loop playsinline preload="none" aria-label="{esc(r['caption'])}"></video>
 <div class="ph-ui"><span class="chip glass"><i class="dot"></i>@turtlehouseprod</span><div class="ph-side">{side}</div><figcaption class="glass">{esc(r['caption'])}</figcaption></div></figure>''' for i,r in enumerate(REELS))
     STK = [(F(x["image"]), x["title"], x["text"]) for x in H["photos"]]
     stack = "".join(f'<figure class="card" style="--i:{i}"><img src="media/{f}" alt="{esc(t) if "photograph" in t.lower() else esc(t)+" photography"} by Turtle House Productions" loading="lazy"><figcaption class="glass"><span class="mono">0{i+1} / 0{len(STK)}</span><b>{t}</b><span>{d}</span></figcaption></figure>' for i,(f,t,d) in enumerate(STK))
@@ -242,6 +245,7 @@ def home():
 <div class="cta-row"><a class="btn" href="contact.html">Start a project {ARR}</a><a class="btn ghost" href="work.html">See the work</a></div></div></div>
 <div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i></div></div>
 </section>
+<section class="clients-strip" aria-label="Selected clients"><div class="wrap"><p class="mono eyebrow">Selected clients</p><ul><li>Samsung</li><li>Kérastase</li><li>Le Méridien</li><li>Regnum Carya</li><li>Woodbridge Kitchen &amp; Bath</li><li>Anyday Eatery</li></ul></div></section>
 
 <section class="statement"><div class="wrap"><div class="mono eyebrow">01 — What we do</div>
 <p>{H["statement"]}</p></div></section>
@@ -251,7 +255,7 @@ def home():
 
 <section class="reels sec" aria-label="Reels"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">02 — Short-form video</p><h2 class="h-xl">{H["reels_h2"]}</h2></div>
 <p class="lead">{H["reels_text"]}</p></div></div>
-<div class="phones" data-group>{phones}</div><div class="wrap reels-cta"><button class="rbtn glass-l" data-dir="-1" aria-label="Previous reels">←</button><button class="rbtn glass-l" data-dir="1" aria-label="Next reels">→</button><a class="btn" href="{IG}" rel="noopener">More on Instagram {ARR}</a></div></section>
+<div class="wrap rfil" role="group" aria-label="Filter reels"><button class="on" data-f="all">All</button><button data-f="restaurants">Restaurants &amp; bars</button><button data-f="hotels">Hotels &amp; resorts</button><button data-f="homes">Homes &amp; kitchens</button></div><div class="phones" data-group>{phones}</div><div class="wrap reels-cta"><button class="rbtn glass-l" data-dir="-1" aria-label="Previous reels">←</button><button class="rbtn glass-l" data-dir="1" aria-label="Next reels">→</button><a class="btn" href="{IG}" rel="noopener">More on Instagram {ARR}</a></div></section>
 
 <section class="sec" id="services"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">03 — Services</p><h2 class="h-xl">{H["services_h2"]}</h2></div>
 <a class="btn ghost" href="services/index.html">All services {ARR}</a></div>
