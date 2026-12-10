@@ -497,11 +497,6 @@ footer.fx{padding:var(--s7) 0 var(--s4)}
 @keyframes recb{50%{opacity:.25}}
 .fx-btn{white-space:nowrap}.fx-btn svg{width:18px;height:18px}
 
-/* selected clients strip */
-.clients-strip{padding:var(--s6) 0;border-bottom:1px solid var(--line)}
-.clients-strip ul{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:14px 0;margin-top:var(--s3)}
-.clients-strip li{font:400 clamp(26px,3.2vw,44px)/1.1 var(--f-serif);color:var(--ink);display:flex;align-items:center}
-.clients-strip li:not(:last-child)::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--rec);margin:0 clamp(14px,2vw,28px)}
 /* reel filter chips */
 .rfil{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:var(--s4)}
 .rfil button{font:500 12px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}

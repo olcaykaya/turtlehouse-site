@@ -245,7 +245,6 @@ def home():
 <div class="cta-row"><a class="btn" href="contact.html">Start a project {ARR}</a><a class="btn ghost" href="work.html">See the work</a></div></div></div>
 <div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i></div></div>
 </section>
-<section class="clients-strip" aria-label="Selected clients"><div class="wrap"><p class="mono eyebrow">Selected clients</p><ul><li>Samsung</li><li>Kérastase</li><li>Le Méridien</li><li>Regnum Carya</li><li>Woodbridge Kitchen &amp; Bath</li><li>Anyday Eatery</li></ul></div></section>
 
 <section class="statement"><div class="wrap"><div class="mono eyebrow">01 — What we do</div>
 <p>{H["statement"]}</p></div></section>
