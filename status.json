@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T14:29:14-0500",
+ "ts": "2026-12-11T15:29:30-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 7,
-  "last_line": "2026-12-11 14:24:09 claude -> Tamam kanka, Merve ve Alejandro'yu Le Specialità müşterisi olarak kaydettim. Bundan sonra "
+  "last_line": "2026-12-11 14:47:03 notify sent 20261211-144703-watch.txt"
  },
  "jobs": {
   "company": {
@@ -40,7 +40,7 @@
   "followers": 964,
   "posts": 188,
   "last_post": "2026-10-23T23:39:41+0000",
-  "stories_live": 0
+  "stories_live": 1
  },
  "disk_free_gb": 256.3
 }
