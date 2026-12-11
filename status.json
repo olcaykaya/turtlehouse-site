@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-11T10:23:41-0500",
+ "ts": "2026-12-11T11:23:52-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-11 10:22:44",
+  "last_claude_ok": "2026-12-11 10:24:14",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 6,
-  "last_line": "2026-12-11 10:22:44 claude -> Kanka sıradaki reel hazır: Woodbridge \"This or That\", dolap kulpu (33 sn, kapak ilk temiz "
+  "last_line": "2026-12-11 10:34:49 job tools/zoho_send.py 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 257.0
+ "disk_free_gb": 256.7
 }
