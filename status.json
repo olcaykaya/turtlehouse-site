@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T23:31:19-0500",
+ "ts": "2026-12-11T00:02:41-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 3,
-  "last_line": "2026-12-10 21:01:09 claude -> Bekleyen işim `tools/jobcheck.py` idi; düzelttim ve test ettim.  - **Sorun:** jobcheck blo"
+  "last_line": "2026-12-11 00:02:41 bot started"
  },
  "jobs": {
   "company": {
