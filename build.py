@@ -629,4 +629,8 @@ import os as _os
 if _os.path.isdir("private"):
     _os.makedirs("dist/p", exist_ok=True)
     for _f in _os.listdir("private"):
-        _sh.copy(_os.path.join("private", _f), "dist/p/")
+        _src = _os.path.join("private", _f)
+        if _os.path.isdir(_src):  # private web pages: private/<name>/index.html -> /p/<name>/
+            _sh.copytree(_src, _os.path.join("dist/p", _f), dirs_exist_ok=True)
+        else:
+            _sh.copy(_src, "dist/p/")
