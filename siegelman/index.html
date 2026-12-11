@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Siegelman Stable × Turtle House</title>
+<meta name="claude:search" content="A one-page film proposal for a holiday pop-up store, from a video production studio. It walks through the idea, four playable reference videos and a six-step shooting plan, ending with a contact call to action. Warm cream editorial layout with large type; works as a pitch deck on the web.">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F3ECE1; --card:#E9E0D2; --ink:#161513; --muted:#6E6860; --line:#D8CDBD; --accent:#A8322D; --navy:#1D2740;
+    --pad:clamp(20px,5vw,72px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+  .top{display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+  section{padding:clamp(56px,9vw,120px) 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:18px}
+  h1{font-size:clamp(48px,10vw,128px);font-weight:800;line-height:.95;letter-spacing:-.035em}
+  h1 em{font-style:italic;font-weight:400;font-family:'Instrument Serif',Georgia,serif;letter-spacing:-.01em}
+  .navy{background:var(--navy);color:#F3ECE1;box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax);border-bottom:0}
+  .navy .lead,.navy .meta,.navy .top{color:rgba(243,236,225,.68)}
+  .navy .top{border-color:rgba(243,236,225,.16)}
+  .navy .eyebrow{color:#E8A496}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--accent)}
+  h2{font-size:clamp(36px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1}
+  .lead{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:620px;margin-top:22px}
+  .hero{padding-top:0}
+  .hero .inner{padding-top:clamp(48px,9vw,130px)}
+  .hero .meta{margin-top:40px;font-size:14px;color:var(--muted)}
+
+  /* idea */
+  .idea-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:start}
+  .beats{list-style:none;border-top:1px solid var(--line)}
+  .beats li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .beats b{font-size:18px;font-weight:700}
+  .beats span{color:var(--muted);font-size:16px;align-self:center}
+
+  /* references */
+  .refs-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+  .refs-head .lead{margin-top:14px}
+  .refs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+  .ref.wide{grid-column:1/-1}
+  .frame{position:relative;border-radius:14px;overflow:hidden;background:#1c1a17;cursor:pointer}
+  .frame video{display:block;width:100%;height:100%;object-fit:cover}
+  .ref .frame{aspect-ratio:9/16}
+  .ref.wide .frame{aspect-ratio:5/4;max-width:820px;margin:0 auto}
+  .ref.wide .cap{max-width:820px;margin:0 auto}
+  .play{position:absolute;inset:0;margin:auto;width:68px;height:68px;border:0;border-radius:50%;background:rgba(243,236,225,.92);cursor:pointer;display:grid;place-items:center;transition:opacity .2s,transform .2s;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .play::after{content:"";margin-left:5px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--navy)}
+  .frame:hover .play{transform:scale(1.06)}
+  .frame.on .play{opacity:0;pointer-events:none}
+  .num{position:absolute;left:12px;top:12px;background:rgba(243,236,225,.92);color:var(--ink);font:700 12px Inter,sans-serif;border-radius:999px;padding:5px 10px}
+  .cap{padding:14px 2px 0}
+  .cap b{display:block;font-size:17px}
+  .cap span{color:var(--muted);font-size:14px}
+
+  /* plan */
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:clamp(28px,4vw,48px);counter-reset:s}
+  .steps li{background:var(--card);border-radius:14px;padding:18px 16px 20px;counter-increment:s}
+  .steps li::before{content:"0" counter(s);display:block;font:italic 400 28px/1 'Instrument Serif',Georgia,serif;color:var(--accent);margin-bottom:22px}
+  .steps li b{font-size:17px;line-height:1.2;display:block}
+  .deliver{display:grid;grid-template-columns:1fr;gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,64px);align-items:end}
+  .deliver p{font-size:clamp(17px,1.8vw,20px)}
+  .deliver p+p{color:var(--muted);margin-top:6px}
+  .next .lead{max-width:680px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .btns a{color:var(--navy);background:#F3ECE1;text-decoration:none;font-weight:600;font-size:15px;padding:13px 20px;border-radius:999px}
+  .btns a.ghost{background:transparent;color:#F3ECE1;border:1px solid rgba(243,236,225,.35)}
+  .sig{margin-top:48px;font-size:14px;color:rgba(243,236,225,.68)}
+  .sig b{color:#F3ECE1;display:block;font-size:16px}
+  .sig a{color:inherit}
+  footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:inherit}
+
+  @media (max-width:900px){
+    .idea-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .deliver{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .top span:last-child{display:none}
+    .beats li{grid-template-columns:1fr;gap:2px}
+    /* swipeable reels on phones */
+    .refs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 6px;scrollbar-width:none}
+    .refs::-webkit-scrollbar{display:none}
+    .ref{flex:0 0 76%;scroll-snap-align:center}
+    .ref.wide{flex-basis:88%;order:3}
+    .ref.wide .frame{aspect-ratio:5/4}
+    .ref:nth-child(4){order:4}
+    .swipe{display:block!important}
+    .steps{grid-template-columns:1fr 1fr}
+    .steps li::before{margin-bottom:14px}
+  }
+  .swipe{display:none;font-size:13px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero navy">
+    <div class="top"><span>Siegelman Stable × Turtle House</span><span>Holiday Homecoming · 430 W Broadway</span></div>
+    <div class="inner">
+    <div class="eyebrow">A short film idea</div>
+    <h1>The store,<br><em>as it feels.</em></h1>
+    <p class="lead">A short film for the Holiday Homecoming pop-up, before it closes on December 23.</p>
+    <p class="meta">Turtle House Productions · Weehawken, NJ</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="idea-grid">
+      <div>
+        <div class="eyebrow">01</div>
+        <h2>The idea</h2>
+        <p class="lead">Your feed already shows the build and the opening. What's missing is the finished space full of people: the crowd, the reactions, something tried on and bought.</p>
+      </div>
+      <ul class="beats">
+        <li><b>The crowd</b><span>coming in from West Broadway, the buzz inside</span></li>
+        <li><b>The pieces</b><span>hats, knits, jackets up close</span></li>
+        <li><b>The reactions</b><span>trying on, the mirror, friends weighing in</span></li>
+        <li><b>The coffee bar</b><span>the pour, the first sip</span></li>
+        <li><b>The purchase</b><span>the bag, the smile, back out into SoHo</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="refs-head">
+      <div>
+        <div class="eyebrow">02</div>
+        <h2>References</h2>
+        <p class="lead">The feel we're going for, color-graded to Siegelman Stable's own palette. Tap a video to play.</p>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="ref">
+        <div class="frame"><video src="v/ref01.mp4" poster="v/ref01.jpg" playsinline preload="none"></video><span class="num">01</span><button class="play" aria-label="Play video"></button></div>
+        <figcaption class="cap"><b>Peak Performance</b><span>Product details + crowd energy</span></figcaption>
+      </figure>
+      <figure class="ref">
+        <div class="frame"><video src="v/ref02.mp4" poster="v/ref02.jpg" playsinline preload="none"></video><span class="num">02</span><button class="play" aria-label="Play video"></button></div>
+        <figcaption class="cap"><b>The North Face, Williamsburg</b><span>The line outside, fast inside</span></figcaption>
+      </figure>
+      <figure class="ref">
+        <div class="frame"><video src="v/ref04.mp4" poster="v/ref04.jpg" playsinline preload="none"></video><span class="num">03</span><button class="play" aria-label="Play video"></button></div>
+        <figcaption class="cap"><b>Coffee bar moment</b><span>Entrance, the pour, a smile</span></figcaption>
+      </figure>
+      <figure class="ref wide">
+        <div class="frame"><video src="v/ref03.mp4" poster="v/ref03.jpg" playsinline preload="none"></video><span class="num">04</span><button class="play" aria-label="Play video"></button></div>
+        <figcaption class="cap"><b>Event recap</b><span>Many moments, one rhythm</span></figcaption>
+      </figure>
+    </div>
+    <p class="swipe">Swipe for more →</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">03</div>
+    <h2>The plan</h2>
+    <ol class="steps">
+      <li><b>Outside</b></li>
+      <li><b>Through the door</b></li>
+      <li><b>Coffee bar</b></li>
+      <li><b>The pieces</b></li>
+      <li><b>Trying on</b></li>
+      <li><b>Last look</b></li>
+    </ol>
+    <div class="deliver">
+      <div>
+        <p><b>One afternoon while the store is open.</b></p>
+        <p>A vertical film for Instagram (30–45 sec), a horizontal cut for your site, plus a few short edits and stills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="navy next">
+    <div class="eyebrow">Next step</div>
+    <h2>We're just across <span class="serif" style="color:#E8A496">the river.</span></h2>
+    <p class="lead">Happy to stop by the shop this week, walk through it with you, and shoot on a day that suits you, before the 23rd.</p>
+    <div class="btns">
+      <a href="mailto:hi@turtlehouseproductions.com?subject=Siegelman%20Stable%20%C3%97%20Turtle%20House">hi@turtlehouseproductions.com</a>
+      <a class="ghost" href="tel:+14074709303">407 470 9303</a>
+    </div>
+    <p class="sig"><b>Leyla</b>Turtle House Productions · <a href="https://turtlehouseproductions.com">turtlehouseproductions.com</a> · @turtlehouseprod</p>
+  </section>
+</div>
+
+<script>
+{
+  const frames=[...document.querySelectorAll('.frame')];
+  const stop=f=>{const v=f.querySelector('video');v.pause();f.classList.remove('on')};
+  frames.forEach(f=>{
+    const v=f.querySelector('video');
+    f.addEventListener('click',()=>{
+      if(f.classList.contains('on')){stop(f);return}
+      frames.forEach(o=>o!==f&&stop(o));
+      f.classList.add('on'); v.play().catch(()=>f.classList.remove('on'));
+    });
+    v.addEventListener('ended',()=>{stop(f);v.currentTime=0;v.load()});
+  });
+}
+</script>
+</body>
+</html>
