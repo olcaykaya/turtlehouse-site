@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-10T18:28:28-0500",
+ "ts": "2026-12-10T19:29:01-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-10 18:03:03",
+  "last_claude_ok": "2026-12-10 19:01:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 5,
-  "last_line": "2026-12-10 18:16:40 job tools/zoho_mail.py 0"
+  "last_line": "2026-12-10 19:01:09 claude -> 🐢 Bugün: • Story: Regnum wordmark gitti (8.7 puan). Diğer 2 aday elendi. • Blog: otel vide"
  },
  "jobs": {
   "company": {
@@ -15,7 +15,7 @@
    "email-pm": "2026-12-10",
    "site": "2026-12-07",
    "blog": "2026-12-10",
-   "manager": "2026-12-09",
+   "manager": "2026-12-10",
    "improve": "2026-12-09",
    "gbp": "2026-12-10",
    "growth": "2026-12-08",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 260.2
+ "disk_free_gb": 260.3
 }
