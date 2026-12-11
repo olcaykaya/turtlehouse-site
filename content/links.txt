@@ -1,0 +1,4 @@
+# Private short links -> turtlehouseproductions.com/go/<slug>
+# One per line: slug  target-url   (Figma, PDF, Drive, anything). Not shown anywhere on the site, not indexed.
+# Private PDFs/files can also go in the private/ folder -> turtlehouseproductions.com/p/<file>
+siegelman  https://turtlehouseproductions.com/p/siegelman-stable.pdf

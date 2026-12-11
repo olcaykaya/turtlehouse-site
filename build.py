@@ -184,6 +184,20 @@ def closing(p, h2="Have a project<br>in <em>mind?</em>", text="Tell us what you 
     return f'''<section class="close"><div class="wrap"><p class="mono eyebrow">Contact</p><h2 class="h-xl"><a href="{p}contact.html">{h2}</a></h2><p class="lead" style="margin-top:var(--s3)">{text}</p>
 <div class="contact-grid"><div><span class="mono">Call us</span><a href="tel:{TEL}">{PHONE}</a></div><div><span class="mono">Email us</span><a href="mailto:{EMAIL}">{EMAIL}</a></div><div><span class="mono">See more</span><a href="{href}">{lbl} →</a></div></div></div></section>'''
 
+# private short links (Olcay): content/links.txt lines "slug  https://target" -> turtlehouseproductions.com/go/slug (302, not linked on site, noindex)
+def _private_links():
+    import pathlib
+    f = pathlib.Path(__file__).parent / "content" / "links.txt"
+    out = []
+    if f.exists():
+        for ln in f.read_text().splitlines():
+            ln = ln.strip()
+            if ln and not ln.startswith("#") and len(ln.split()) >= 2:
+                slug, url = ln.split()[:2]
+                out.append(f"/go/{slug}  {url}  302")
+    return "\n".join(out) + ("\n" if out else "")
+PRIVATE_LINKS = _private_links()
+
 def write(path, s):
     full = os.path.join(OUT, path); os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w").write(s)
@@ -509,9 +523,9 @@ def seo_files():
     urls = ["/","/remodeling.html","/services/","/areas/","/work.html","/about.html","/contact.html"]+[f"/services/{s['slug']}.html" for s in SERVICES]+[f"/areas/{a['slug']}.html" for a in AREAS]+["/blog/"]+BLOG_URLS
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{BASE}{u}</loc></url>" for u in urls)+"</urlset>")
     write("_redirects", "\n".join(["/post/:slug  /blog/:slug  301", "/blog-1  /blog/  301", "/portfolio  /work  301", "/works  /work  301", "/our-work  /work  301",
-        "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n")
-    write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {BASE}/sitemap.xml\n")
+        "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n" + PRIVATE_LINKS)
+    write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n/p/*\n  X-Robots-Tag: noindex, nofollow\n/go/*\n  X-Robots-Tag: noindex, nofollow\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /p/\nDisallow: /go/\nSitemap: {BASE}/sitemap.xml\n")
     return len(urls)
 
 
@@ -609,3 +623,10 @@ print("pages:", seo_files(), "->", OUT)
 import shutil as _sh, glob as _g
 for _f in _g.glob(str(ROOT / "static-preview" / "*.html")) if "ROOT" in globals() else _g.glob("static-preview/*.html"):
     _sh.copy(_f, "dist/")
+
+# private files (not linked, noindex) -> /p/<file>
+import os as _os
+if _os.path.isdir("private"):
+    _os.makedirs("dist/p", exist_ok=True)
+    for _f in _os.listdir("private"):
+        _sh.copy(_os.path.join("private", _f), "dist/p/")
