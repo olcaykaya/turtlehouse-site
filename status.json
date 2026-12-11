@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-10T20:29:49-0500",
+ "ts": "2026-12-10T21:29:51-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-10 19:01:09",
+  "last_claude_ok": "2026-12-10 21:01:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 3,
-  "last_line": "2026-12-10 19:01:09 claude -> 🐢 Bugün: • Story: Regnum wordmark gitti (8.7 puan). Diğer 2 aday elendi. • Blog: otel vide"
+  "last_line": "2026-12-10 21:01:09 claude -> Bekleyen işim `tools/jobcheck.py` idi; düzelttim ve test ettim.  - **Sorun:** jobcheck blo"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-12-07",
    "blog": "2026-12-10",
    "manager": "2026-12-10",
-   "improve": "2026-12-09",
+   "improve": "2026-12-10",
    "gbp": "2026-12-10",
    "growth": "2026-12-08",
    "outreach": "2026-12-02",
