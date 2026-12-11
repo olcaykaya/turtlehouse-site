@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-11T13:28:45-0500",
+ "ts": "2026-12-11T14:29:14-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-11 10:24:14",
+  "last_claude_ok": "2026-12-11 14:24:09",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 7,
-  "last_line": "2026-12-11 13:09:15 job tools/zoho_send.py 0"
+  "last_line": "2026-12-11 14:24:09 claude -> Tamam kanka, Merve ve Alejandro'yu Le Specialità müşterisi olarak kaydettim. Bundan sonra "
  },
  "jobs": {
   "company": {
