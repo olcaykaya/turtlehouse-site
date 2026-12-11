@@ -69,6 +69,11 @@
   .deliver{display:grid;grid-template-columns:1fr;gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,64px);align-items:end}
   .deliver p{font-size:clamp(17px,1.8vw,20px)}
   .deliver p+p{color:var(--muted);margin-top:6px}
+  .who{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,72px);align-items:end}
+  .who .lead{margin-top:0;color:var(--ink)}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+  @media (max-width:900px){.who{grid-template-columns:1fr}}
   .next .lead{max-width:680px}
   .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
   .btns a{color:var(--navy);background:#F3ECE1;text-decoration:none;font-weight:600;font-size:15px;padding:13px 20px;border-radius:999px}
@@ -174,6 +179,22 @@
       <div>
         <p><b>One afternoon while the store is open.</b></p>
         <p>A vertical film for Instagram (30–45 sec), a horizontal cut for your site, plus a few short edits and stills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="who">
+      <div>
+        <div class="eyebrow">Who we are</div>
+        <h2>Turtle House <span class="serif">Productions</span></h2>
+      </div>
+      <div>
+        <p class="lead">A small video and photo studio across the river in Weehawken. We've shot for brands like Samsung, Kérastase and Regnum Carya, and these days film hotels, restaurants and homes around New York and New Jersey.</p>
+        <div class="links">
+          <a href="https://turtlehouseproductions.com">See our work →</a>
+          <a href="https://instagram.com/turtlehouseprod">Instagram @turtlehouseprod</a>
+        </div>
       </div>
     </div>
   </section>
