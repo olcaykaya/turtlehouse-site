@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T07:03:48-0500",
+ "ts": "2026-12-11T08:47:24-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 5,
-  "last_line": "2026-12-11 07:03:36 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-11 08:32:17 claude <- [Story tasarımcısı — sabah, otomatik] CLAUDE.md'deki 'Morning pitch' adımlarını uygula. Ol"
  },
  "jobs": {
   "company": {
@@ -37,7 +37,7 @@
   }
  },
  "instagram": {
-  "followers": 966,
+  "followers": 964,
   "posts": 188,
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
