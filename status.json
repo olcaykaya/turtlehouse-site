@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T18:30:44-0500",
+ "ts": "2026-12-11T19:31:07-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 7,
-  "last_line": "2026-12-11 16:20:32 job tools/zoho_search.py 0"
+  "last_line": "2026-12-11 18:56:23 notify sent 20261211-1856-hunter.txt"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-49"
   },
   "mail": {
-   "checked": "2026-12-11T12:53",
-   "last_uid": 1301
+   "checked": "2026-12-11T18:52",
+   "last_uid": 1304
   }
  },
  "instagram": {
