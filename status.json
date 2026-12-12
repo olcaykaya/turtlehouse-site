@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T00:32:30-0500",
+ "ts": "2026-12-12T01:36:54-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 7,
-  "last_line": "2026-12-11 23:12:15 job tools/check_urls.py 0"
+  "last_line": "2026-12-12 01:36:54 job tools/gemini_ask.py 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 1
  },
- "disk_free_gb": 255.1
+ "disk_free_gb": 254.9
 }
