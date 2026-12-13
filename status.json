@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-13T09:45:27-0500",
+ "ts": "2026-12-13T10:45:57-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-13 08:34:10",
+  "last_claude_ok": "2026-12-13 10:03:42",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 0,
-  "last_line": "2026-12-13 08:34:10 claude -> Günaydın 🐢  Bugün bir trend story'si var: masada dosya destesi, başlığı \"The real files.\" "
+  "last_line": "2026-12-13 10:03:42 claude -> Haftalık Instagram dersi bitti. Rapor `agent/reports/2026-12-13-ig-lesson.md` dosyasında, "
  },
  "jobs": {
   "company": {
@@ -29,7 +29,7 @@
    "done": "2026-12-10"
   },
   "weekly": {
-   "done": "2026-49"
+   "done": "2026-50"
   },
   "mail": {
    "checked": "2026-12-11T18:52",
