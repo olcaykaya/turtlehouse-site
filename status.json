@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-14T10:55:00-0500",
+ "ts": "2026-12-14T11:55:13-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-14 10:54:02",
+  "last_claude_ok": "2026-12-14 11:12:01",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 17,
-  "last_line": "2026-12-14 10:54:02 claude -> The post still isn't live, so I wrote \"DURUM: SORUN\" in the report and left it for the Müd"
+  "last_line": "2026-12-14 11:32:25 job tools/zoho_send.py 0"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-10",
    "email-pm": "2026-12-10",
-   "site": "2026-12-07",
+   "site": "2026-12-14",
    "blog": "2026-12-14",
    "manager": "2026-12-10",
    "improve": "2026-12-10",
@@ -32,8 +32,8 @@
    "done": "2026-50"
   },
   "mail": {
-   "checked": "2026-12-11T18:52",
-   "last_uid": 1304
+   "checked": "2026-12-14T11:11",
+   "last_uid": 1309
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 252.1
+ "disk_free_gb": 249.4
 }
