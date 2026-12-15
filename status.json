@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-15T16:12:26-0500",
+ "ts": "2026-12-15T17:12:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-15 10:01:45",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 3,
+  "poll_errors_24h": 2,
   "last_line": "2026-12-15 13:11:17 job tools/zoho_send.py 0"
  },
  "jobs": {
