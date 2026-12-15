@@ -21,7 +21,7 @@
     gsap.to(intro,{clipPath:'inset(0% 0% 100% 0%)',duration:1.1,ease:'expo.inOut',delay:1.3,onComplete:function(){intro.remove()}})}}
   var lines=d.querySelectorAll('.hero2 h1 .ln>span, .page-hero h1 .ln>span');
   if(lines.length&&!RM){gsap.from(lines,{yPercent:110,duration:1.3,stagger:.09,ease:EASE,delay:D});
-    gsap.from('.hero2-eyebrow, .hero2-row .lead, .hero2-row .cta-row, .hero2 .chip, .page-hero .lead, .page-hero .cta-row, .crumbs',{y:24,opacity:0,duration:1.1,stagger:.08,ease:EASE,delay:D+.4});
+    gsap.from('.hx-k span, .hx-p, .hx-cta, .hx-credit, .page-hero .lead, .page-hero .cta-row, .crumbs',{y:24,opacity:0,duration:1.1,stagger:.08,ease:EASE,delay:D+.4});
     }
 
   /* viewfinder timecode */
@@ -112,48 +112,7 @@
 
   addEventListener('load',function(){ScrollTrigger.refresh()});
 
-  /* HERO LENS — the video is drawn through a live WebGL lens that follows you */
-  (function(){
-    var hero=d.querySelector('.hero2');if(!hero)return;
-    var vid=hero.querySelector('.hero-src'),cv=hero.querySelector('.lens-gl'),MOB=innerWidth<=980;
-    vid.src=MOB?vid.dataset.m:vid.dataset.d;vid.play().catch(function(){});
-    var gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:false});if(!gl||RM)return;
-    var VS='attribute vec2 p;varying vec2 uv;void main(){uv=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
-    var FS='precision mediump float;varying vec2 uv;uniform sampler2D t;uniform vec2 res,tres,m;uniform float r,k,zoom,time;'+
-    'vec2 cover(vec2 u){float ra=res.x/res.y,rt=tres.x/tres.y;vec2 s=ra>rt?vec2(1.,rt/ra):vec2(ra/rt,1.);return (u-.5)*s/zoom+.5;}'+
-    'void main(){vec2 c=uv-.5;float e=dot(c,c);vec2 u=.5+c*(1.-.06*e);'+   /* subtle barrel of a wide lens */
-    'vec2 px=u*res;vec2 dv=(px-m)/r;float l=length(dv);float inside=1.-smoothstep(.85,1.,l);'+
-    'float f=1.-k*.45*(1.-l*l)*inside;vec2 q=(m+(px-m)*f)/res;'+               /* magnifying bulge */
-    'vec2 off=(q-m/res)*(.012*k*inside+.004*e*4.);'+                          /* chromatic fringe */
-    'float R=texture2D(t,cover(q+off)).r,G=texture2D(t,cover(q)).g,B=texture2D(t,cover(q-off)).b;vec3 col=vec3(R,G,B);'+
-    'col*=1.-e*.9;col+=smoothstep(.03,0.,abs(l-1.))*.18;col*=mix(1.,1.08,inside);'+
-    'float n=fract(sin(dot(uv*res+time,vec2(12.9898,78.233)))*43758.5453);col+=(n-.5)*.012;gl_FragColor=vec4(col,1.);}';
-    function sh(type,src){var o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){console.warn(gl.getShaderInfoLog(o));return null}return o}
-    var pr=gl.createProgram(),a=sh(gl.VERTEX_SHADER,VS),b=sh(gl.FRAGMENT_SHADER,FS);if(!a||!b)return;
-    gl.attachShader(pr,a);gl.attachShader(pr,b);gl.linkProgram(pr);gl.useProgram(pr);
-    var buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
-    var loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-    var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
-    [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(function(w){gl.texParameteri(gl.TEXTURE_2D,w,gl.CLAMP_TO_EDGE)});gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
-    var U={};['res','tres','m','r','k','zoom','time'].forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
-    var DPR=Math.min(devicePixelRatio||1,MOB?1.5:1.75),W,H,st={x:.5,y:.45,k:.9,zoom:1,r:MOB?.3:.2},tg={x:.5,y:.45},auto=true,lastMove=0,vis=true,ready=false;
-    function size(){W=cv.width=Math.round(hero.clientWidth*DPR);H=cv.height=Math.round(hero.clientHeight*DPR);gl.viewport(0,0,W,H)}size();addEventListener('resize',size);
-    function aim(x,y){var r=hero.getBoundingClientRect();tg.x=(x-r.left)/r.width;tg.y=(y-r.top)/r.height;auto=false;lastMove=performance.now()}
-    hero.addEventListener('pointermove',function(e){aim(e.clientX,e.clientY)});
-    hero.addEventListener('touchmove',function(e){aim(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
-    hero.addEventListener('pointerleave',function(){auto=true});
-    hero.addEventListener('click',function(e){if(e.target.closest('a,button'))return;gsap.fromTo(st,{k:2.6,zoom:1.12},{k:.9,zoom:1,duration:1.4,ease:'elastic.out(1,.45)'});var h=hero.querySelector('.hint');if(h)h.style.opacity=0});
-    if(cu&&FINE){hero.addEventListener('mouseenter',function(){cu.classList.add('hl')});hero.addEventListener('mouseleave',function(){cu.classList.remove('hl')});
-      hero.addEventListener('pointermove',function(e){cu.style.setProperty('--rot',(e.clientX/innerWidth*180)+'deg')})}
-    ScrollTrigger.create({trigger:hero,start:'top top',end:'bottom top',onUpdate:function(s){st.zoom=1+s.progress*.25;st.k=.9+s.progress*1.6},onToggle:function(s){vis=s.isActive||scrollY<hero.offsetHeight}});
-    var dead=false;
-    function loop(t){requestAnimationFrame(loop);if(dead||!vis||vid.readyState<2)return;
-      if(auto||performance.now()-lastMove>4000){var s=t/1000;tg.x=.5+Math.sin(s*.35)*.28;tg.y=.48+Math.sin(s*.7)*.14}
-      st.x+=(tg.x-st.x)*.08;st.y+=(tg.y-st.y)*.08;
-      try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,vid)}catch(err){dead=true;d.documentElement.classList.remove('gl-on');return}
-      gl.uniform2f(U.res,W,H);gl.uniform2f(U.tres,vid.videoWidth,vid.videoHeight);gl.uniform2f(U.m,st.x*W,(1-st.y)*H);
-      gl.uniform1f(U.r,(MOB?hero.clientWidth*.4:150)*DPR);gl.uniform1f(U.k,st.k);gl.uniform1f(U.zoom,st.zoom);gl.uniform1f(U.time,t*.001%10);
-      gl.drawArrays(gl.TRIANGLE_STRIP,0,4);if(!ready){ready=true;d.documentElement.classList.add('gl-on')}}
-    requestAnimationFrame(loop);
-  })();
+  /* HERO video: plain, full-bleed, no effects */
+  (function(){var hero=d.querySelector('.hero2');if(!hero)return;var vid=hero.querySelector('.hero-src');
+    vid.src=innerWidth<=980?vid.dataset.m:vid.dataset.d;vid.play().catch(function(){})})();
 })();

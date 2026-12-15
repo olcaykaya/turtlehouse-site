@@ -159,7 +159,7 @@ def foot(p):
     s = "".join(f'<li><a href="{p}services/{x["slug"]}.html">{SHORT.get(x["name"], x["name"])}</a></li>' for x in SERVICES)
     a = '<li>Weehawken &amp; Hudson County</li>' + "".join(f'<li><a href="{p}areas/{x["slug"]}.html">{x["name"]}</a></li>' for x in AREAS if x["name"] != "New Jersey")
     return f'''</main><div class="lb" hidden><div class="lb-stage"></div><p class="lb-cap mono"></p><button class="lb-x glass" aria-label="Close">✕</button><button class="lb-p glass" aria-label="Previous">←</button><button class="lb-n glass" aria-label="Next">→</button></div><div class="shutter" aria-hidden="true"><i></i><i></i></div><nav class="mbar" aria-label="Quick contact"><a href="tel:{TEL}" class="mb-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a><a href="{IG}" rel="noopener" class="mb-ig">Reels</a><a href="{p}contact.html" class="mb-go">Start a project {ARR}</a></nav><footer class="fx"><div class="wrap"><div class="fx-cta"><p class="fx-big">Have a space worth <em>filming?</em></p><a href="{p}contact.html" class="fx-btn">Start a project {ARR}</a></div>
-<div class="foot"><div class="fx-brand"><img src="{p}media/logo-black.png" alt="Turtle House Productions" width="122" height="26" style="height:24px;width:auto;margin-bottom:18px"><p>Film and photo for hotels, restaurants, homes and brands. Small crew, cinematic eye, fast turnaround.</p><p class="fx-rec mono"><i></i>Rec · Weehawken, NJ</p></div>
+<div class="foot"><div class="fx-brand"><img src="{p}media/logo-black.png" alt="Turtle House Productions" width="122" height="26" style="height:24px;width:auto;margin-bottom:18px"><p>Film and photo for hotels, restaurants, homes and brands. Small crew, cinematic eye, fast turnaround.</p><p class="fx-rec">New York · New Jersey · Miami</p></div>
 <div><h4>Services</h4><ul>{s}</ul></div>
 <div><h4>Studio</h4><ul><li><a href="{p}work.html">Work</a></li><li><a href="{p}about.html">About</a></li><li><a href="{p}remodeling.html">Remodeling films</a></li><li><a href="{p}blog/index.html">Journal</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{IG}" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@TurtleHouseVideo" rel="noopener">YouTube</a></li></ul><h4 style="margin-top:28px">Where we shoot</h4><ul>{a}</ul></div></div>
@@ -247,17 +247,17 @@ def home():
     areas = "".join(f'<a class="area rv" href="areas/{a["slug"]}.html"><span class="mono">0{i+1} — Area</span><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate(AREAS))
     s = head(p, H["seo_title"],
              H["seo_desc"],
-             "/", [ORG, faq_schema(HOME_FAQ)]) + '<div class="intro" aria-hidden="true"><span class="mono"><span class="intro-t"><i class="dot"></i>Turtle House Productions — Scene 01</span></span><span class="intro-n">00</span></div>' + nav(p) + f'''
+             "/", [ORG, faq_schema(HOME_FAQ)]) + nav(p) + f'''
 <section class="hero2" aria-label="Intro">
 <video class="hero-src" data-d="media/{F(H['hero_video'])}" data-m="media/{F(H['hero_video_mobile'])}" poster="media/{F(H['hero_poster'])}" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
-<canvas class="lens-gl" aria-hidden="true"></canvas><div class="hero2-shade"></div>
-<div class="hero2-ui" aria-hidden="true"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
-<span class="chip glass k1"><i class="dot"></i>REC <b data-tc>00:00:00:00</b></span><span class="chip glass k2">24mm · f/1.4 · ISO 800</span><span class="chip glass k3 hint">Move to focus · click to pull</span></div>
-<div class="hero2-text wrap"><p class="mono hero2-eyebrow">Turtle House Productions — Weehawken, NJ</p>
-{h1(H["hero_lines"])}
-<div class="hero2-row"><p class="lead">{H["hero_lead"]}</p>
-<div class="cta-row"><a class="btn" href="contact.html">Start a project {ARR}</a><a class="btn ghost" href="work.html">See the work</a></div></div></div>
-<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i><span>Reels</span><i>✦</i><span>Real estate</span><i>✦</i><span>Fine jewelry</span><i>✦</i><span>Hotels</span><i>✦</i><span>Restaurants</span><i>✦</i><span>Private aviation</span><i>✦</i></div></div>
+<div class="hero2-shade"></div>
+<div class="hx wrap">
+<p class="hx-k"><span>Turtle House Productions</span></p>
+<h1 class="hx-h"><span class="ln"><span>Films and photographs</span></span><span class="ln"><span>for <span class="hx-rot" aria-hidden="true"><span>restaurants.</span><span>hotels.</span><span>homes.</span><span>brands.</span><span>restaurants.</span></span><span class="sr">restaurants, hotels, homes and brands</span></span></span></h1>
+<p class="hx-p">New York, New Jersey and Miami.</p>
+<div class="hx-cta"><a class="btn" href="contact.html">Start a project {ARR}</a><a class="btn ghost" href="work.html">See the work</a></div>
+</div>
+<p class="hx-credit"><span>On screen</span>Le Specialità, Coconut Grove</p>
 </section>
 
 <section class="statement"><div class="wrap"><div class="mono eyebrow">01 — What we do</div>
