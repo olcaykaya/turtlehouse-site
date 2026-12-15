@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-15T09:10:49-0500",
+ "ts": "2026-12-15T10:11:07-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-15 09:01:21",
+  "last_claude_ok": "2026-12-15 10:01:45",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 3,
-  "last_line": "2026-12-15 09:01:21 claude -> Kanka bugünün reel'i hazır: Woodbridge banyo testimonial'ı (14 sn, dikey).  Caption: \"A li"
+  "last_line": "2026-12-15 10:01:45 claude -> 📈 Görünürlük (hafta) Ziyaretçi verisi yok, GA4 bağlı değil. Google'da 9 aramanın hiçbirind"
  },
  "jobs": {
   "company": {
@@ -18,7 +18,7 @@
    "manager": "2026-12-10",
    "improve": "2026-12-10",
    "gbp": "2026-12-10",
-   "growth": "2026-12-08",
+   "growth": "2026-12-15",
    "outreach": "2026-12-02",
    "ig-post": "2026-12-15"
   },
