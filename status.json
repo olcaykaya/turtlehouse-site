@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T13:24:24-0500",
+ "ts": "2026-12-16T14:24:34-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 8,
-  "last_line": "2026-12-16 13:04:07 notify sent 20261216-1820-hunter.txt"
+  "last_line": "2026-12-16 14:05:58 job tools/rdap.py 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 254.4
+ "disk_free_gb": 254.3
 }
