@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-16T09:32:05-0500",
+ "ts": "2026-12-16T10:32:47-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-16 09:31:53",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 6,
-  "last_line": "2026-12-16 09:31:53 claude -> Günaydın 🐢  Bugün göndermeye değer bir story çıkmadı. İki aday da son 2 haftada sana gönde"
+  "poll_errors_24h": 7,
+  "last_line": "2026-12-16 10:32:47 claude <- [Haftalık trend avı — otomatik] CLAUDE.md'deki 'Weekly trend scout' adımlarını uygula: too"
  },
  "jobs": {
   "company": {
@@ -23,7 +23,7 @@
    "ig-post": "2026-12-15"
   },
   "trend": {
-   "done": "2026-50"
+   "done": "2026-51"
   },
   "scout": {
    "done": "2026-12-10"
