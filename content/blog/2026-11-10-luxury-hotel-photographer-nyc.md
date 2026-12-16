@@ -73,7 +73,7 @@ Brass hardware, a custom key card, the stitching on the headboard, the stone in 
 
 ### 7. The exterior, at the right hour
 
-On a narrow street the building across the way may shade your facade most of the day. Check where the sun hits the entrance before you book. We wrote a full guide on this for houses that applies to hotels too: [best time to photograph a house](/post/best-time-to-photograph-a-house).
+On a narrow street the building across the way may shade your facade most of the day. Check where the sun hits the entrance before you book. We wrote a full guide on this for houses that applies to hotels too: [best time to photograph a house](/blog/best-time-to-photograph-a-house.html).
 
 ### 8. Vertical video in the same visit
 
@@ -108,7 +108,7 @@ For a smaller update (a new suite, a new menu, seasonal content), a half day is 
 
 We've shot hotels, restaurants and hospitality spaces in the DC area and along the East Coast, and we work with properties in New York and New Jersey. We plan every hotel shoot around three things: light, people, and where the images will live. Photo and video happen in the same visit, so the property gets booking-engine stills and a month of vertical content from one day of disruption.
 
-You can see some of that work in our [portfolio](/work). If you're preparing a property in Manhattan, Brooklyn or Hudson County, our [photo shoot checklist](/post/real-estate-photo-shoot-checklist-nj) covers the prep side for any space.
+You can see some of that work in our [portfolio](/work). If you're preparing a property in Manhattan, Brooklyn or Hudson County, our [photo shoot checklist](/blog/real-estate-photo-shoot-checklist-nj.html) covers the prep side for any space.
 
 [Book a shoot](/contact)
 

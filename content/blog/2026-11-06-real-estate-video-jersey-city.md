@@ -103,7 +103,7 @@ Short. Most listing videos are too long because they show every room at the same
 
 We shoot photo and video for real estate agents, remodelers and builders in New Jersey and New York. We can shoot photos and video in one visit and cut a short vertical version for social from the same footage, so you don't need two separate shoots to get both.
 
-You can see our interiors on the [portfolio](/work) and [works page](/work). Before shoot day, go through our [real estate photo shoot checklist](/post/real-estate-photo-shoot-checklist-nj) with your seller.
+You can see our interiors on the [portfolio](/work) and [works page](/work). Before shoot day, go through our [real estate photo shoot checklist](/blog/real-estate-photo-shoot-checklist-nj.html) with your seller.
 
 **Listing in Jersey City, Hoboken or Weehawken soon?** [Book a shoot](/contact) and we'll tell you honestly whether the home needs video.
 

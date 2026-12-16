@@ -96,11 +96,11 @@ It's not needed for every listing. It's worth it when the house has warm windows
 
 ## Video needs the same light, for longer
 
-If you're also filming a walkthrough, light matters even more. A photo takes a second; a video clip lasts several seconds, and moving clouds or a shadow sliding across the floor will show. Plan video for the most stable part of the day. We covered when video is worth it in [real estate video in Jersey City](/post/real-estate-video-jersey-city).
+If you're also filming a walkthrough, light matters even more. A photo takes a second; a video clip lasts several seconds, and moving clouds or a shadow sliding across the floor will show. Plan video for the most stable part of the day. We covered when video is worth it in [real estate video in Jersey City](/blog/real-estate-video-jersey-city.html).
 
 ## How we plan around light
 
-Our rule for any shoot: light first. Check the address in a sun-position app, then plan the order around it (which rooms first, when to shoot the front, and whether twilight is worth adding). We'd rather move a shoot by two hours than deliver a dark front photo. Prep for the home itself is in our [real estate photo shoot checklist](/post/real-estate-photo-shoot-checklist-nj), and you can see our work in the [portfolio](/work).
+Our rule for any shoot: light first. Check the address in a sun-position app, then plan the order around it (which rooms first, when to shoot the front, and whether twilight is worth adding). We'd rather move a shoot by two hours than deliver a dark front photo. Prep for the home itself is in our [real estate photo shoot checklist](/blog/real-estate-photo-shoot-checklist-nj.html), and you can see our work in the [portfolio](/work).
 
 **Have a listing coming up in NJ or NYC? [Book a shoot](/contact).**
 

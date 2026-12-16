@@ -410,7 +410,7 @@ def contact():
 <p class="lead">What are you looking to create? Share the location, your preferred timing and the type of video or photography you need. We’ll get back to you to discuss the project and provide a quote.</p></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div class="contact-grid" style="grid-template-columns:1fr;margin-top:0;border:0;padding:0">
 <div><span class="mono">Phone</span><a href="tel:{TEL}">{PHONE}</a></div><div><span class="mono">Email</span><a href="mailto:{EMAIL}">{EMAIL}</a></div><div><span class="mono">Studio location</span><span>Weehawken, NJ</span></div></div>
-<form class="form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company"><input type="hidden" name="form-name" value="contact"><p hidden><label>Company<input name="company"></label></p><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+<form class="form" name="contact" method="POST" action="https://formsubmit.co/{EMAIL}"><input type="hidden" name="_subject" value="New project inquiry from turtlehouseproductions.com"><input type="hidden" name="_next" value="{BASE}/thanks.html"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><p hidden><label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label></p><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
 <label>Project type<select name="type"><option>Real estate</option><option>Luxury brand</option><option>Hotel or resort</option><option>Restaurant</option><option>Client testimonial</option><option>Other</option></select></label>
 <label>Tell us about your project<textarea name="message"></textarea></label><button class="btn" type="submit">Send project inquiry {ARR}</button><p class="note">Prefer email? Write to {EMAIL}. You can also call us at {PHONE}.</p></form></div></section>''' + foot(p)
     write("contact.html", s)
@@ -509,7 +509,8 @@ def notfound():
     p = "/"
     s = head(p, "Page not found | Turtle House Productions", "This page has moved.", "/404.html", [ORG]).replace('<link rel="canonical"','<meta name="robots" content="noindex"><link rel="canonical"') + nav(p) + f'''
 <section class="page-hero"><div class="wrap">{h1(["This page","has <em>moved.</em>"])}<p class="lead">Our website has a new home. Try one of these instead:</p>
-<div class="related" style="margin-top:var(--s4)"><a href="/work">Our work</a><a href="/services/">Services</a><a href="/blog/">Blog</a><a href="/contact">Contact</a></div></div></section>''' + foot(p)
+<div class="related" style="margin-top:var(--s4)"><a href="/work.html">Our work</a><a href="/services/">Services</a><a href="/blog/">Blog</a><a href="/contact.html">Contact</a></div></div></section>''' + foot(p)
+    s = s.replace("</head>", '<script>(function(){var m=location.pathname.match(/^\\/post\\/([^\\/]+)\\/?$/);if(m)location.replace("/blog/"+m[1]+".html")})()</script></head>',1)
     write("404.html", s)
 
 def thanks():
@@ -525,6 +526,17 @@ def seo_files():
     write("_redirects", "\n".join(["/post/:slug  /blog/:slug  301", "/blog-1  /blog/  301", "/portfolio  /work  301", "/works  /work  301", "/our-work  /work  301",
         "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n" + PRIVATE_LINKS)
     write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n/p/*\n  X-Robots-Tag: noindex, nofollow\n/go/*\n  X-Robots-Tag: noindex, nofollow\n")
+    stubs = {"/blog-1":"/blog/","/portfolio":"/work.html","/works":"/work.html","/our-work":"/work.html","/scantoconnect":"/contact.html",
+             "/contact-us":"/contact.html","/about-us":"/about.html","/home":"/","/work":"/work.html","/contact":"/contact.html","/about":"/about.html","/remodeling":"/remodeling.html"}
+    for l in PRIVATE_LINKS.splitlines():
+        parts = l.split()
+        if len(parts) >= 2 and parts[0].startswith("/go/"): stubs[parts[0]] = parts[1]
+    for src, dst in stubs.items():
+        if os.path.exists(os.path.join(OUT, src.strip("/") + ".html")): continue
+        full = dst if dst.startswith("http") else BASE + dst
+        robots = '<meta name="robots" content="noindex">' if src.startswith("/go/") else ""
+        write(src.strip("/") + "/index.html", f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirecting</title>{robots}<link rel="canonical" href="{full}"><meta http-equiv="refresh" content="0; url={full}"><script>location.replace("{full}")</script></head><body><a href="{full}">Continue</a></body></html>')
+    write(".nojekyll", "")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /p/\nDisallow: /go/\nSitemap: {BASE}/sitemap.xml\n")
     return len(urls)
 

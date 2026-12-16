@@ -107,7 +107,7 @@ Frame the interview wide enough so you can crop a vertical version later, with t
 
 We shoot and edit photo and video for remodelers, kitchen showrooms, builders and real estate agents across New Jersey and New York. A testimonial shoot doesn't need to be complicated: decide which fears the video should answer, film the interview and B-roll in one visit, and cut the long and short versions from the same footage.
 
-You can see the kind of kitchens and spaces we film on our [portfolio](/work) and our [works page](/work). If you also shoot listings, our [real estate photo shoot checklist](/post/real-estate-photo-shoot-checklist-nj) covers prepping the home.
+You can see the kind of kitchens and spaces we film on our [portfolio](/work) and our [works page](/work). If you also shoot listings, our [real estate photo shoot checklist](/blog/real-estate-photo-shoot-checklist-nj.html) covers prepping the home.
 
 **Finishing a kitchen in Hoboken, Jersey City or anywhere in North Jersey?** [Book a shoot](/contact) and we'll plan the testimonial with you.
 
