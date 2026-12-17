@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T18:25:20-0500",
+ "ts": "2026-12-16T19:25:54-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 8,
-  "last_line": "2026-12-16 18:13:21 job tools/dns_multi.py 0"
+  "last_line": "2026-12-16 19:18:17 notify sent 20261216-191816-watch.txt"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-50"
   },
   "mail": {
-   "checked": "2026-12-14T11:11",
-   "last_uid": 1309
+   "checked": "2026-12-16T18:52",
+   "last_uid": 1320
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-23T23:39:41+0000",
   "stories_live": 0
  },
- "disk_free_gb": 255.2
+ "disk_free_gb": 251.1
 }
