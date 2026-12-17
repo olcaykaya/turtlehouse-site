@@ -20,6 +20,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt || true
       - run: python3 build.py
+        env:
+          COMMIT_REF: ${{ github.sha }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
