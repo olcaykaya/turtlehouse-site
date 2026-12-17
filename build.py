@@ -404,15 +404,26 @@ if True:
 
 
 def contact():
+    chips = "".join(f'<label class="chip-o"><input type="radio" name="type" value="{t}"{" checked" if n==0 else ""}><span>{t}</span></label>' for n,t in enumerate(["Restaurant or bar","Hotel or resort","Real estate","Home or remodel","Brand or product","Event","Other"]))
+    FORM_URL = os.environ.get("FORM_URL", "https://turtlehouse-form.olcaykaya.workers.dev")
     p = ""
     s = head(p, "Contact Turtle House Productions | Book a Video Shoot", f"Contact Turtle House Productions to discuss video production or photography in New Jersey, New York City or Washington, DC. Call {PHONE} or email us.", "/contact.html", [ORG]) + nav(p) + f'''
 <section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="index.html">Home</a> / Contact</p>{h1(["Tell us about","your <em>project.</em>"])}
 <p class="lead">What are you looking to create? Share the location, your preferred timing and the type of video or photography you need. We’ll get back to you to discuss the project and provide a quote.</p></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div class="contact-grid" style="grid-template-columns:1fr;margin-top:0;border:0;padding:0">
 <div><span class="mono">Phone</span><a href="tel:{TEL}">{PHONE}</a></div><div><span class="mono">Email</span><a href="mailto:{EMAIL}">{EMAIL}</a></div><div><span class="mono">Studio location</span><span>Weehawken, NJ</span></div></div>
-<form class="form" name="contact" method="POST" action="https://formsubmit.co/{EMAIL}"><input type="hidden" name="_subject" value="New project inquiry from turtlehouseproductions.com"><input type="hidden" name="_next" value="{BASE}/thanks.html"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><p hidden><label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label></p><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
-<label>Project type<select name="type"><option>Real estate</option><option>Luxury brand</option><option>Hotel or resort</option><option>Restaurant</option><option>Client testimonial</option><option>Other</option></select></label>
-<label>Tell us about your project<textarea name="message"></textarea></label><button class="btn" type="submit">Send project inquiry {ARR}</button><p class="note">Prefer email? Write to {EMAIL}. You can also call us at {PHONE}.</p></form></div></section>''' + foot(p)
+<form class="form cform" name="contact" method="POST" action="{FORM_URL}" data-ajax novalidate>
+<p hidden><label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+<div class="cf-row"><label class="cf"><span>First name</span><input name="first_name" required autocomplete="given-name"></label><label class="cf"><span>Last name</span><input name="last_name" autocomplete="family-name"></label></div>
+<div class="cf-row"><label class="cf"><span>Email</span><input type="email" name="email" required autocomplete="email"></label><label class="cf"><span>Phone</span><input type="tel" name="phone" autocomplete="tel"></label></div>
+<label class="cf"><span>Company or venue <i>optional</i></span><input name="company" autocomplete="organization"></label>
+<fieldset class="cf-chips"><legend>What are we filming?</legend>{chips}</fieldset>
+<label class="cf"><span>When do you need it?</span><select name="timing"><option value="">Choose a timeframe</option><option>As soon as possible</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></label>
+<label class="cf"><span>Tell us about the project</span><textarea name="message" rows="5" placeholder="The place, the idea, the dates, anything that helps."></textarea></label>
+<button class="btn cf-send" type="submit"><span class="cf-l">Send project inquiry {ARR}</span><span class="cf-w">Sending…</span></button>
+<p class="cf-msg" role="status" aria-live="polite"></p>
+<p class="note">Prefer email? Write to <a href="mailto:{EMAIL}">{EMAIL}</a> or call {PHONE}. We reply within one business day.</p>
+</form></div></section>''' + foot(p)
     write("contact.html", s)
 
 
