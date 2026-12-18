@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T23:50:37-0500",
+ "ts": "2026-12-18T08:54:55-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 30,
-  "last_line": "2026-12-17 23:47:14 job tools/ig_lookup.py 0"
+  "last_line": "2026-12-18 08:54:48 claude <- [Story tasarımcısı — sabah, otomatik] CLAUDE.md'deki 'Morning pitch' adımlarını uygula. Ol"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 275.2
+ "disk_free_gb": 277.0
 }
