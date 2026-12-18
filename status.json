@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T15:35:43-0500",
+ "ts": "2026-12-18T16:35:49-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 132,
-  "last_line": "2026-12-18 13:03:18 job tools/ig_lookup.py 0"
+  "last_line": "2026-12-18 15:38:18 notify sent 20261218-153817-watch.txt"
  },
  "jobs": {
   "company": {
