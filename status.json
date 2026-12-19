@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-19T09:50:48-0500",
+ "ts": "2026-12-19T10:51:19-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-18 09:00:59",
+  "last_claude_ok": "2026-12-19 10:04:27",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 134,
-  "last_line": "2026-12-19 09:50:45 claude <- [Story tasarımcısı — sabah, otomatik] CLAUDE.md'deki 'Morning pitch' adımlarını uygula. Ol"
+  "last_line": "2026-12-19 10:08:54 job tools/zoho_read.py 0"
  },
  "jobs": {
   "company": {
@@ -32,8 +32,8 @@
    "done": "2026-50"
   },
   "mail": {
-   "checked": "2026-12-17T23:13",
-   "last_uid": 1330
+   "checked": "2026-12-19T10:00",
+   "last_uid": 1337
   }
  },
  "instagram": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 276.5
+ "disk_free_gb": 274.4
 }
