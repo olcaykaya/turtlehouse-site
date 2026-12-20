@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-20T10:50:16-0500",
+ "ts": "2026-12-20T11:50:26-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-19 20:07:50",
+  "last_claude_ok": "2026-12-20 11:20:26",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-20 10:50:10 caffeinate started"
+  "last_line": "2026-12-20 11:20:26 claude -> You've hit your weekly limit · resets Dec 22 at 5am (America/New_York)"
  },
  "jobs": {
   "company": {
@@ -29,7 +29,7 @@
    "done": "2026-12-10"
   },
   "weekly": {
-   "done": "2026-50"
+   "done": "2026-51"
   },
   "mail": {
    "checked": "2026-12-19T10:00",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 268.0
+ "disk_free_gb": 260.3
 }
