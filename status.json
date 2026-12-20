@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-19T22:08:14-0500",
+ "ts": "2026-12-19T23:08:26-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-19 20:07:50",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 16,
+  "poll_errors_24h": 5,
   "last_line": "2026-12-19 20:50:26 notify sent 20261219-2050-weekend.txt"
  },
  "jobs": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 269.8
+ "disk_free_gb": 265.4
 }
