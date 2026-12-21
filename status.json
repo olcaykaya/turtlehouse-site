@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-20T20:32:47-0500",
+ "ts": "2026-12-20T21:32:56-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-20 15:25:53",
+  "last_claude_ok": "2026-12-20 21:00:45",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 14,
-  "last_line": "2026-12-20 20:14:01 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-20 21:00:45 claude -> You've hit your weekly limit · resets Dec 22 at 5am (America/New_York)"
  },
  "jobs": {
   "company": {
@@ -16,7 +16,7 @@
    "site": "2026-12-14",
    "blog": "2026-12-17",
    "manager": "2026-12-10",
-   "improve": "2026-12-10",
+   "improve": "2026-12-20",
    "gbp": "2026-12-17",
    "growth": "2026-12-15",
    "outreach": "2026-12-02",
