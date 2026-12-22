@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T13:27:13-0500",
+ "ts": "2026-12-22T14:27:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-22 10:01:35 claude -> 📈 Görünürlük (hafta): Ziyaretçi verisini çekemiyorum, GA4/GSC bağlantısı yok. Aramada 9 so"
+  "last_line": "2026-12-22 14:23:16 notify sent 20261222-142315-watch.txt"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 256.3
+ "disk_free_gb": 263.1
 }
