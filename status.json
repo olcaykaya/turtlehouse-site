@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-23T08:22:26-0500",
+ "ts": "2026-12-23T09:23:08-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-22 10:01:35",
+  "last_claude_ok": "2026-12-23 08:34:15",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-23 01:24:58 job tools/ig_publish.py EXIT 0"
+  "last_line": "2026-12-23 08:34:15 claude -> Günaydın 🐢 1) Yıl sonu \"2026, shot & edited\" dergi kapağı: Le Méridien karesi üstünde. Ara"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 262.1
+ "disk_free_gb": 262.0
 }
