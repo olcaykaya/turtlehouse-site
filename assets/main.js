@@ -118,13 +118,15 @@
 })();
 /* contact form: send in place, fall back to email/phone if anything fails */
 (function(){var f=document.querySelector('form[data-ajax]');if(!f)return;var m=f.querySelector('.cf-msg');
+var born=performance.now(),touched=0;['pointerdown','keydown','touchstart'].forEach(function(e){f.addEventListener(e,function(){touched=1},{passive:true})});
 f.addEventListener('submit',function(e){e.preventDefault();m.textContent='';m.className='cf-msg';
   var em=f.email.value.trim(),ok=/.+@.+\..+/.test(em),fn=f.first_name.value.trim();
   f.querySelectorAll('.cf').forEach(function(l){l.classList.remove('bad')});
   if(!fn){f.first_name.closest('.cf').classList.add('bad')}if(!ok){f.email.closest('.cf').classList.add('bad')}
   if(!fn||!ok){m.textContent='Please add your name and a valid email.';m.classList.add('err');return}
   f.classList.add('busy');
-  fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;location.href='thanks.html'})
+  var fd=new FormData(f);fd.set('_t',Math.round((performance.now()-born)/1000));fd.set('_h',touched?'1':'0');
+  fetch(f.action,{method:'POST',body:fd,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;location.href='thanks.html'})
   .catch(function(){f.classList.remove('busy');m.innerHTML='Sorry, the message could not be sent. Please email us at <a href="mailto:hi@turtlehouseproductions.com">hi@turtlehouseproductions.com</a> or call 407 470 9303.';m.classList.add('err')})})})();
 
 
