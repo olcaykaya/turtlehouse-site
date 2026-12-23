@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T11:15:32-0500",
+ "ts": "2026-12-23T12:16:17-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-23 11:15:32 bot started"
+  "last_line": "2026-12-23 11:15:58 job tools/selftest.py EXIT 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 261.9
+ "disk_free_gb": 261.8
 }
