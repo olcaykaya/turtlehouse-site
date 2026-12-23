@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-23T10:42:27-0500",
+ "ts": "2026-12-23T11:15:32-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-23 08:34:15",
+  "last_claude_ok": "2026-12-23 11:14:41",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-23 09:42:49 job tools/selftest.py EXIT 0"
+  "last_line": "2026-12-23 11:15:32 bot started"
  },
  "jobs": {
   "company": {
