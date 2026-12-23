@@ -549,3 +549,62 @@ footer.fx{padding:var(--s7) 0 var(--s4)}
 .cf.bad input{border-bottom-color:#a1261d}
 @media (max-width:700px){.cf-row{grid-template-columns:1fr}}
 .cf select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23121212' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center;padding-right:24px;cursor:pointer}
+
+/* ===== projects: one uninterrupted run of frames per client (light table) ===== */
+.projects{padding:var(--s7) 0 var(--s6)}
+.pj-top{display:flex;justify-content:space-between;align-items:end;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s6)}
+.pj{margin-bottom:var(--s7)}
+.pj:last-child{margin-bottom:0}
+.pj-h{padding:0 var(--gut);max-width:1600px;margin:0 auto 18px;display:flex;justify-content:space-between;align-items:end;gap:var(--s3)}
+.pj-h h3{font:400 clamp(38px,5.4vw,84px)/.95 var(--f-serif);letter-spacing:-.02em}
+.pj-h h3 a{background:linear-gradient(currentColor,currentColor) 0 96%/0 1px no-repeat;transition:background-size .7s var(--ease)}
+.pj:hover .pj-h h3 a{background-size:100% 1px}
+.pj-h p{font-size:15px;line-height:1.4;color:var(--ink-2);text-align:right}
+.pj-run{display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;background:var(--ink);padding:3px 0;overscroll-behavior-x:contain}
+.pj-run::-webkit-scrollbar{display:none}
+.pj-run>*{flex:none;display:block;margin:0}
+.pj-run img,.pj-run video{height:clamp(330px,37vw,620px);width:auto;object-fit:cover}
+.tl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.areas.a4{grid-template-columns:repeat(4,1fr)}
+.areas.a4 .area h3{font-size:clamp(26px,2.3vw,36px)}
+
+/* project page */
+.cs-hero{padding-bottom:var(--s5)}
+.cs-back{font-size:15px;color:var(--ink-2);margin-bottom:var(--s4)}.cs-back a:hover{color:var(--ink)}
+.cs-in{display:flex;justify-content:space-between;align-items:end;gap:var(--s4)}
+.cs-meta{font-size:15px;line-height:1.45;color:var(--ink-2);text-align:right;flex:none}
+.cs-run img,.cs-run video{height:clamp(420px,46vw,760px)}
+.cs-t{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--s5) var(--s6);padding:var(--s4) 0}
+.cs-t+.cs-t{margin-top:var(--s5)}
+.cs-t p{color:var(--ink-2);max-width:58ch}.cs-t p+p{margin-top:var(--s2)}
+.cs-films{background:var(--ink);color:var(--paper);padding:var(--s7) 0}
+.cf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,28px);margin-top:var(--s5)}
+.cf-grid.n3{grid-template-columns:repeat(3,1fr);max-width:1180px}
+.cf-v{position:relative;background:#000}
+.cf-v video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.cf-snd{position:absolute;left:10px;bottom:10px;font:500 13px/1 var(--f-disp);padding:10px 14px;min-height:40px;border:0;border-radius:999px;background:rgba(18,18,18,.62);color:#fff;cursor:pointer}
+.cf-snd[aria-pressed=true]{background:#fff;color:var(--ink)}
+.cf-film h3{font:400 30px/1.05 var(--f-serif);margin:16px 0 8px}
+.cf-film p{font-size:15px;line-height:1.5;color:rgba(244,241,234,.68)}
+.cs-photos{columns:4;column-gap:3px;padding:0 3px}
+.cs-photos figure{break-inside:avoid;margin:0 0 3px;cursor:zoom-in}
+.cs-photos img{width:100%;height:auto}
+.cs-next .wrap{display:flex;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;font-size:18px;border-top:1px solid var(--line);padding-top:var(--s3)}
+.cs-next a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media (max-width:980px){
+  .projects{padding:var(--s6) 0 var(--s5)}
+  .pj-top{margin-bottom:var(--s5)}
+  .pj{margin-bottom:var(--s6)}
+  .pj-h{display:block}.pj-h p{text-align:left;margin-top:8px}
+  .pj-run img,.pj-run video{height:min(88vw,460px)}
+  .pj-run,.cs-run{scroll-snap-type:x proximity}.pj-run>*{scroll-snap-align:start}
+  .cs-run img,.cs-run video{height:min(124vw,620px)}
+  .areas.a4{grid-template-columns:1fr}
+  .cs-in{display:block}.cs-meta{text-align:left;margin-top:var(--s3)}
+  .cs-t{grid-template-columns:1fr;gap:var(--s3)}
+  .cf-grid,.cf-grid.n3{grid-template-columns:1fr 1fr;gap:22px 12px}
+  .cf-film h3{font-size:25px}.cf-film p{font-size:14px}
+  .cs-photos{columns:2}
+}
+.strip{grid-template-columns:repeat(3,1fr)}.strip .m:first-child{aspect-ratio:3/4}
+@media (max-width:980px){.strip{grid-template-columns:1fr 1fr}.strip .m:first-child{aspect-ratio:4/5}}

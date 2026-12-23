@@ -127,3 +127,19 @@ f.addEventListener('submit',function(e){e.preventDefault();m.textContent='';m.cl
   fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;location.href='thanks.html'})
   .catch(function(){f.classList.remove('busy');m.innerHTML='Sorry, the message could not be sent. Please email us at <a href="mailto:hi@turtlehouseproductions.com">hi@turtlehouseproductions.com</a> or call 407 470 9303.';m.classList.add('err')})})})();
 
+
+/* project films: load and play only while on screen; one film with sound at a time; drag to scroll on desktop */
+(function(){var d=document,vs=d.querySelectorAll('.pj-run video[data-src],.cf-v video[data-src]');
+if(vs.length&&'IntersectionObserver' in window){var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&e.intersectionRatio>.35){if(still&&v.closest('.pj-run'))return;if(!v.src)v.src=v.dataset.src;v.play().catch(function(){})}else if(v.src){v.pause()}})},{threshold:[0,.35,.7]});
+  vs.forEach(function(v){io.observe(v)})}
+d.querySelectorAll('.cf-snd').forEach(function(b){b.addEventListener('click',function(){var v=b.parentElement.querySelector('video'),on=v.muted;
+  d.querySelectorAll('.cf-v').forEach(function(x){x.querySelector('video').muted=true;var y=x.querySelector('.cf-snd');y.setAttribute('aria-pressed','false');y.textContent='Sound on'});
+  if(on){if(!v.src)v.src=v.dataset.src;v.muted=false;v.play().catch(function(){});b.setAttribute('aria-pressed','true');b.textContent='Sound off'}})});
+d.querySelectorAll('[data-run]').forEach(function(r){var down=false,sx=0,sl=0,mv=0;
+  r.addEventListener('dragstart',function(e){e.preventDefault()});
+  r.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;mv=0;sx=e.clientX;sl=r.scrollLeft});
+  addEventListener('pointermove',function(e){if(!down)return;mv=Math.max(mv,Math.abs(e.clientX-sx));r.scrollLeft=sl-(e.clientX-sx)});
+  addEventListener('pointerup',function(){down=false});
+  r.addEventListener('click',function(e){if(mv>6){e.stopPropagation();e.preventDefault();mv=0}},true)});
+})();

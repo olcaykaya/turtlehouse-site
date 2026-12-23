@@ -1,185 +1,325 @@
 {
-  "items": [
+ "items": [
+  {
+   "slug": "new-york-city",
+   "name": "New York City",
+   "towns": "Manhattan · Brooklyn · Queens · Long Island City",
+   "title": "NYC Video Production Company | Turtle House Productions",
+   "desc": "Video production and photography in Manhattan, Brooklyn, Queens and Long Island City for real estate, restaurants, hotels and brands.",
+   "h1": [
+    "Video production",
+    "and photography in",
+    "New York <em>City.</em>"
+   ],
+   "lead": "Turtle House Productions works with businesses and property professionals across New York City. Based in Weehawken, New Jersey, we are just across the Hudson from Manhattan and available for projects throughout Manhattan, Brooklyn and Queens.",
+   "body": [
+    "Every New York location comes with its own logistics. Building access, freight elevators, loading areas, permits and scheduling can all affect a shoot. We discuss these details in advance and coordinate with the client or property team before production."
+   ],
+   "img": "media/h4.jpg",
+   "summary": "Available for projects in Manhattan, Brooklyn, Queens and Long Island City.",
+   "lead2": "We produce real estate videos, restaurant content, hotel photography, brand films and client testimonial videos.",
+   "why_h2": "Production planned for New York <em>locations.</em>",
+   "what": [
     {
-      "slug": "new-jersey",
-      "name": "New Jersey",
-      "towns": "Jersey City · Hoboken · Weehawken · Edgewater · Fort Lee · Hudson County · Bergen County",
-      "title": "New Jersey Video Production Company | Turtle House Productions",
-      "desc": "Video production and photography in Jersey City, Hoboken, Weehawken, Edgewater and North Jersey. Turtle House Productions is based in Weehawken, NJ.",
-      "h1": [
-        "Video production",
-        "in New <em>Jersey.</em>"
-      ],
-      "lead": "Turtle House Productions is a video production and photography studio based in Weehawken, NJ. We work with real estate professionals, restaurants, hotels and brands across Hudson County, Bergen County and the surrounding area.",
-      "body": [
-        "Being based in Weehawken makes it practical for us to work throughout the Hudson County waterfront and nearby North Jersey communities. We can coordinate location visits, plan around access and schedule shoots around the needs of each property or business."
-      ],
-      "img": "media/k5.jpg",
-      "summary": "Based in Weehawken, serving Jersey City, Hoboken, Edgewater, Fort Lee and surrounding Hudson and Bergen County communities.",
-      "lead2": "From property listing videos to restaurant photography and brand content, we plan each shoot around the location, the people involved and how the final content will be used.",
-      "why_h2": "A local production partner in Hudson <em>County.</em>",
-      "what": [
-        {
-          "title": "Real estate",
-          "text": "Listing videos, property photography, agent videos and drone footage where permitted."
-        },
-        {
-          "title": "Restaurants",
-          "text": "Food photography, menu shoots, restaurant videos and social media content."
-        },
-        {
-          "title": "Hotels & hospitality",
-          "text": "Hotel photography, property films, room content and hospitality marketing videos."
-        },
-        {
-          "title": "Brands",
-          "text": "Product videos, campaign photography and content for premium brands."
-        },
-        {
-          "title": "Client testimonials",
-          "text": "Customer interviews and project stories for remodelers, builders, designers and service businesses."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Are you based in New Jersey?",
-          "a": "Yes. Turtle House Productions is based in Weehawken, New Jersey."
-        },
-        {
-          "q": "Which New Jersey areas do you serve?",
-          "a": "We work in Weehawken, Hoboken, Jersey City, Edgewater, Fort Lee and surrounding Hudson and Bergen County communities. Contact us if your project is elsewhere in New Jersey."
-        },
-        {
-          "q": "What types of projects do you film?",
-          "a": "We produce real estate videos and photography, restaurant and food content, hotel and resort films, luxury brand content and client testimonial videos."
-        },
-        {
-          "q": "Do you also work in New York City?",
-          "a": "Yes. We work across Manhattan, Brooklyn, Queens and Long Island City."
-        }
-      ],
-      "cta_h2": "Need a video production team in New <em>Jersey?</em>",
-      "cta_text": "Tell us about your project and where it will take place."
+     "title": "Real estate",
+     "text": "Listing films, interior photography, agent videos and permitted drone footage."
     },
     {
-      "slug": "new-york-city",
-      "name": "New York City",
-      "towns": "Manhattan · Brooklyn · Queens · Long Island City",
-      "title": "NYC Video Production Company | Turtle House Productions",
-      "desc": "Video production and photography in Manhattan, Brooklyn, Queens and Long Island City for real estate, restaurants, hotels and brands.",
-      "h1": [
-        "Video production",
-        "and photography in",
-        "New York <em>City.</em>"
-      ],
-      "lead": "Turtle House Productions works with businesses and property professionals across New York City. Based in Weehawken, New Jersey, we are just across the Hudson from Manhattan and available for projects throughout Manhattan, Brooklyn and Queens.",
-      "body": [
-        "Every New York location comes with its own logistics. Building access, freight elevators, loading areas, permits and scheduling can all affect a shoot. We discuss these details in advance and coordinate with the client or property team before production."
-      ],
-      "img": "media/h4.jpg",
-      "summary": "Available for projects in Manhattan, Brooklyn, Queens and Long Island City.",
-      "lead2": "We produce real estate videos, restaurant content, hotel photography, brand films and client testimonial videos.",
-      "why_h2": "Production planned for New York <em>locations.</em>",
-      "what": [
-        {
-          "title": "Real estate",
-          "text": "Listing films, interior photography, agent videos and permitted drone footage."
-        },
-        {
-          "title": "Restaurants",
-          "text": "Food and menu photography, restaurant Reels, interior images and launch content."
-        },
-        {
-          "title": "Hotels & hospitality",
-          "text": "Property films, room photography, amenities and social media content."
-        },
-        {
-          "title": "Luxury brands",
-          "text": "Product films and photography for jewelry, watches, aviation, yachts and premium brands."
-        },
-        {
-          "title": "Client testimonials",
-          "text": "Interview-led customer stories and project videos for service businesses."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Do you work in New York City?",
-          "a": "Yes. We work across Manhattan, Brooklyn, Queens and Long Island City from our base in Weehawken, New Jersey."
-        },
-        {
-          "q": "What types of projects do you film in NYC?",
-          "a": "Our services include real estate video and photography, restaurant content, hotel and resort production, luxury brand films and client testimonial videos."
-        },
-        {
-          "q": "Can you film in occupied buildings or businesses?",
-          "a": "This depends on the property’s access rules and schedule. We coordinate with the client or building management in advance to confirm the arrangements."
-        },
-        {
-          "q": "Do you also serve New Jersey?",
-          "a": "Yes. Our studio is based in Weehawken, and we work throughout Hudson County, Bergen County and nearby areas."
-        }
-      ],
-      "cta_h2": "Planning a shoot in New York <em>City?</em>",
-      "cta_text": "Tell us about the location, the project and your preferred dates."
+     "title": "Restaurants",
+     "text": "Food and menu photography, restaurant Reels, interior images and launch content."
     },
     {
-      "slug": "washington-dc",
-      "name": "Washington, DC",
-      "towns": "Washington, DC · Georgetown · Northern Virginia",
-      "title": "Video Production in Washington, DC | Turtle House Productions",
-      "desc": "Video production and photography for real estate, hospitality and brands in Washington, DC, Georgetown and Northern Virginia. Tell us about your project.",
-      "h1": [
-        "Video production",
-        "in Washington, <em>DC.</em>"
-      ],
-      "lead": "Turtle House Productions is based in Weehawken, New Jersey, and travels regularly to Washington, DC and Northern Virginia, most often to film client testimonial videos. We also take on selected real estate, hospitality and brand projects in the area.",
-      "body": [
-        "For projects outside our home market, we coordinate the schedule, location access and production requirements ahead of time. This helps keep the shoot organized and ensures everyone is clear on the plan before the crew arrives."
-      ],
-      "img": "media/r2.jpg",
-      "summary": "Regular trips to Washington, DC and Northern Virginia, mostly for client testimonial videos. Travel and production details are arranged in advance.",
-      "lead2": "If you are planning a project in the DC area, contact us with the location, schedule and type of content you need so we can discuss availability and production logistics.",
-      "why_h2": "Production planned in <em>advance.</em>",
-      "what": [
-        {
-          "title": "Client testimonials",
-          "text": "Customer interviews and project stories for service businesses."
-        },
-        {
-          "title": "Real estate",
-          "text": "Property videos, interior photography and marketing content."
-        },
-        {
-          "title": "Hospitality",
-          "text": "Hotel, restaurant and venue photography and video."
-        },
-        {
-          "title": "Brand content",
-          "text": "Product films, campaign photography and business content."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Do you have a studio in Washington, DC?",
-          "a": "No. Our studio is based in Weehawken, New Jersey. We travel to Washington, DC and Northern Virginia for selected projects."
-        },
-        {
-          "q": "What types of projects do you take on in DC?",
-          "a": "Most of our DC work is client testimonial videos. We also discuss real estate, hospitality and brand projects. Availability depends on the project scope and schedule."
-        },
-        {
-          "q": "How do we arrange a shoot?",
-          "a": "Contact us with the project location, preferred dates and a brief description of the content you need. We will confirm whether the project is a fit and discuss the next steps."
-        }
-      ],
-      "cta_h2": "Have a project in the DC <em>area?</em>",
-      "cta_text": "Get in touch to discuss the location, schedule and production needs.",
-      "films": {
-        "eyebrow": "Testimonial work",
-        "h2": "Client testimonial <em>films.</em>",
-        "note": "Most of our DC-area work is testimonial and interview filming. A few short clips from recent client stories:"
-      }
+     "title": "Hotels & hospitality",
+     "text": "Property films, room photography, amenities and social media content."
+    },
+    {
+     "title": "Luxury brands",
+     "text": "Product films and photography for jewelry, watches, aviation, yachts and premium brands."
+    },
+    {
+     "title": "Client testimonials",
+     "text": "Interview-led customer stories and project videos for service businesses."
     }
-  ]
+   ],
+   "faq": [
+    {
+     "q": "Do you work in New York City?",
+     "a": "Yes. We work across Manhattan, Brooklyn, Queens and Long Island City from our base in Weehawken, New Jersey."
+    },
+    {
+     "q": "What types of projects do you film in NYC?",
+     "a": "Our services include real estate video and photography, restaurant content, hotel and resort production, luxury brand films and client testimonial videos."
+    },
+    {
+     "q": "Can you film in occupied buildings or businesses?",
+     "a": "This depends on the property’s access rules and schedule. We coordinate with the client or building management in advance to confirm the arrangements."
+    },
+    {
+     "q": "Do you also serve New Jersey?",
+     "a": "Yes. Our studio is based in Weehawken, and we work throughout Hudson County, Bergen County and nearby areas."
+    }
+   ],
+   "cta_h2": "Planning a shoot in New York <em>City?</em>",
+   "cta_text": "Tell us about the location, the project and your preferred dates.",
+   "strip": [
+    "media/case/lm-peephole-poster.jpg",
+    "media/case/ls-table-overhead.jpg"
+   ]
+  },
+  {
+   "slug": "new-jersey",
+   "name": "New Jersey",
+   "towns": "Jersey City · Hoboken · Weehawken · Edgewater · Fort Lee · Hudson County · Bergen County",
+   "title": "New Jersey Video Production Company | Turtle House Productions",
+   "desc": "Video production and photography in Jersey City, Hoboken, Weehawken, Edgewater and North Jersey. Turtle House Productions is based in Weehawken, NJ.",
+   "h1": [
+    "Video production",
+    "in New <em>Jersey.</em>"
+   ],
+   "lead": "Turtle House Productions is a video production and photography studio based in Weehawken, NJ. We work with real estate professionals, restaurants, hotels and brands across Hudson County, Bergen County and the surrounding area.",
+   "body": [
+    "Being based in Weehawken makes it practical for us to work throughout the Hudson County waterfront and nearby North Jersey communities. We can coordinate location visits, plan around access and schedule shoots around the needs of each property or business."
+   ],
+   "img": "media/k5.jpg",
+   "summary": "Based in Weehawken, serving Jersey City, Hoboken, Edgewater, Fort Lee and surrounding Hudson and Bergen County communities.",
+   "lead2": "From property listing videos to restaurant photography and brand content, we plan each shoot around the location, the people involved and how the final content will be used.",
+   "why_h2": "A local production partner in Hudson <em>County.</em>",
+   "what": [
+    {
+     "title": "Real estate",
+     "text": "Listing videos, property photography, agent videos and drone footage where permitted."
+    },
+    {
+     "title": "Restaurants",
+     "text": "Food photography, menu shoots, restaurant videos and social media content."
+    },
+    {
+     "title": "Hotels & hospitality",
+     "text": "Hotel photography, property films, room content and hospitality marketing videos."
+    },
+    {
+     "title": "Brands",
+     "text": "Product videos, campaign photography and content for premium brands."
+    },
+    {
+     "title": "Client testimonials",
+     "text": "Customer interviews and project stories for remodelers, builders, designers and service businesses."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are you based in New Jersey?",
+     "a": "Yes. Turtle House Productions is based in Weehawken, New Jersey."
+    },
+    {
+     "q": "Which New Jersey areas do you serve?",
+     "a": "We work in Weehawken, Hoboken, Jersey City, Edgewater, Fort Lee and surrounding Hudson and Bergen County communities. Contact us if your project is elsewhere in New Jersey."
+    },
+    {
+     "q": "What types of projects do you film?",
+     "a": "We produce real estate videos and photography, restaurant and food content, hotel and resort films, luxury brand content and client testimonial videos."
+    },
+    {
+     "q": "Do you also work in New York City?",
+     "a": "Yes. We work across Manhattan, Brooklyn, Queens and Long Island City."
+    }
+   ],
+   "cta_h2": "Need a video production team in New <em>Jersey?</em>",
+   "cta_text": "Tell us about your project and where it will take place.",
+   "strip": [
+    "media/f6.jpg",
+    "media/h1.jpg"
+   ]
+  },
+  {
+   "slug": "bergen-county",
+   "name": "Bergen County, NJ",
+   "towns": "Fort Lee · Edgewater · Englewood · Tenafly · Ridgewood · Paramus · Hackensack",
+   "title": "Video Production Company in Bergen County, NJ | Turtle House",
+   "desc": "Video production and photography in Bergen County, NJ: homes, remodeling projects, restaurants and local brands in Fort Lee, Englewood, Tenafly and Ridgewood.",
+   "h1": [
+    "Video production in",
+    "<em>Bergen County,</em> NJ."
+   ],
+   "lead": "We film homes, finished remodels, restaurants and local companies across Bergen County. Our base in Weehawken is a short drive down the Palisades, so scouting a location or coming back for better light is easy to arrange.",
+   "lead2": "Tell us the town and the kind of project. We will suggest the best time of day to film and what you can get from one visit.",
+   "body": [
+    "Work here tends to be about houses and the people who live in them. Kitchens, baths and full renovations are easier to understand on film than in a gallery, especially when the homeowner explains what changed. We have made a series of those films with a kitchen and bath company in Virginia, and the format travels well.",
+    "For agents, Bergen County listings need a different plan than an apartment on the waterfront. There is a street, a front yard, a back yard and often a lot of trees, so we think about season and sun direction first. Drone footage helps on larger lots when airspace allows it. Teterboro Airport is close, so we check the airspace before promising anything from the air.",
+    "Restaurants in Fort Lee, Englewood and Ridgewood have a loyal local crowd. A good set of food photographs and a few short videos help the next town find them too."
+   ],
+   "img": "media/remodel/photos/wb-14.jpg",
+   "strip": [
+    "media/case/ls-table-overhead.jpg",
+    "media/k1.jpg"
+   ],
+   "summary": "Homes, remodels, restaurants and local companies from Fort Lee to Ridgewood.",
+   "why_h2": "Close enough to <em>come back.</em>",
+   "what": [
+    {
+     "title": "Remodeling films",
+     "text": "Homeowner interviews, designer walkthroughs and photographs of finished kitchens, baths and additions."
+    },
+    {
+     "title": "Real estate",
+     "text": "Listing videos, photography and agent introductions, with drone footage where airspace allows."
+    },
+    {
+     "title": "Restaurants",
+     "text": "Food photography, interiors and short vertical videos."
+    },
+    {
+     "title": "Local companies",
+     "text": "Brand films, interviews and team profiles for businesses with a story to tell."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which Bergen County towns do you work in?",
+     "a": "All of them, from Fort Lee, Edgewater, Englewood and Tenafly along the river to Ridgewood, Paramus and Hackensack."
+    },
+    {
+     "q": "Can you fly a drone in Bergen County?",
+     "a": "In some places. Much of the county sits near Teterboro Airport, where flights need authorization. We check the exact address before the shoot and tell you what is possible."
+    },
+    {
+     "q": "Do you film finished kitchens and bathrooms?",
+     "a": "Yes, it is one of the things we do most. You can see examples on our remodeling page."
+    },
+    {
+     "q": "Do you charge extra for travel within the county?",
+     "a": "We quote each project as a whole, so there are no surprises later. Send us the address and we will include everything in one figure."
+    }
+   ],
+   "cta_h2": "Have a project in<br>Bergen <em>County?</em>",
+   "cta_text": "Send us the town, the type of project and your preferred dates."
+  },
+  {
+   "slug": "washington-dc",
+   "name": "Washington, DC",
+   "towns": "Washington, DC · Georgetown · Northern Virginia",
+   "title": "Video Production in Washington, DC | Turtle House Productions",
+   "desc": "Video production and photography for real estate, hospitality and brands in Washington, DC, Georgetown and Northern Virginia. Tell us about your project.",
+   "h1": [
+    "Video production",
+    "in Washington, <em>DC.</em>"
+   ],
+   "lead": "Turtle House Productions is based in Weehawken, New Jersey, and travels regularly to Washington, DC and Northern Virginia, most often to film client testimonial videos. We also take on selected real estate, hospitality and brand projects in the area.",
+   "body": [
+    "For projects outside our home market, we coordinate the schedule, location access and production requirements ahead of time. This helps keep the shoot organized and ensures everyone is clear on the plan before the crew arrives."
+   ],
+   "img": "media/case/lm-madison-rooftop-dome.jpg",
+   "summary": "Regular trips to Washington, DC and Northern Virginia, mostly for client testimonial videos. Travel and production details are arranged in advance.",
+   "lead2": "If you are planning a project in the DC area, contact us with the location, schedule and type of content you need so we can discuss availability and production logistics.",
+   "why_h2": "Production planned in <em>advance.</em>",
+   "what": [
+    {
+     "title": "Client testimonials",
+     "text": "Customer interviews and project stories for service businesses."
+    },
+    {
+     "title": "Real estate",
+     "text": "Property videos, interior photography and marketing content."
+    },
+    {
+     "title": "Hospitality",
+     "text": "Hotel, restaurant and venue photography and video."
+    },
+    {
+     "title": "Brand content",
+     "text": "Product films, campaign photography and business content."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you have a studio in Washington, DC?",
+     "a": "No. Our studio is based in Weehawken, New Jersey. We travel to Washington, DC and Northern Virginia for selected projects."
+    },
+    {
+     "q": "What types of projects do you take on in DC?",
+     "a": "Most of our DC work is client testimonial videos. We also discuss real estate, hospitality and brand projects. Availability depends on the project scope and schedule."
+    },
+    {
+     "q": "How do we arrange a shoot?",
+     "a": "Contact us with the project location, preferred dates and a brief description of the content you need. We will confirm whether the project is a fit and discuss the next steps."
+    }
+   ],
+   "cta_h2": "Have a project in the DC <em>area?</em>",
+   "cta_text": "Get in touch to discuss the location, schedule and production needs.",
+   "films": {
+    "eyebrow": "Testimonial work",
+    "h2": "Client testimonial <em>films.</em>",
+    "note": "Most of our DC-area work is testimonial and interview filming. A few short clips from recent client stories:"
+   },
+   "cases": [
+    "le-meridien"
+   ],
+   "strip": [
+    "media/case/lm-madison-entrance.jpg",
+    "media/case/lm-arlington-suite.jpg"
+   ]
+  },
+  {
+   "slug": "miami",
+   "name": "Miami",
+   "towns": "Coconut Grove · Brickell · Miami Beach · Boca Raton · Fort Lauderdale",
+   "title": "Restaurant & Hotel Video Production in Miami | Turtle House",
+   "desc": "Restaurant, hotel and brand video production in Miami and South Florida. Turtle House worked in Florida before New York and still films there regularly.",
+   "h1": [
+    "Still filming in",
+    "<em>Miami.</em>"
+   ],
+   "lead": "We were based in South Florida before we moved to the New York area, and we still come back to film. Most of our Miami work is for restaurants and hospitality brands we have known for a while.",
+   "lead2": "We usually combine several projects in one trip. If you let us know a few weeks ahead, we can plan your shoot into the next visit.",
+   "body": [
+    "Le Specialità in Coconut Grove and Anyday are two of the restaurants we keep returning to. One is about the room and the light, the other about a new idea every month. Both have their own project page.",
+    "Miami light is strong and changes fast. Terraces and big windows look best early or late, so we build the day around that and use the middle hours for the bar, the kitchen and close-ups."
+   ],
+   "img": "media/case/ls-atmosphere-poster.jpg",
+   "strip": [
+    "media/case/ad-table.jpg",
+    "media/case/ls-caviar.jpg"
+   ],
+   "summary": "Regular trips to Miami and South Florida for restaurants, hotels and brands.",
+   "why_h2": "We know the light <em>down there.</em>",
+   "what": [
+    {
+     "title": "Restaurants",
+     "text": "Atmosphere films, Reels, food and menu photography."
+    },
+    {
+     "title": "Hotels",
+     "text": "Rooms, bars, pools and short films for social media."
+    },
+    {
+     "title": "Brands",
+     "text": "Product films, launches and campaign content."
+    },
+    {
+     "title": "Interviews",
+     "text": "Founders, chefs and customers, filmed on location."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are you based in Miami?",
+     "a": "No. Our base is Weehawken, New Jersey, next to Manhattan. We travel to Miami regularly and used to live and work in South Florida."
+    },
+    {
+     "q": "How do travel costs work?",
+     "a": "We often combine projects in one trip, which keeps travel reasonable. We include it clearly in your quote."
+    },
+    {
+     "q": "Can you film in Boca Raton and Fort Lauderdale too?",
+     "a": "Yes. We work along the coast from Miami up to Boca Raton."
+    }
+   ],
+   "cases": [
+    "le-specialita",
+    "anyday"
+   ],
+   "cta_h2": "Planning a shoot<br>in <em>Miami?</em>",
+   "cta_text": "Tell us your dates and location and we will check the next trip."
+  }
+ ]
 }

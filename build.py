@@ -118,8 +118,10 @@ ORG = {"@context":"https://schema.org","@type":"ProfessionalService","@id":BASE+
   "url":BASE+"/","logo":BASE+"/media/logo-black.png","image":BASE+"/media/k1.jpg","telephone":TEL,"email":EMAIL,
   "description":"Video production and photography for real estate, luxury brands, hotels and restaurants in New Jersey, New York City and Washington DC.",
   "address":{"@type":"PostalAddress","addressLocality":"Weehawken","addressRegion":"NJ","addressCountry":"US"},
-  "areaServed":["Weehawken NJ","Hoboken NJ","Jersey City NJ","Edgewater NJ","Hudson County NJ","Bergen County NJ","Manhattan NY","Brooklyn NY","Queens NY","New York City","Washington DC","Northern Virginia"],
-  "sameAs":[IG],"knowsAbout":["Real estate video","Luxury brand video","Hotel video production","Food photography","Testimonial video","Drone video"]}
+  "areaServed":["Weehawken NJ","Hoboken NJ","Jersey City NJ","Edgewater NJ","Hudson County NJ","Bergen County NJ","Manhattan NY","Brooklyn NY","Queens NY","New York City","Washington DC","Northern Virginia","Miami FL"],
+  "sameAs":[IG,"https://www.youtube.com/@TurtleHouseVideo"],"knowsAbout":["Commercial production","Brand film production","Store opening video","Social media video","Jewelry videography","Real estate video","Luxury brand video","Hotel video production","Food photography","Testimonial video","Drone video"]}
+
+SITE = {"@context":"https://schema.org","@type":"WebSite","name":"Turtle House Productions","url":BASE+"/","publisher":{"@id":BASE+"/#org"}}
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -133,11 +135,11 @@ document.addEventListener('click',function(e){{var a=e.target.closest('a');if(!a
 if(h.indexOf('tel:')==0)gtag('event','click_call',{{link_url:h}});else if(h.indexOf('mailto:')==0)gtag('event','click_email',{{link_url:h}});else if(h.indexOf('instagram.com')>-1)gtag('event','click_instagram');}});</script>'''
 
 
-def head(p, title, desc, path, schemas):
+def head(p, title, desc, path, schemas, img="media/case/ls-dining-room.jpg"):
     sc = "".join(f'<script type="application/ld+json">{json.dumps(s)}</script>' for s in schemas)
     return f'''<!doctype html><html lang="en" class="js"><head><meta charset="utf-8"><meta name="build" content="{BUILD}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">
-<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/media/k1.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:site_name" content="Turtle House Productions"><meta property="og:image" content="{BASE}/{img}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f1ea"><link rel="icon" href="/favicon.ico?v=4" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="{p}media/favicon-32.png?v=4"><link rel="apple-touch-icon" href="{p}media/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -153,17 +155,17 @@ def nav(p):
 <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></header>
 <div class="menu" aria-label="Mobile menu">{mi}<span class="mono">{PHONE} · {EMAIL}</span></div><main>'''
 
-SHORT = {'Real Estate Video & Photography': 'Real Estate & Homes', 'Luxury Brand Video Production': 'Brand Films', 'Hotel & Resort Video Production': 'Hotels & Resorts', 'Restaurant Video & Food Photography': 'Restaurants & Bars', 'Client Testimonial Video Production': 'Client Stories', 'Interview Video Production': 'Interviews'}
+SHORT = {'Real Estate Video & Photography': 'Real Estate & Homes', 'Luxury Brand Video Production': 'Luxury & Jewelry', 'Hotel & Resort Video Production': 'Hotels & Resorts', 'Restaurant Video & Food Photography': 'Restaurants & Bars', 'Client Testimonial Video Production': 'Client Stories', 'Interview Video Production': 'Interviews', 'Commercial & Brand Film Production': 'Commercials & Brand Films', 'Store Opening & Retail Video Production': 'Store Openings', 'Social Media Video Production': 'Social Media Content'}
 
 def foot(p):
     s = "".join(f'<li><a href="{p}services/{x["slug"]}.html">{SHORT.get(x["name"], x["name"])}</a></li>' for x in SERVICES)
     a = '<li>Weehawken &amp; Hudson County</li>' + "".join(f'<li><a href="{p}areas/{x["slug"]}.html">{x["name"]}</a></li>' for x in AREAS if x["name"] != "New Jersey")
     return f'''</main><div class="lb" hidden><div class="lb-stage"></div><p class="lb-cap mono"></p><button class="lb-x glass" aria-label="Close">✕</button><button class="lb-p glass" aria-label="Previous">←</button><button class="lb-n glass" aria-label="Next">→</button></div><div class="shutter" aria-hidden="true"><i></i><i></i></div><nav class="mbar" aria-label="Quick contact"><a href="tel:{TEL}" class="mb-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a><a href="{IG}" rel="noopener" class="mb-ig">Reels</a><a href="{p}contact.html" class="mb-go">Start a project {ARR}</a></nav><footer class="fx"><div class="wrap"><div class="fx-cta"><p class="fx-big">Have a space worth <em>filming?</em></p><a href="{p}contact.html" class="fx-btn">Start a project {ARR}</a></div>
-<div class="foot"><div class="fx-brand"><img src="{p}media/logo-black.png" alt="Turtle House Productions" width="122" height="26" style="height:24px;width:auto;margin-bottom:18px"><p>Film and photo for hotels, restaurants, homes and brands. Small crew, cinematic eye, fast turnaround.</p><p class="fx-rec">New York · New Jersey · Miami</p></div>
+<div class="foot"><div class="fx-brand"><img src="{p}media/logo-black.png" alt="Turtle House Productions" width="122" height="26" style="height:24px;width:auto;margin-bottom:18px"><p>Films and photographs for hotels, restaurants, stores, homes and brands.</p><p class="fx-rec">New York · New Jersey · Miami</p></div>
 <div><h4>Services</h4><ul>{s}</ul></div>
 <div><h4>Studio</h4><ul><li><a href="{p}work.html">Work</a></li><li><a href="{p}about.html">About</a></li><li><a href="{p}remodeling.html">Remodeling films</a></li><li><a href="{p}blog/index.html">Journal</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{IG}" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@TurtleHouseVideo" rel="noopener">YouTube</a></li></ul><h4 style="margin-top:28px">Where we shoot</h4><ul>{a}</ul></div></div>
-<div class="foot-base"><span>© 2026 Turtle House Productions</span><span class="mono">NJ · NYC · DC</span></div></div></footer>
+<div class="foot-base"><span>© 2026 Turtle House Productions</span><span>New York · New Jersey · Washington, DC · Miami</span></div></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="{p}assets/main.js"></script></body></html>'''
 
@@ -225,7 +227,69 @@ def media_tag(p, f, alt):
 H = J("home")
 SERVICES = [dict(s, img=F(s["img"]), strip=[F(x) for x in s["strip"]], deliv=[(d["title"], d["text"]) for d in s["deliv"]], faq=[(f["q"], f["a"]) for f in s["faq"]]) for s in J("services")["items"]]
 AREAS = [dict(a, img=F(a["img"])) for a in J("areas")["items"]]
+CASES = J("cases")["items"]; CASE = {c["slug"]: c for c in CASES}
 WORK = [(F(w["file"]), w["category"], w["caption"]) for w in J("work")["items"]]
+
+# ---------------- PROJECTS (content/cases.json) ----------------
+from PIL import Image as _Im
+_DIM = {}
+def dim(f):
+    if f not in _DIM:
+        with _Im.open(os.path.join(SRC, "media", f)) as im: _DIM[f] = im.size
+    return _DIM[f]
+def cstem(x): return x if "/" in x else "case/" + x
+def is_film(x): return os.path.exists(os.path.join(SRC, "media", cstem(x) + ".mp4"))
+def cposter(x): return cstem(x) + ("-poster.jpg" if x.count("/") == 0 else ".jpg")
+def calt(c, x):
+    for t, _, _ in [(f[1], 0, 0) for f in c["films"] if f[0] == x]: return f'{t}, a film for {c["name"]}'
+    k = x.split("-", 1)[1]
+    for pre in ("madison-", "arlington-"): k = k[len(pre):] if k.startswith(pre) else k
+    return c["alts"].get(k, c["name"] + ", " + c["place"])
+def frame(p, c, x, eager=False):
+    """one still or silent film loop, cut to the same height as its neighbours"""
+    f = cposter(x) if is_film(x) else cstem(x) + ".jpg"; w, h = dim(f); a = esc(calt(c, x)); lz = "" if eager else ' loading="lazy"'
+    if is_film(x): return f'<video data-src="{p}media/{cstem(x)}.mp4" poster="{p}media/{f}" width="{w}" height="{h}" muted loop playsinline preload="none" aria-label="{a}"></video>'
+    return f'<img src="{p}media/{f}" width="{w}" height="{h}" alt="{a}"{lz}>'
+WKB = {"slug":"woodbridge-kitchen-bath","name":"Woodbridge Kitchen &amp; Bath","place":"Northern Virginia","kind":"Homeowner story films"}
+def projects_html(p, only=None, title="Recent <em>projects.</em>", more=True):
+    """each project is one uninterrupted run of frames, like a strip on a light table"""
+    rows = ""
+    for c in CASES:
+        if only and c["slug"] not in only: continue
+        u = f'{p}work/{c["slug"]}.html'
+        fr = "".join(f'<a href="{u}" tabindex="-1" aria-hidden="true">{frame(p, c, x)}</a>' for x in c["strip"])
+        rows += f'<article class="pj"><div class="pj-h"><h3><a href="{u}">{c["name"]}</a></h3><p>{c["kind"]}<br>{c["place"]}</p></div><div class="pj-run" data-run>{fr}</div></article>'
+    if not only:
+        u = p + "work/woodbridge-kitchen-bath.html"
+        src = [("remodel/posters/couple-kitchen-renovation.jpg","Couple interviewed about their kitchen renovation"),("remodel/photos/wb-14.jpg","Finished kitchen, Woodbridge, Virginia"),("remodel/posters/2girls-sibling-kitchenrenovation.jpg","Two sisters in their new kitchen"),("remodel/photos/wb-08.jpg","Kitchen detail")]
+        fr = "".join(f'<a href="{u}" tabindex="-1" aria-hidden="true"><img src="{p}media/{f}" width="{dim(f)[0]}" height="{dim(f)[1]}" alt="{esc(a)}" loading="lazy"></a>' for f, a in src)
+        rows += f'<article class="pj"><div class="pj-h"><h3><a href="{u}">{WKB["name"]}</a></h3><p>{WKB["kind"]}<br>{WKB["place"]}</p></div><div class="pj-run" data-run>{fr}</div></article>'
+    link = f'<a class="btn ghost" href="{p}work.html">All work {ARR}</a>' if more else ""
+    return f'<section class="projects"><div class="wrap pj-top"><h2 class="h-xl">{title}</h2>{link}</div>{rows}</section>'
+
+def case(c):
+    p = "../"; path = f'/work/{c["slug"]}.html'
+    films = ""; vids = []
+    for i, (f, t, txt) in enumerate(c["films"]):
+        w, h = dim(cposter(f))
+        films += f'<div class="cf-film"><div class="cf-v"><video data-src="{p}media/{cstem(f)}.mp4" poster="{p}media/{cposter(f)}" width="{w}" height="{h}" muted loop playsinline preload="none" aria-label="{esc(t)}, a film for {esc(c["name"])}"></video><button class="cf-snd" type="button" aria-pressed="false">Sound on</button></div><h3>{t}</h3><p>{txt}</p></div>'
+        vids.append({"@context":"https://schema.org","@type":"VideoObject","name":f'{t}: {c["name"]}',"description":txt,"thumbnailUrl":f'{BASE}/media/{cposter(f)}',"contentUrl":f'{BASE}/media/{cstem(f)}.mp4',"uploadDate":c["date"]+"T09:00:00-05:00","publisher":{"@id":BASE+"/#org"}})
+    story = "".join(f'<div class="cs-t"><h2 class="h-l">{h}</h2><div>{"".join(f"<p>{x}</p>" for x in ps)}</div></div>' for h, ps in c["story"])
+    photos = "".join(f'<figure>{frame(p, c, x)}</figure>' for x in c["photos"])
+    got = "".join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in c["got"])
+    nxt = CASES[(CASES.index(c) + 1) % len(CASES)]
+    work_ld = {"@context":"https://schema.org","@type":"CreativeWork","name":f'{c["name"]}: {c["kind"]}',"creator":{"@id":BASE+"/#org"},"url":BASE+path,"about":c["name"],"locationCreated":c["place"],"image":[f'{BASE}/media/{cstem(x)}.jpg' for x in c["photos"][:4]]}
+    first = next(x for x in c["photos"])
+    s = head(p, c["title"], c["desc"], path, [ORG, work_ld, crumbs_schema([("Home","/"),("Work","/work.html"),(c["name"],path)])] + vids, "media/" + cstem(first) + ".jpg") + nav(p) + f'''
+<section class="page-hero cs-hero"><div class="wrap"><p class="cs-back"><a href="{p}work.html">Work</a> / {c["name"]}</p>{h1(c["h1"])}<div class="cs-in"><p class="lead">{c["lead"]}</p><p class="cs-meta">{c["kind"]}<br>{c["place"]}</p></div></div></section>
+<div class="pj-run cs-run" data-run data-group>{"".join(f"<figure>{frame(p, c, x, i < 3)}</figure>" for i, x in enumerate(c["strip"]))}</div>
+<section class="sec"><div class="wrap">{story}</div></section>
+<section class="cs-films"><div class="wrap"><h2 class="h-xl">{c["films_h2"]}</h2><div class="cf-grid n{len(c["films"])}">{films}</div></div></section>
+<section class="sec"><div class="cs-photos" data-group>{photos}</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><h2 class="h-l">What we <em>delivered.</em></h2><ul class="deliv">{got}</ul></div></section>
+<section class="sec cs-next" style="padding-top:0"><div class="wrap"><p>This kind of work: <a href="{p}services/{c["service"][0]}.html">{c["service"][1]}</a></p><p>Next project: <a href="{nxt["slug"]}.html">{nxt["name"]}</a></p></div></section>
+''' + closing(p, c["cta_h2"], c["cta_text"]) + foot(p)
+    write(path[1:], s)
 
 # ---------------- HOME ----------------
 HOME_FAQ = [(f["q"], f["a"]) for f in H["faq"]]
@@ -244,10 +308,10 @@ def home():
     reel = "".join(f'<figure class="reel-item"><div class="m">{media_tag(p,f,c)}</div><figcaption class="cap mono"><span>{c}</span><span>{i+1:02d}</span></figcaption></figure>' for i,(f,_,c) in enumerate([WORK[i] for i in (1,0,3,2,4,6,5,9,8,12)]))
     lux = "".join(f'<a href="services/luxury-brand-video-production.html"><span class="mono dim">0{i+1}</span><div><h3>{esc(x["title"])}</h3><p>{esc(x["text"])}</p></div></a>' for i,x in enumerate(H["lux_items"]))
     steps = "".join(f'<div class="step rv"><span class="mono">0{i+1} / {esc(x["title"])}</span><h3>{esc(x["title"])}</h3><p>{esc(x["text"])}</p></div>' for i,x in enumerate(H["steps"]))
-    areas = "".join(f'<a class="area rv" href="areas/{a["slug"]}.html"><span class="mono">0{i+1} — Area</span><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate(AREAS))
+    areas = "".join(f'<a class="area rv" href="areas/{a["slug"]}.html"><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate([x for x in AREAS if x["slug"] != "bergen-county"]))
     s = head(p, H["seo_title"],
              H["seo_desc"],
-             "/", [ORG, faq_schema(HOME_FAQ)]) + nav(p) + f'''
+             "/", [ORG, SITE, faq_schema(HOME_FAQ)]) + nav(p) + f'''
 <section class="hero2" aria-label="Intro">
 <video class="hero-src" data-d="media/{F(H['hero_video'])}" data-m="media/{F(H['hero_video_mobile'])}" poster="media/{F(H['hero_poster'])}" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
 <div class="hero2-shade"></div>
@@ -260,40 +324,39 @@ def home():
 <p class="hx-credit"><span>On screen</span>Le Specialità, Coconut Grove</p>
 </section>
 
-<section class="statement"><div class="wrap"><div class="mono eyebrow">01 — What we do</div>
+<section class="statement"><div class="wrap"><div class="mono eyebrow">What we do</div>
 <p>{H["statement"]}</p></div></section>
 
-<section class="film" aria-label="Showreel"><div class="film-sticky"><div class="film-frame"><video src="media/{F(H['film_video'])}" poster="media/k1.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Kitchen film excerpt"></video></div>
-<p class="film-cap mono">{H["film_caption"]}</p></div></section>
+{projects_html(p)}
 
-<section class="reels sec" aria-label="Reels"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">02 — Short-form video</p><h2 class="h-xl">{H["reels_h2"]}</h2></div>
+<section class="reels sec" aria-label="Reels"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">Short-form video</p><h2 class="h-xl">{H["reels_h2"]}</h2></div>
 <p class="lead">{H["reels_text"]}</p></div></div>
 <div class="wrap rfil" role="group" aria-label="Filter reels"><button class="on" data-f="all">All</button><button data-f="restaurants">Restaurants &amp; bars</button><button data-f="hotels">Hotels &amp; resorts</button><button data-f="homes">Homes &amp; kitchens</button></div><div class="phones" data-group>{phones}</div><div class="wrap reels-cta"><button class="rbtn glass-l" data-dir="-1" aria-label="Previous reels">←</button><button class="rbtn glass-l" data-dir="1" aria-label="Next reels">→</button><a class="btn" href="{IG}" rel="noopener">More on Instagram {ARR}</a></div></section>
 
-<section class="sec" id="services"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">03 — Services</p><h2 class="h-xl">{H["services_h2"]}</h2></div>
+<section class="sec" id="services"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">Services</p><h2 class="h-xl">{H["services_h2"]}</h2></div>
 <a class="btn ghost" href="services/index.html">All services {ARR}</a></div>
 <ul class="svc-list">{svc_rows(p)}</ul></div><div class="peek" aria-hidden="true"><img alt=""></div></section>
 
-<section class="sec stack-sec" aria-label="Photography"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">04 — Photography</p><h2 class="h-xl">{H["photos_h2"]}</h2></div><a class="btn ghost" href="work.html">Full portfolio {ARR}</a></div>
+<section class="sec stack-sec" aria-label="Photography"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">Photography</p><h2 class="h-xl">{H["photos_h2"]}</h2></div><a class="btn ghost" href="work.html">Full portfolio {ARR}</a></div>
 <div class="stack" data-group>{stack}</div></div></section>
 
-<section class="night sec"><i class="blob b1"></i><i class="blob b2"></i><div class="wrap" style="position:relative"><p class="mono eyebrow">05 — Luxury brands</p>
+<section class="night sec"><i class="blob b1"></i><i class="blob b2"></i><div class="wrap" style="position:relative"><p class="mono eyebrow">Luxury brands</p>
 <h2 class="h-xl">{H["lux_h2"]}</h2>
 {"".join(f'<p class="lead" style="margin-top:var(--s3)">{t}</p>' for t in H["lux_text"])}
 <div class="lux-grid">{lux}</div></div></section>
 
 <section class="sec"><div class="wrap proof"><div class="m rv"><video src="media/{F(H['testimonial_video'])}" poster="media/k4.jpg" controls playsinline preload="metadata" aria-label="Client testimonial video"></video></div>
-<div class="rv"><p class="mono eyebrow">06 — Client stories</p><h2 class="h-l">{H["stories_h2"]}</h2>
+<div class="rv"><p class="mono eyebrow">Client stories</p><h2 class="h-l">{H["stories_h2"]}</h2>
 <p class="lead" style="margin:var(--s3) 0 var(--s4)">{H["stories_text"]}</p>
 <a class="btn ghost" href="services/testimonial-video-production.html">Client testimonial videos {ARR}</a></div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">07 — Our process</p><h2 class="h-xl" style="margin-bottom:var(--s6)">{H["process_h2"]}</h2>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Our process</p><h2 class="h-xl" style="margin-bottom:var(--s6)">{H["process_h2"]}</h2>
 <div class="steps swipe">{steps}</div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">08 — Service areas</p><h2 class="h-xl">{H["areas_h2"]}</h2></div></div>
-<div class="areas">{areas}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><div><p class="mono eyebrow">Service areas</p><h2 class="h-xl">{H["areas_h2"]}</h2></div></div>
+<div class="areas a4">{areas}</div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">09 — FAQ</p>{faq_html(HOME_FAQ)}</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">FAQ</p>{faq_html(HOME_FAQ)}</div></section>
 ''' + closing(p, H["cta_h2"], H["cta_text"]) + foot(p)
     write("index.html", s)
 
@@ -306,13 +369,14 @@ def service(sv):
     deliv = "".join(f'<li><b>{esc(a)}</b><span>{esc(b)}</span></li>' for a,b in sv["deliv"])
     steps = "".join(f'<div class="step rv"><span class="mono">0{i+1} / {esc(x["title"])}</span><h3>{esc(x["title"])}</h3><p>{esc(x["text"])}</p></div>' for i,x in enumerate(sv["steps"]))
     svc_schema = {"@context":"https://schema.org","@type":"Service","name":sv["name"],"serviceType":sv["name"],"provider":{"@id":BASE+"/#org"},
-                  "areaServed":["New Jersey","New York City","Washington DC"],"description":sv["desc"],"url":BASE+path}
+                  "areaServed":["New York City","New Jersey","Washington DC","Miami"],"description":sv["desc"],"url":BASE+path}
     s = head(p, sv["title"], sv["desc"], path,
-             [ORG, svc_schema, faq_schema(sv["faq"]), crumbs_schema([("Home","/"),("Services","/services/"),(sv["name"],path)])]) + nav(p) + f'''
+             [ORG, svc_schema, faq_schema(sv["faq"]), crumbs_schema([("Home","/"),("Services","/services/"),(sv["name"],path)])], "media/"+sv["img"]) + nav(p) + f'''
 <section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="../index.html">Home</a> / <a href="index.html">Services</a> / {sv["short"]}</p>
 {h1(sv["h1"])}<p class="lead">{sv["lead"]}</p><div class="cta-row"><a class="btn" href="../contact.html">Start a project {ARR}</a><a class="btn ghost" href="tel:{TEL}">{PHONE}</a></div></div></section>
 <div class="strip">{strip}</div>
 {films_html(p, sv["films"]["eyebrow"], sv["films"]["h2"], sv["films"].get("note","")) if sv.get("films") else ""}
+{projects_html(p, sv.get("cases"), "From our <em>projects.</em>") if sv.get("cases") else ""}
 <section class="sec"><div class="wrap two"><div><p class="mono eyebrow">Deliverables</p><h2 class="h-l">What we <em>produce.</em></h2></div><ul class="deliv rv">{deliv}</ul></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Why work with us</p></div><div class="prose rv"><h2 class="h-l">{sv["why_h2"]}</h2>{"".join(f"<p>{esc(x)}</p>" for x in sv["body"])}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">Our process</p><div class="steps swipe">{steps}</div></div></section>
@@ -338,12 +402,13 @@ def area(a):
     what = "".join(f'<li><b>{esc(x["title"])}</b><span>{esc(x["text"])}</span></li>' for x in a["what"])
     svc = "".join(f'<a href="../services/{x["slug"]}.html">{x["name"]}</a>' for x in SERVICES)
     faq = [(f["q"], f["a"]) for f in a["faq"]]
-    s = head(p, a["title"], a["desc"], path, [ORG, faq_schema(faq), crumbs_schema([("Home","/"),("Areas","/areas/"),(a["name"],path)])]) + nav(p) + f'''
+    s = head(p, a["title"], a["desc"], path, [ORG, faq_schema(faq), crumbs_schema([("Home","/"),("Areas","/areas/"),(a["name"],path)])], "media/"+a["img"]) + nav(p) + f'''
 <section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="../index.html">Home</a> / <a href="index.html">Areas</a> / {a["name"]}</p>
 {h1(a["h1"])}<p class="lead">{a["lead"]}</p><p class="lead" style="margin-top:var(--s2)">{a["lead2"]}</p><p class="mono" style="margin-top:var(--s3);color:var(--ink-2)">{a["towns"]}</p>
 <div class="cta-row"><a class="btn" href="../contact.html">Start a project {ARR}</a></div></div></section>
-<div class="strip"><div class="m"><img data-par src="{p}media/{a["img"]}" alt="Video production in {esc(a["name"])}" loading="lazy"></div><div class="m"><img data-par src="{p}media/f6.jpg" alt="Restaurant photography" loading="lazy"></div><div class="m"><img data-par src="{p}media/h1.jpg" alt="Hotel photography" loading="lazy"></div></div>
+<div class="strip"><div class="m"><img data-par src="{p}media/{a["img"]}" alt="Video production in {esc(a["name"])}" loading="lazy"></div>{"".join(f'<div class="m"><img data-par src="{p}{x}" alt="Work by Turtle House Productions" loading="lazy"></div>' for x in a.get("strip", ["media/f6.jpg","media/h1.jpg"]))}</div>
 {films_html(p, a["films"]["eyebrow"], a["films"]["h2"], a["films"].get("note","")) if a.get("films") else ""}
+{projects_html(p, a.get("cases"), "Filmed in " + a["name"] + ".") if a.get("cases") else ""}
 <section class="sec"><div class="wrap two"><div><p class="mono eyebrow">Why work with us</p></div><div class="prose rv"><h2 class="h-l">{a["why_h2"]}</h2>{"".join(f"<p>{esc(x)}</p>" for x in a["body"])}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Services</p><h2 class="h-l">What we film in {a["name"]}</h2></div><ul class="deliv rv">{what}</ul></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">FAQ</p>{faq_html(faq)}
@@ -353,8 +418,8 @@ def area(a):
 
 def areas_index():
     p = "../"
-    cards = "".join(f'<a class="area rv" href="{a["slug"]}.html"><span class="mono">0{i+1}</span><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate(AREAS))
-    s = head(p, "Service Areas | Video Production in NJ, NYC & DC | Turtle House", "Turtle House Productions is based in Weehawken, NJ, providing video production and photography across New Jersey and New York City, with projects in DC.", "/areas/",
+    cards = "".join(f'<a class="area rv" href="{a["slug"]}.html"><h3>{a["name"]}</h3><p>{a["summary"]}</p></a>' for i,a in enumerate(AREAS))
+    s = head(p, "Service Areas: NYC, New Jersey, DC & Miami | Turtle House", "Turtle House Productions is based in Weehawken, NJ, next to Manhattan. We film across New York City and New Jersey, with regular trips to Washington, DC and Miami.", "/areas/",
              [ORG]) + nav(p) + f'''<section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="../index.html">Home</a> / Areas</p>{h1(["Video production across","New Jersey and New York <em>City.</em>"])}
 <p class="lead">Turtle House Productions is based in Weehawken, New Jersey, just across the Hudson River from Manhattan. We work with businesses, property professionals and hospitality brands throughout the region, and travel for selected projects farther afield.</p></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="areas">{cards}</div></div></section>''' + closing(p, "Planning a shoot<br>in the <em>area?</em>", "Get in touch with the location, project type and timing.") + foot(p)
@@ -365,8 +430,10 @@ def work():
     p = ""
     figs = "".join(f'<figure data-c="{c}" class="rv">{media_tag(p,f,cap)}</figure>' for f,c,cap in WORK)
     btn = "".join(f'<button data-f="{k}" class="{"on" if k=="all" else ""}">{t}</button>' for k,t in [("all","All"),("homes","Real estate"),("hotels","Hotels & resorts"),("food","Restaurants"),("set","Behind the scenes")])
-    s = head(p, "Video & Photography Portfolio | Turtle House Productions", "Explore selected real estate, hospitality, restaurant, brand and testimonial video and photography projects by Turtle House Productions.", "/work.html", [ORG]) + nav(p) + f'''
-<section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="index.html">Home</a> / Work</p>{h1(["Selected video","and photography <em>projects.</em>"])}<p class="lead">A selection of our work across real estate, hospitality, restaurants and brands. Each project is shaped around the subject, location and intended audience.</p><div class="filter" style="margin-top:var(--s5)">{btn}</div></div></section>
+    s = head(p, "Our Work: Hotel, Restaurant & Brand Films | Turtle House", "Projects by Turtle House Productions: Le Méridien, Le Specialità, Anyday and Woodbridge Kitchen & Bath, plus single frames from other shoots.", "/work.html", [ORG]) + nav(p) + f'''
+<section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="index.html">Home</a> / Work</p>{h1(["Selected video","and photography <em>projects.</em>"])}<p class="lead">A selection of our work across real estate, hospitality, restaurants and brands. Each project is shaped around the subject, location and intended audience.</p></div></section>
+{projects_html(p, None, "By <em>project.</em>", False)}
+<section class="sec" style="padding-bottom:var(--s5)"><div class="wrap"><h2 class="h-xl">Single <em>frames.</em></h2><div class="filter" style="margin-top:var(--s4)">{btn}</div></div></section>
 <div class="masonry" data-group>{figs}</div>''' + closing(p, "Have a project you’d like<br>us to <em>film?</em>", "Tell us what you have in mind and where the shoot will take place.", ("View our services", "services/index.html")) + foot(p)
     write("work.html", s)
 
@@ -380,25 +447,29 @@ def about():
 <section class="sec"><div class="wrap two"><div><p class="mono eyebrow">How we work</p><h2 class="h-l">A thoughtful approach to every <em>shoot.</em></h2></div>
 <div class="prose rv"><p>We start by understanding what the client needs and where the content will be used. From there, we plan the shots, schedule the production and decide what needs to be captured on location.</p>
 <p>We keep crews small when the project allows. It makes communication simpler and helps us work comfortably in homes, restaurants, hotels and other active spaces.</p>
-<p>We care about lighting, composition, sound and editing—but just as importantly, we want the finished content to feel appropriate for the business and the people behind it.</p></div></div></section>
+<p>We care about lighting, composition, sound and editing. Just as importantly, we want the finished content to feel appropriate for the business and the people behind it.</p></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div><h2 class="h-l">Istanbul, Florida, <em>New York.</em></h2></div>
+<div class="prose rv"><p>We started in Istanbul, working on commercials, brand content and influencer events. That work included projects for Samsung, Red Bull, Nestlé, Kérastase, Elidor, Dove, Axe and the Regnum Carya resort.</p>
+<p>Then came several years in Florida, filming restaurants, hotels and homes, often for the same clients month after month. Today we live and work across the river from Manhattan, and still travel to Miami and Washington, DC.</p>
+<p>See how that looks in practice: <a class="tl" href="work/le-meridien.html">Le Méridien</a>, <a class="tl" href="work/le-specialita.html">Le Specialità</a> and <a class="tl" href="work/anyday.html">Anyday</a>.</p></div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Process</p><h2 class="h-l">From planning to final <em>delivery.</em></h2></div>
 <div class="prose rv"><p>Every project has a clear production plan. We coordinate the shoot with the client, capture the agreed video and photography, then edit and prepare the final files for the intended platforms.</p></div></div></section>''' + closing(p, "Let’s talk about what<br>you’re <em>working on.</em>", "Share a little about your business and the project you have in mind.") + foot(p)
     write("about.html", s)
 # ---------------- CASE STUDY: Woodbridge (draft) ----------------
 if True:
     p = "../"
-    s = head(p, "Woodbridge Kitchen & Bath — A Homeowner Story Film | Turtle House Productions", "Case study: a short film about a family's 38-year-old home and their new kitchen, made for Woodbridge Kitchen & Bath, plus social cuts and stills.", "/work/woodbridge-kitchen-bath.html", [ORG]) + nav(p) + f'''
+    s = head(p, "Woodbridge Kitchen & Bath: Homeowner Film | Turtle House", "A couple who have lived in the same house for 38 years talk about their new kitchen. A homeowner story film for Woodbridge Kitchen & Bath in Virginia.", "/work/woodbridge-kitchen-bath.html", [ORG]) + nav(p) + f'''
 <section class="page-hero"><div class="wrap"><p class="crumbs mono"><a href="{p}index.html">Home</a> / <a href="{p}work.html">Work</a> / Case study</p>{h1(["38 years in one house.","A new kitchen, <em>their</em> words."])}
 <p class="lead">Client: Woodbridge Kitchen &amp; Bath · Woodbridge, Virginia<br>Homeowner story film · vertical cuts for social · stills</p></div></section>
 <div class="strip"><div class="m"><img data-par src="{p}media/case/wkb-kitchen.jpg" alt="Finished kitchen in natural light" loading="lazy"></div><div class="m"><img data-par src="{p}media/case/wkb-couple.jpg" alt="Homeowners interviewed in their new kitchen" loading="lazy"></div><div class="m"><img data-par src="{p}media/case/wkb-room.jpg" alt="The new kitchen, wide" loading="lazy"></div></div>
-<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">01 — The brief</p><h2 class="h-l">Less showroom, more <em>people.</em></h2></div>
+<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">The brief</p><h2 class="h-l">Less showroom, more <em>people.</em></h2></div>
 <div class="prose rv"><p>Woodbridge Kitchen &amp; Bath wanted future clients to see their work through the families who live with it, not through another before-and-after slideshow.</p></div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">02 — What we did</p><h2 class="h-l">One afternoon, one <em>conversation.</em></h2></div>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">What we did</p><h2 class="h-l">One afternoon, one <em>conversation.</em></h2></div>
 <div class="prose rv"><p>We sat down with a couple who have lived in the house for 38 years, filmed the finished kitchen in natural window light, and let them tell the story in their own words. The edit became a short film for YouTube and the website, plus vertical cuts for Instagram and LinkedIn.</p></div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">03 — In their words</p>
+<section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">In their words</p>
 <div class="quotes"><blockquote>“We’ve lived here for 38 years now.”</blockquote><blockquote>“Their references were really strong.”</blockquote><blockquote>“Yeah, we just love it.”</blockquote></div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">04 — Delivered</p><h2 class="h-l">What the client <em>got.</em></h2></div>
-<ul class="deliv rv"><li>Homeowner story film <a href="https://youtu.be/Q8y72Xq3nEE" rel="noopener">— watch on YouTube {ARR}</a></li><li>Vertical cuts for Instagram and LinkedIn</li><li>Short highlight loops for their website</li><li>Still frames for web and print</li></ul></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Delivered</p><h2 class="h-l">What the client <em>got.</em></h2></div>
+<ul class="deliv rv"><li>Homeowner story film <a href="https://youtu.be/Q8y72Xq3nEE" rel="noopener">· watch on YouTube {ARR}</a></li><li>Vertical cuts for Instagram and LinkedIn</li><li>Short highlight loops for their website</li><li>Still frames for web and print</li></ul></div></section>
 ''' + films_html(p, "More from this series", "Other Woodbridge <em>homeowner stories.</em>") + closing(p, "Have a project people<br>should <em>hear about?</em>", "Tell us about the client, the space and the story.") + foot(p)
     write("work/woodbridge-kitchen-bath.html", s)
 
@@ -531,9 +602,17 @@ def thanks():
 <div class="cta-row"><a class="btn" href="work.html">View our work {ARR}</a><a class="btn ghost" href="index.html">Back to home</a></div></div></section>''' + foot(p)
     write("thanks.html", s)
 
+INDEXNOW = "7c1e5b0f4d9a4c6e8f23a1b7d05c9e64"  # public key file for Bing/Yandex IndexNow (not a secret)
 def seo_files():
     urls = ["/","/remodeling.html","/services/","/areas/","/work.html","/about.html","/contact.html"]+[f"/services/{s['slug']}.html" for s in SERVICES]+[f"/areas/{a['slug']}.html" for a in AREAS]+["/blog/"]+BLOG_URLS
-    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{BASE}{u}</loc></url>" for u in urls)+"</urlset>")
+    posts = load_posts(); lm = {f"/blog/{x['slug']}": x["date"] for x in posts}; lm["/blog/"] = max(x["date"] for x in posts)
+    imgs = {}
+    urls[5:5] = [f'/work/{c["slug"]}.html' for c in CASES] + ["/work/woodbridge-kitchen-bath.html"]
+    for c in CASES:
+        u = f'/work/{c["slug"]}.html'; lm[u] = c["date"]; imgs[u] = [f"{BASE}/media/{cstem(x)}.jpg" for x in c["photos"]]
+    def ent(u): return f"<url><loc>{BASE}{u}</loc>" + (f"<lastmod>{lm[u]}</lastmod>" if u in lm else "") + "".join(f"<image:image><image:loc>{x}</image:loc></image:image>" for x in imgs.get(u, [])) + "</url>"
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(ent(u) for u in urls) + "</urlset>")
+    write("urls.txt", "\n".join(BASE + u for u in urls)); write(INDEXNOW + ".txt", INDEXNOW)
     write("_redirects", "\n".join(["/post/:slug  /blog/:slug  301", "/blog-1  /blog/  301", "/portfolio  /work  301", "/works  /work  301", "/our-work  /work  301",
         "/scantoconnect  /contact  301", "/contact-us  /contact  301", "/about-us  /about  301", "/home  /  301"]) + "\n" + PRIVATE_LINKS)
     write("_headers", "/media/*\n  Access-Control-Allow-Origin: *\n/p/*\n  X-Robots-Tag: noindex, nofollow\n/go/*\n  X-Robots-Tag: noindex, nofollow\n")
@@ -637,10 +716,18 @@ def remodel():
 BLOG_URLS = blog(); remodel(); notfound(); thanks(); home(); services_index(); areas_index(); work(); about(); contact()
 for s in SERVICES: service(s)
 for a in AREAS: area(a)
+for c in CASES: case(c)
 for d in ("assets", "media", "admin"):
     shutil.copytree(os.path.join(SRC, d), os.path.join(OUT, d), dirs_exist_ok=True)
 shutil.copy(os.path.join(SRC,"favicon.ico"), os.path.join(OUT,"favicon.ico"))
 print("pages:", seo_files(), "->", OUT)
+# blog canonicals are extensionless: link to exactly the same address everywhere so Google sees one URL per post
+import glob as _gl
+for _h in _gl.glob(OUT + "/**/*.html", recursive=True):
+    _t = open(_h).read(); _n = _t
+    for _po in load_posts(): _n = _n.replace(f'{_po["slug"]}.html"', f'{_po["slug"]}"')
+    if _n != _t: open(_h, "w").write(_n)
+
 
 # unlinked design previews (noindex) — Olcay reviews before anything goes live
 import shutil as _sh, glob as _g

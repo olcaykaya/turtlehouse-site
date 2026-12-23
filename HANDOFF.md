@@ -1,22 +1,13 @@
-# Turtle House site — handoff notes (for any future Claude session)
+# Turtle House site: handoff notes
 
-Live: https://turtlehouseproductions.com (Netlify project "rainbow-brioche-85b823", auto-deploys from `main`).
-Repo: github.com/olcaykaya/turtlehouse-site. Domain registered at Wix (DNS edited there: A @ 75.2.60.5, CNAME www -> rainbow-brioche-85b823.netlify.app; Zoho MX/SPF/DKIM untouched).
+Live: https://turtlehouseproductions.com (GitHub Pages; push to `main` = Actions build + deploy, about 2 minutes).
+Wix is only the registrar/DNS. Never touch Zoho MX/SPF/DKIM. Netlify is no longer used.
 
-## How it works
-- `python3 build.py` -> `dist/` (Netlify runs this). Pages: home, 5 services, 3 areas (NJ/NYC/DC), work, about, contact, blog, thanks, 404.
-- Content: `content/*.json` (home, services, areas, work, site) and `content/blog/*.md`. Media: `media/` (reels in `media/reels/`, blog photos in `media/blog/`).
-- Design: `assets/style.css`, `assets/main.js` (GSAP + ScrollTrigger + Lenis from CDN; WebGL lens hero; reels carousel; lightbox).
-- Panel: `/admin` (GitHub token in browser localStorage, commits to `main`).
-- Contact form: Netlify Forms (`name="contact"`) -> email notification to hi@turtlehouseproductions.com (set in Netlify UI).
-- Redirects for old Wix URLs: generated `_redirects` in build.py.
+- `python3 build.py` writes `dist/` (needs Pillow). Content: `content/*.json`, `content/blog/*.md`. Media in `media/`.
+- Projects: `content/cases.json` -> `/work/<slug>.html`, and the frame runs on home, work, service and area pages (`projects_html`). Case media: `media/case/<stem>.jpg` or `<stem>.mp4` + `<stem>-poster.jpg`.
+- Blog URLs are extensionless everywhere (canonical, sitemap, links).
+- Contact form: own Cloudflare Worker -> Telegram + hi@.
+- `urls.txt` + `<key>.txt` are for IndexNow (Bing), pinged after each deploy.
+- Rollback of the 23 Dec 2026 redesign: `git revert` back to tag `pre-overnight-2026-12-23`.
 
-## Rules from Olcay
-- No prices on the site. No invented clients, numbers or quotes. Phone 407 470 9303. Mobile first (90% of visitors).
-- Copy direction: plain, specific, studio voice (see commit "Apply revised website copy").
-- Blog: weekly, real-project posts first. Mac agent publishes via `TurtleHouseAgent/tools/site_post.py` (GITHUB_TOKEN in agent/.env).
-
-## Next ideas
-- Google Search Console: verify domain + submit /sitemap.xml; weekly ranking report in the Mac agent.
-- Project/case-study pages per real shoot (VideoObject schema).
-- Google Business Profile: service-area business, address hidden, reviews.
+Rules: no prices, no invented clients/numbers/quotes, phone 407 470 9303, mobile first, no long dashes, plain wording. Client work public only when it has already been published or approved.

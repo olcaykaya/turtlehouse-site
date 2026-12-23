@@ -34,3 +34,10 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Tell Bing and other IndexNow engines which pages exist
+        continue-on-error: true
+        run: |
+          sleep 20
+          B=https://turtlehouseproductions.com; K=7c1e5b0f4d9a4c6e8f23a1b7d05c9e64
+          curl -s $B/urls.txt | python3 -c "import sys,json;print(json.dumps({'host':'turtlehouseproductions.com','key':'$K','keyLocation':'$B/$K.txt','urlList':sys.stdin.read().split()}))" > p.json
+          curl -s -o /dev/null -w 'IndexNow %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @p.json https://api.indexnow.org/indexnow
