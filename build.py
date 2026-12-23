@@ -164,7 +164,7 @@ def foot(p):
 <div class="foot"><div class="fx-brand"><img src="{p}media/logo-black.png" alt="Turtle House Productions" width="122" height="26" style="height:24px;width:auto;margin-bottom:18px"><p>Films and photographs for hotels, restaurants, stores, homes and brands.</p><p class="fx-rec">New York · New Jersey · Miami</p></div>
 <div><h4>Services</h4><ul>{s}</ul></div>
 <div><h4>Studio</h4><ul><li><a href="{p}work.html">Work</a></li><li><a href="{p}about.html">About</a></li><li><a href="{p}remodeling.html">Remodeling films</a></li><li><a href="{p}blog/index.html">Journal</a></li></ul></div>
-<div><h4>Contact</h4><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{IG}" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@TurtleHouseVideo" rel="noopener">YouTube</a></li></ul><h4 style="margin-top:28px">Where we shoot</h4><ul>{a}</ul></div></div>
+<div><h4>Contact</h4><ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:{TEL}">{PHONE}</a></li><li><a href="{IG}" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@TurtleHouseVideo" rel="noopener">YouTube</a></li><li>Weehawken, New Jersey</li></ul><h4 style="margin-top:28px">Where we shoot</h4><ul>{a}</ul></div></div>
 <div class="foot-base"><span>© 2026 Turtle House Productions</span><span>New York · New Jersey · Washington, DC · Miami</span></div></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="{p}assets/main.js"></script></body></html>'''
