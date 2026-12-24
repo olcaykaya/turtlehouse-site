@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T12:32:45-0500",
+ "ts": "2026-12-24T13:33:29-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-24 12:23:50 job tools/zoho_search.py EXIT 0"
+  "last_line": "2026-12-24 12:52:37 job tools/zoho_peek.py EXIT 0"
  },
  "jobs": {
   "company": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 300.4
+ "disk_free_gb": 298.8
 }
