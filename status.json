@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T15:34:59-0500",
+ "ts": "2026-12-24T16:35:44-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-24 12:52:37 job tools/zoho_peek.py EXIT 0"
+  "last_line": "2026-12-24 16:02:50 notify sent 20261224-160235-watch.txt"
  },
  "jobs": {
   "company": {
