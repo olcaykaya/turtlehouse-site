@@ -1,20 +1,20 @@
 {
- "ts": "2026-12-24T08:29:59-0500",
+ "ts": "2026-12-24T09:30:42-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-23 11:14:41",
+  "last_claude_ok": "2026-12-24 09:05:22",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-24 01:51:52 job tools/ig_self.py EXIT 0"
+  "last_line": "2026-12-24 09:06:14 notify sent 20261224-090206-watch.txt"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-10",
    "email-pm": "2026-12-10",
    "site": "2026-12-21",
-   "blog": "2026-12-21",
+   "blog": "2026-12-24",
    "manager": "2026-12-10",
    "improve": "2026-12-20",
    "gbp": "2026-12-17",
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 300.5
+ "disk_free_gb": 300.4
 }
