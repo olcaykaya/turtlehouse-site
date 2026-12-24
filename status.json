@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T01:24:59-0500",
+ "ts": "2026-12-24T02:25:45-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-24 01:24:36 job tools/ig_audit.py EXIT 0"
+  "last_line": "2026-12-24 01:51:52 job tools/ig_self.py EXIT 0"
  },
  "jobs": {
   "company": {
