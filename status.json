@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T10:31:18-0500",
+ "ts": "2026-12-24T11:32:01-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-24 10:02:37 notify sent 20261224-1002-bekleyen.txt"
+  "last_line": "2026-12-24 11:17:41 notify sent 20261224-111711-watch.txt"
  },
  "jobs": {
   "company": {
