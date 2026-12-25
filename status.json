@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T22:40:10-0500",
+ "ts": "2026-12-24T23:40:55-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -42,5 +42,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 295.9
+ "disk_free_gb": 295.8
 }
