@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T21:23:45-0500",
+ "ts": "2026-12-26T22:34:15-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 63,
-  "last_line": "2026-12-26 21:23:34 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "last_line": "2026-12-26 22:34:00 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
