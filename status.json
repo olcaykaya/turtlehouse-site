@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-26T20:17:47-0500",
+ "ts": "2026-12-26T21:23:45-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-25 10:41:46",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 65,
-  "last_line": "2026-12-26 20:01:41 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "poll_errors_24h": 63,
+  "last_line": "2026-12-26 21:23:34 poll error ConnectionResetError(54, 'Connection reset by peer')"
  },
  "jobs": {
   "company": {
