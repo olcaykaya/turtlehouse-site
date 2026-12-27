@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-27T06:40:37-0500",
+ "ts": "2026-12-27T07:41:53-0500",
  "host": "Olcay-MacBook-Pro.local",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-25 10:41:46",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 63,
-  "last_line": "2026-12-27 06:40:27 poll error timeout('The read operation timed out')"
+  "poll_errors_24h": 62,
+  "last_line": "2026-12-27 07:41:43 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
