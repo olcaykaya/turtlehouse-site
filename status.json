@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-27T09:43:52-0500",
- "host": "Olcay-MacBook-Pro.local",
+ "ts": "2026-12-27T21:03:29-0500",
+ "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-25 10:41:46",
+  "last_claude_ok": "2026-12-27 12:17:45",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 0,
-  "poll_errors_24h": 62,
-  "last_line": "2026-12-27 09:43:42 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "errors_24h": 105,
+  "poll_errors_24h": 137,
+  "last_line": "2026-12-27 21:03:18 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
@@ -30,7 +30,7 @@
    "done": "2026-12-10"
   },
   "weekly": {
-   "done": "2026-51"
+   "done": "2026-52"
   },
   "mail": {
    "checked": "2026-12-24T18:52",
@@ -43,5 +43,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 295.8
+ "disk_free_gb": 295.9
 }
