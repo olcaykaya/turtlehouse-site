@@ -409,7 +409,7 @@ def area(a):
 <div class="strip"><div class="m"><img data-par src="{p}media/{a["img"]}" alt="Video production in {esc(a["name"])}" loading="lazy"></div>{"".join(f'<div class="m"><img data-par src="{p}{x}" alt="Work by Turtle House Productions" loading="lazy"></div>' for x in a.get("strip", ["media/f6.jpg","media/h1.jpg"]))}</div>
 {films_html(p, a["films"]["eyebrow"], a["films"]["h2"], a["films"].get("note","")) if a.get("films") else ""}
 {projects_html(p, a.get("cases"), "Filmed in " + a["name"] + ".") if a.get("cases") else ""}
-<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">Why work with us</p></div><div class="prose rv"><h2 class="h-l">{a["why_h2"]}</h2>{"".join(f"<p>{esc(x)}</p>" for x in a["body"])}</div></div></section>
+<section class="sec"><div class="wrap two"><div><p class="mono eyebrow">Why work with us</p></div><div class="prose rv"><h2 class="h-l">{a["why_h2"]}</h2>{"".join(f"<p>{esc(x)}</p>" for x in a["body"])}{("<p>"+esc(a["guides_text"])+"</p><p>"+" · ".join(f'<a href="{u}" style="text-decoration:underline;text-underline-offset:3px">{esc(t)}</a>' for u,t in a["guides"])+"</p>") if a.get("guides") else ""}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div><p class="mono eyebrow">Services</p><h2 class="h-l">What we film in {a["name"]}</h2></div><ul class="deliv rv">{what}</ul></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">FAQ</p>{faq_html(faq)}
 <p class="mono eyebrow" style="margin-top:var(--s6)">Services</p><div class="related" style="margin-bottom:var(--s5)">{svc}</div><p class="mono eyebrow">Other service areas</p><div class="related">{others}</div></div></section>

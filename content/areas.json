@@ -116,6 +116,10 @@
      "a": "We work in Weehawken, Hoboken, Jersey City, Edgewater, Fort Lee and surrounding Hudson and Bergen County communities. Contact us if your project is elsewhere in New Jersey."
     },
     {
+     "q": "Do you work in Bergen County?",
+     "a": "Yes. We are in Weehawken, a short drive from Fort Lee, Edgewater, Englewood and Hackensack, and we film real estate, remodels and businesses across Bergen County."
+    },
+    {
      "q": "What types of projects do you film?",
      "a": "We produce real estate videos and photography, restaurant and food content, hotel and resort films, luxury brand content and client testimonial videos."
     },
@@ -129,6 +133,29 @@
    "strip": [
     "media/f6.jpg",
     "media/h1.jpg"
+   ],
+   "guides_text": "If you are listing a home or finishing a remodel in Hudson or Bergen County, these short guides are a good place to start.",
+   "guides": [
+    [
+     "../blog/real-estate-video-jersey-city",
+     "Real estate video in Jersey City"
+    ],
+    [
+     "../blog/real-estate-photo-shoot-checklist-nj",
+     "Photo shoot checklist for NJ homes"
+    ],
+    [
+     "../blog/best-time-to-photograph-a-house",
+     "Best time to photograph a house"
+    ],
+    [
+     "../blog/kitchen-remodel-testimonial-video",
+     "Kitchen remodel testimonial videos"
+    ],
+    [
+     "bergen-county.html",
+     "Video production in Bergen County"
+    ]
    ]
   },
   {
