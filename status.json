@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-27T23:57:36-0500",
+ "ts": "2026-12-28T00:58:43-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-27 22:27:22",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 105,
-  "poll_errors_24h": 132,
-  "last_line": "2026-12-27 23:57:26 poll error timeout('The read operation timed out')"
+  "poll_errors_24h": 130,
+  "last_line": "2026-12-28 00:58:33 poll error timeout('The read operation timed out')"
  },
  "jobs": {
   "company": {
