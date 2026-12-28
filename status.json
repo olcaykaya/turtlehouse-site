@@ -1,27 +1,28 @@
 {
- "ts": "2026-12-28T08:52:09-0500",
+ "ts": "2026-12-28T11:30:05-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-27 22:27:22",
+  "last_claude_ok": "2026-12-28 11:29:15",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 105,
-  "poll_errors_24h": 137,
-  "last_line": "2026-12-28 08:36:59 poll error timeout('The read operation timed out')"
+  "errors_24h": 104,
+  "poll_errors_24h": 134,
+  "last_line": "2026-12-28 11:30:05 bot started"
  },
  "jobs": {
   "company": {
    "email-am": "2026-12-10",
    "email-pm": "2026-12-10",
-   "site": "2026-12-20",
-   "blog": "2026-12-24",
+   "site": "2026-12-28",
+   "blog": "2026-12-28",
    "manager": "2026-12-10",
    "improve": "2026-12-27",
    "gbp": "2026-12-24",
    "growth": "2026-12-22",
    "outreach": "2026-12-02",
    "ig-post": "2026-12-22",
-   "fikir": "2026-12-25"
+   "fikir": "2026-12-25",
+   "karne": "2026-12-27"
   },
   "trend": {
    "done": "2026-51"
@@ -43,5 +44,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 295.7
+ "disk_free_gb": 295.5
 }
