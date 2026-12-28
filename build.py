@@ -671,7 +671,7 @@ def remodel():
                ("04","Photos","Edited stills of the finished kitchen or bath for your portfolio, Houzz and Google.")]
     dl = "".join(f'<div class="rm-d rv"><span class="mono">{n}</span><h3>{t}</h3><p>{x}</p></div>' for n,t,x in deliver)
     vids = [{"@context":"https://schema.org","@type":"VideoObject","name":t,"description":f"{c}. Filmed by Turtle House Productions.","thumbnailUrl":BASE+f"/media/remodel/posters/{s}.jpg","contentUrl":BASE+f"/media/remodel/films/{s}.mp4","uploadDate":"2026-12-03","duration":"PT31S"} for s,t,c,_ in RM_STORIES+RM_DESIGNER]
-    title = "Kitchen & Bath Remodeling Videos | DC, Virginia & NYC | Turtle House"
+    title = "Remodeling Videos in DC, Virginia & NYC | Turtle House"
     desc = "Testimonial videos, designer walkthroughs, Reels and photos for kitchen and bath remodelers in Washington DC, Northern Virginia, Maryland, New Jersey and NYC."
     s = head(p, title, desc, path, [ORG, faq_schema(RM_FAQ), crumbs_schema([("Home","/"),("Remodeling videos",path)])] + vids) + nav(p) + f'''
 <section class="rm-hero"><div class="rm-hero-bg" aria-hidden="true">{hero}</div><div class="wrap">
