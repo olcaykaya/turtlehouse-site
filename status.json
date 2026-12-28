@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-28T12:30:54-0500",
+ "ts": "2026-12-28T13:31:42-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-28 11:33:56",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 103,
-  "poll_errors_24h": 132,
-  "last_line": "2026-12-28 11:38:25 morning story skipped, IG-PAUSE"
+  "errors_24h": 71,
+  "poll_errors_24h": 100,
+  "last_line": "2026-12-28 13:31:31 job tools/site_ping.py EXIT 0"
  },
  "jobs": {
   "company": {
@@ -45,5 +45,5 @@
   "last_post": "2026-10-07T23:03:08+0000",
   "stories_live": 0
  },
- "disk_free_gb": 295.4
+ "disk_free_gb": 296.1
 }
