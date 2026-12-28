@@ -359,6 +359,14 @@ def home():
 <section class="sec" style="padding-top:0"><div class="wrap"><p class="mono eyebrow">FAQ</p>{faq_html(HOME_FAQ)}</div></section>
 ''' + closing(p, H["cta_h2"], H["cta_text"]) + foot(p)
     write("index.html", s)
+    # preview: home page that opens for the visitor (hotels, homes, testimonials). Not linked, not indexed.
+    pv = s.replace("<head>", '<head><meta name="robots" content="noindex,nofollow">', 1)
+    pv = pv.replace("</head>", """<style>.hx-rot.still{height:auto;overflow:visible}.hx-rot.still>span{animation:none}
+.hf{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:24px}.hf button{background:none;border:0;color:#fff;font:500 15px/1 var(--f-disp);padding:10px 0;cursor:pointer;opacity:.72;border-bottom:1px solid transparent}.hf button:hover{opacity:1}.hf button[aria-pressed=true]{opacity:1;border-bottom-color:#fff}
+.hf-v{position:absolute;inset:0;display:grid;background:#0b0c0e}.hf-v.n3{grid-template-columns:repeat(3,1fr)}.hf-v video{width:100%;height:100%;object-fit:cover;display:block;min-height:0;min-width:0}
+@media (max-width:980px){.hf-v.n3{grid-template-columns:1fr}.hf{gap:4px 18px;margin-top:16px}.hx{bottom:84px}}</style></head>""", 1)
+    pv = pv.replace("</body>", '<script src="assets/home-for.js"></script></body>', 1)
+    write("preview-home.html", pv)
 
 # ---------------- SERVICE PAGES ----------------
 def service(sv):
