@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T05:12:25-0500",
+ "ts": "2026-12-29T06:29:28-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 19,
-  "last_line": "2026-12-29 05:12:15 poll error timeout('The read operation timed out')"
+  "last_line": "2026-12-29 06:14:13 poll error ConnectionResetError(54, 'Connection reset by peer')"
  },
  "jobs": {
   "company": {
@@ -45,5 +45,5 @@
   "last_post": "2026-12-28T23:22:35+0000",
   "stories_live": 0
  },
- "disk_free_gb": 205.2
+ "disk_free_gb": 205.3
 }
