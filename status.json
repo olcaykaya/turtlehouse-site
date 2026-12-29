@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-28T18:36:27-0500",
+ "ts": "2026-12-28T19:37:15-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-28 13:37:45",
   "last_claude_error": "2026-12-02 10:18:45",
-  "errors_24h": 16,
-  "poll_errors_24h": 45,
-  "last_line": "2026-12-28 16:15:20 job tools/ig_format_study.py EXIT 0"
+  "errors_24h": 8,
+  "poll_errors_24h": 37,
+  "last_line": "2026-12-28 18:55:04 notify sent 20261228-1854-hunter.txt"
  },
  "jobs": {
   "company": {
@@ -45,5 +45,5 @@
   "last_post": "2026-12-28T23:22:35+0000",
   "stories_live": 0
  },
- "disk_free_gb": 295.6
+ "disk_free_gb": 295.2
 }
