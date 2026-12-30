@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-30T01:12:07-0500",
+ "ts": "2026-12-30T02:12:52-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-29 10:30:41",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 21,
+  "poll_errors_24h": 20,
   "last_line": "2026-12-29 20:12:23 poll error timeout('The read operation timed out')"
  },
  "jobs": {
@@ -45,5 +45,5 @@
   "last_post": "2026-12-28T23:22:35+0000",
   "stories_live": 0
  },
- "disk_free_gb": 192.6
+ "disk_free_gb": 194.4
 }
