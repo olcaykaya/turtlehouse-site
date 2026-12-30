@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-30T09:17:52-0500",
+ "ts": "2026-12-30T10:18:37-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-29 10:30:41",
+  "last_claude_ok": "2026-12-30 10:03:35",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 5,
-  "last_line": "2026-12-30 09:00:05 morning story skipped, IG-PAUSE"
+  "poll_errors_24h": 2,
+  "last_line": "2026-12-30 10:04:16 notify sent 20261230-1003-bekleyen.txt"
  },
  "jobs": {
   "company": {
@@ -23,7 +23,8 @@
    "ig-post": "2026-12-22",
    "fikir": "2026-12-25",
    "karne": "2026-12-27",
-   "is-alma": "2026-12-28"
+   "is-alma": "2026-12-28",
+   "sirket": "2026-12-30"
   },
   "trend": {
    "done": "2026-51"
@@ -45,5 +46,5 @@
   "last_post": "2026-12-28T23:22:35+0000",
   "stories_live": 0
  },
- "disk_free_gb": 195.3
+ "disk_free_gb": 195.2
 }
