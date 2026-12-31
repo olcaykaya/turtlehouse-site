@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-31T11:10:53-0500",
+ "ts": "2026-12-31T12:11:03-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-31 11:06:12",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 25,
-  "last_line": "2026-12-31 11:10:42 poll error ConnectionResetError(54, 'Connection reset by peer')"
+  "poll_errors_24h": 27,
+  "last_line": "2026-12-31 11:48:38 morning story skipped, IG-PAUSE"
  },
  "jobs": {
   "company": {
@@ -46,5 +46,5 @@
   "last_post": "2026-12-30T23:46:23+0000",
   "stories_live": 0
  },
- "disk_free_gb": 285.4
+ "disk_free_gb": 285.2
 }
