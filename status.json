@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T18:24:20-0500",
+ "ts": "2026-12-30T19:24:23-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 2,
-  "last_line": "2026-12-30 12:59:02 job tools/zoho_send.py EXIT 0"
+  "last_line": "2026-12-30 18:59:53 notify sent 20261230-1900-hunter.txt"
  },
  "jobs": {
   "company": {
@@ -42,9 +42,9 @@
  },
  "instagram": {
   "followers": 960,
-  "posts": 188,
-  "last_post": "2026-12-28T23:22:35+0000",
+  "posts": 189,
+  "last_post": "2026-12-30T23:46:23+0000",
   "stories_live": 0
  },
- "disk_free_gb": 188.5
+ "disk_free_gb": 188.3
 }
