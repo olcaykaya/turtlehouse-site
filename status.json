@@ -1,13 +1,13 @@
 {
- "ts": "2027-01-01T11:27:05-0500",
+ "ts": "2027-01-01T12:27:48-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2027-01-01 10:04:18",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 6,
-  "last_line": "2027-01-01 10:14:34 notify sent 20270101-1014-bekleyen.txt"
+  "poll_errors_24h": 4,
+  "last_line": "2027-01-01 12:22:06 job tools/selftest.py EXIT 0"
  },
  "jobs": {
   "company": {
@@ -46,5 +46,5 @@
   "last_post": "2026-12-30T23:46:23+0000",
   "stories_live": 0
  },
- "disk_free_gb": 284.6
+ "disk_free_gb": 284.2
 }
