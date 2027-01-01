@@ -1,13 +1,13 @@
 {
- "ts": "2027-01-01T08:24:57-0500",
+ "ts": "2027-01-01T09:25:39-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2026-12-31 11:06:12",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 10,
-  "last_line": "2026-12-31 21:13:15 poll error timeout('The read operation timed out')"
+  "poll_errors_24h": 7,
+  "last_line": "2027-01-01 09:00:04 morning story skipped, IG-PAUSE"
  },
  "jobs": {
   "company": {
@@ -41,7 +41,7 @@
   }
  },
  "instagram": {
-  "followers": 960,
+  "followers": 959,
   "posts": 189,
   "last_post": "2026-12-30T23:46:23+0000",
   "stories_live": 0
