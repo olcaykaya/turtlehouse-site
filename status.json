@@ -1,13 +1,13 @@
 {
- "ts": "2027-01-01T09:25:39-0500",
+ "ts": "2027-01-01T10:26:22-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
-  "last_claude_ok": "2026-12-31 11:06:12",
+  "last_claude_ok": "2027-01-01 10:04:18",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 7,
-  "last_line": "2027-01-01 09:00:04 morning story skipped, IG-PAUSE"
+  "last_line": "2027-01-01 10:14:34 notify sent 20270101-1014-bekleyen.txt"
  },
  "jobs": {
   "company": {
@@ -21,7 +21,7 @@
    "growth": "2026-12-29",
    "outreach": "2026-12-02",
    "ig-post": "2026-12-22",
-   "fikir": "2026-12-25",
+   "fikir": "2027-01-01",
    "karne": "2026-12-27",
    "is-alma": "2026-12-28",
    "sirket": "2026-12-30"
@@ -46,5 +46,5 @@
   "last_post": "2026-12-30T23:46:23+0000",
   "stories_live": 0
  },
- "disk_free_gb": 284.5
+ "disk_free_gb": 284.6
 }
