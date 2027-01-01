@@ -1,12 +1,12 @@
 {
- "ts": "2027-01-01T10:26:22-0500",
+ "ts": "2027-01-01T11:27:05-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
   "last_claude_ok": "2027-01-01 10:04:18",
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
-  "poll_errors_24h": 7,
+  "poll_errors_24h": 6,
   "last_line": "2027-01-01 10:14:34 notify sent 20270101-1014-bekleyen.txt"
  },
  "jobs": {
