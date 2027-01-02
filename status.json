@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T18:01:53-0500",
+ "ts": "2027-01-01T19:02:44-0500",
  "host": "MacBookPro.lan",
  "auth_alert_active": false,
  "log": {
@@ -7,7 +7,7 @@
   "last_claude_error": "2026-12-02 10:18:45",
   "errors_24h": 0,
   "poll_errors_24h": 4,
-  "last_line": "2027-01-01 13:30:04 claude -> Yılbaşı kokteyl reels'i (Le Specialità) story'ye hazır. Kokteyl bardağa dökülürken donuyor"
+  "last_line": "2027-01-01 18:53:25 notify sent 20270101-1851-hunter.txt"
  },
  "jobs": {
   "company": {
